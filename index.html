@@ -76,6 +76,7 @@ main{max-width:1040px;margin:0 auto;padding:1.4rem 1.2rem 4rem;outline:none}
 .link{font:inherit;background:none;border:0;color:var(--accent-text);cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:3px}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.4rem}
 .chip{font-size:.8rem;font-weight:600;padding:.1rem .6rem;border-radius:99px;background:var(--surface-2);color:var(--muted);border:1px solid var(--line)}
+.frpunkt{color:var(--ok);font-size:.8em;margin-right:.1em}.frda{margin:0 0 .8rem}.frda>div+div{margin-top:.25rem}
 .note{background:color-mix(in srgb,var(--part) 8%,var(--surface));border:1px solid color-mix(in srgb,var(--part) 28%,var(--line));border-radius:10px;padding:.5rem .8rem;font-size:.9rem;color:var(--muted)}
 details.fold{padding:0}
 details.fold summary{list-style:none;cursor:pointer;display:flex;gap:.5rem;align-items:baseline;padding:.5rem .8rem;border-radius:10px}
@@ -861,15 +862,15 @@ function render() {
   closeDialog(); stopTimer();
   const seg = (location.hash || '#/').replace(/^#\/?/, '').split('/');
   if (seg[0] !== 'eltern') rw(elternStop);
-  if (seg[0] === 'eltern' && !seg[1]) { leavePerson(); rw(freundStop); window.scrollTo(0, 0); return renderEltern(); }
+  if (seg[0] === 'eltern' && !seg[1]) { leavePerson(); rw(freundStop); rw(frSpStop); window.scrollTo(0, 0); return renderEltern(); }
   const p = personById(seg[0]);
   window.scrollTo(0, 0);
   if (!p) {
-    leavePerson(); rw(freundStop);
+    leavePerson(); rw(freundStop); rw(frSpStop);
     if (location.hash && location.hash !== '#/') history.replaceState(null, '', '#/'); /* alte oder falsche Adressen landen bei der Auswahl */
     return renderChooser();
   }
-  enterPerson(p); rw(freundSync);
+  enterPerson(p); rw(freundSync); rw(frSpPlan);
   $('#whoBtn').innerHTML = `<span class="av" style="--c:${p.farbe}" aria-hidden="true">${esc(p.name[0])}</span>${esc(p.name)}<span class="wl muted">wechseln</span>`;
   $('#whoBtn').hidden = false; $('#bkBtn').hidden = false;
   document.title = 'Lernhilfe – ' + p.name;
@@ -992,6 +993,7 @@ function renderHome() {
   const ls = lernStand();
   let h = `<div class="hero"><div><h1>Hallo ${esc(cur.name)}!</h1><p class="lead">${leadHtml(ls)}</p></div>${statsHtml(ls)}</div>`;
   h += rw(rwHomeHtml, '');
+  h += rw(freundDaHtml, '');
   if (s && sp && s.done) {
     const tt = totals(sp, s), offen = s.order.filter(i => sp.aufgaben[i].typ === 'frei' && s.self[i] === undefined).length;
     h += `<div class="resume card"><div><strong>${esc(sp.titel)}</strong> abgegeben<div class="muted">${s.modus === 'test' ? w.probe : s.teil ? 'Fehler wiederholen' : 'Üben'}, ${+tt.got.toFixed(1)} von ${tt.max} Punkten${offen ? ` · ${offen} ${offen === 1 ? 'freie Aufgabe' : 'freie Aufgaben'} noch ohne Selbstbewertung` : ''}</div></div><div class="row"><button class="btn" data-act="resume">Ergebnis ansehen</button><button class="btn ghost" data-act="finish-home">Schließen</button></div></div>`;
@@ -2020,9 +2022,9 @@ function frWachen(hart) { /* prüft, ob die Anmeldung beim Vermittler noch lebt;
     if (hart || tot) { pr.disconnect(); pr.reconnect(); } /* bestehende Verbindungen bleiben offen; derselbe Name wird sofort wieder angemeldet */
   } catch (e) { try { freundStop(); freundSync(); } catch (e2) { /* egal */ } }
 }
-function freundSync() { /* wird bei jedem Seitenwechsel aufgerufen: zuhören, solange eine Person mit Freunden, Code und eingeschaltetem Album gewählt ist */
+function freundSync() { /* wird bei jedem Seitenwechsel aufgerufen: zuhören, solange eine Person mit Freunden und Code gewählt ist */
   const code = kindP() && freundListe().length ? freundCode() : '';
-  if (!code || !freundAn()) { freundStop(); return; }
+  if (!code) { freundStop(); return; } /* auch bei verborgenem Album zuhören und „nein“ antworten: So sehen die anderen „hat das Album verborgen“ und halten keinen alten Stand für aktuell */
   const id = FR_PREFIX + code + '-' + cur.id;
   if (fl.id === id && (fl.starting || (fl.peer && !fl.peer.destroyed))) return;
   freundStop(); fl.id = id; fl.pid = cur.id; fl.starting = true;
@@ -2066,11 +2068,116 @@ let frVersteckt = 0;
 document.addEventListener('visibilitychange', () => rw(() => {
   if (document.hidden) { frVersteckt = Date.now(); return; }
   const lang = frVersteckt && Date.now() - frVersteckt > 30000; frVersteckt = 0; /* so lange im Hintergrund: der Vermittler hat die Anmeldung vermutlich schon vergessen */
-  freundSync(); frWachen(lang);
+  freundSync(); frWachen(lang); frSpPlan();
 }));
-window.addEventListener('online', () => rw(() => { frWachen(true); frNochmal(); }));
+window.addEventListener('online', () => rw(() => { frWachen(true); frNochmal(); frSpPlan(); }));
 window.addEventListener('pageshow', e => rw(() => { if (e.persisted) { freundSync(); frWachen(true); } }));
 window.addEventListener('pagehide', () => { const pr = fl.peer; if (pr) { try { pr.destroy(); } catch (e) { /* egal */ } } }); /* Anmeldung beim Vermittler sauber beenden */
+/* Freunde: letzter Stand und „gerade da“. Das Album ändert sich nur beim Lernen, ein Stand von gestern Abend reicht. Darum merkt sich das Gerät den letzten Stand jedes Freundes
+   (nur Stufe, Karten und Abzeichen wie auf der Album-Seite, nur auf diesem Gerät) und zeigt ihn, wenn der Freund gerade nicht in der Lernhilfe ist. Auf der Startseite und der Album-Seite
+   fragt die Lernhilfe etwa jede Minute bei den Freunden an, wer gerade da ist, und holt dabei gleich deren Stand. Die Fragen laufen nur, solange die Seite sichtbar ist. */
+const FR_STAND = 'lernhilfe.fstand.', FR_SPAEH = 60000, FR_AKTUELL = 150000; /* nach 2,5 Minuten ohne Antwort gilt ein Freund nicht mehr als da */
+let frDa = {}, frDaP = '', frSpT = null, frSpLauf = false, frSpLetzte = 0, frSpErst = true;
+function frDaPruefen() { const id = cur ? cur.id : ''; if (frDaP !== id) { frDa = {}; frDaP = id; frSpErst = true; frSpLetzte = 0; } }
+const frAn = fid => { const e = frDa[fid]; return !!(e && e.an && !e.aus && Date.now() - e.t < FR_AKTUELL); };
+const frDaSetzen = (fid, an, aus) => { frDa[fid] = { an: !!an, aus: !!aus, t: Date.now() }; };
+function frStandAlle() { /* { Freund: { t, s } } für den aktuellen Freunde-Code, sonst leer */
+  try {
+    const o = JSON.parse(localStorage.getItem(FR_STAND + cur.id) || 'null');
+    return o && o.c === freundCode() && o.f && typeof o.f === 'object' ? o.f : {};
+  } catch (e) { return {}; }
+}
+function frStandHolen(fid) { const e = frStandAlle()[fid]; if (!e || !Number.isFinite(+e.t)) return null; const sn = freundBereinigen(e.s, fid); return sn ? { t: +e.t, s: sn } : null; }
+function frStandSetzen(fid, snap) { /* snap = null löscht den Eintrag (Freund hat sein Album verborgen) */
+  try {
+    const f = frStandAlle(); if (snap) f[fid] = { t: Date.now(), s: snap }; else delete f[fid];
+    localStorage.setItem(FR_STAND + cur.id, JSON.stringify({ c: freundCode(), f }));
+  } catch (e) { /* dieses Mal nicht gemerkt */ }
+}
+function frStandWeg() { try { if (cur) localStorage.removeItem(FR_STAND + cur.id); } catch (e) { /* egal */ } frDa = {}; }
+function frWann(t) { /* „gerade eben“, „vor 2 Stunden“, „gestern, 19:20 Uhr“ */
+  const m = Math.round((Date.now() - t) / 60000);
+  if (m < 1) return 'gerade eben';
+  if (m < 60) return 'vor ' + m + (m === 1 ? ' Minute' : ' Minuten');
+  if (m < 720) { const h = Math.round(m / 60); return 'vor ' + h + (h === 1 ? ' Stunde' : ' Stunden'); }
+  const d = new Date(t), uhr = d.toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' }) + ' Uhr';
+  const tage = Math.round((new Date().setHours(0, 0, 0, 0) - new Date(t).setHours(0, 0, 0, 0)) / 864e5);
+  return tage === 0 ? 'heute, ' + uhr : tage === 1 ? 'gestern, ' + uhr : 'am ' + d.toLocaleDateString('de-DE', { day: 'numeric', month: 'numeric' }) + '., ' + uhr;
+}
+const frSpSeite = () => { if (!cur || !kindP() || !freundCode() || !freundListe().length) return false; const h = location.hash; return h === H() || h === H('freund') || h.startsWith(H('freund/')); };
+function frSpPlan() { /* bei jedem Seitenwechsel: nächste Anfrage einplanen (auf Startseite und Album-Seite), sonst keine */
+  clearTimeout(frSpT); frSpT = null; frDaPruefen();
+  if (!frSpSeite()) return;
+  frSpT = setTimeout(frSpTick, Math.max(800, FR_SPAEH - (Date.now() - frSpLetzte)));
+}
+function frSpTick() { frSpT = null; if (!frSpSeite()) return; frSpT = setTimeout(frSpTick, FR_SPAEH); rw(() => { frDaAnzeigen(); frSpaehen(); }); }
+function frSpStop() { clearTimeout(frSpT); frSpT = null; frDa = {}; frDaP = ''; }
+function frSpaehen() { /* fragt alle Freunde auf einmal ab (eine kurze Verbindung zum Vermittler); wer antwortet, ist da, und liefert gleich den Stand */
+  if (!frSpSeite() || document.hidden || frSpLauf || navigator.onLine === false) return;
+  frDaPruefen();
+  const fs = freundListe(), code = freundCode(), mine = cur.id;
+  frSpLauf = true; frSpLetzte = Date.now();
+  peerLaden().then(() => new Promise(resolve => {
+    const erg = {}; let peer = null, tm = null, fertig = false, offen = fs.length;
+    const ende = () => { if (fertig) return; fertig = true; clearTimeout(tm); try { if (peer) peer.destroy(); } catch (e) { /* egal */ } resolve(erg); };
+    const ein = (fid, v) => { if (fertig || fid in erg) return; erg[fid] = v; if (--offen <= 0) ende(); };
+    tm = setTimeout(ende, 15000); /* wer bis dahin nicht geantwortet hat, bleibt unbekannt (der alte Stand bleibt) */
+    try {
+      peer = new Peer({ debug: 1 });
+      peer.on('error', err => {
+        if (err && err.type === 'peer-unavailable') { /* dieser Freund ist beim Vermittler nicht angemeldet */
+          const msg = String(err.message || ''), rest = fs.filter(f => !(f.id in erg));
+          const f = rest.find(x => msg.includes(FR_PREFIX + code + '-' + x.id)) || (rest.length === 1 && !msg.includes(FR_PREFIX) ? rest[0] : null);
+          if (f) ein(f.id, { an: false });
+          return;
+        }
+        ende();
+      });
+      peer.on('open', () => fs.forEach(f => {
+        let c; try { c = peer.connect(FR_PREFIX + code + '-' + f.id, { reliable: true, serialization: 'json' }); } catch (e) { ein(f.id, { an: false }); return; }
+        c.on('open', () => { try { c.send({ t: 'album' }); } catch (e) { ein(f.id, { an: false }); } });
+        c.on('data', d => {
+          if (d && d.t === 'album') { const sn = freundBereinigen(d.s, f.id); ein(f.id, sn ? { an: true, s: sn } : { an: false }); }
+          else if (d && d.t === 'nein') ein(f.id, { an: true, aus: true });
+          try { c.close(); } catch (e) { /* egal */ }
+        });
+        c.on('error', () => ein(f.id, { an: false }));
+        c.on('close', () => ein(f.id, { an: false }));
+      }));
+    } catch (e) { ende(); }
+  })).catch(() => ({})).then(erg => rw(() => { frSpLauf = false; frSpFertig(mine, erg); }));
+}
+function frDaAnzeigen() { /* Hinweis und Freunde-Zeile auffrischen (auch wenn niemand geantwortet hat: ein „da“ läuft nach 2,5 Minuten ab); Seite nur anfassen, wenn sich etwas ändert */
+  if (!frSpSeite()) return;
+  [['#frDaBox', freundDaHtml], ['#frHome', freundHomeHtml]].forEach(([sel, f]) => { const el = $(sel); if (el) { const h = f(); if (h && el.outerHTML !== h) el.outerHTML = h; } });
+}
+function frSpFertig(mine, erg) {
+  if (!cur || cur.id !== mine) return; frDaPruefen();
+  const ids = Object.keys(erg); if (!ids.length) { frDaAnzeigen(); return; }
+  const neu = [];
+  ids.forEach(fid => {
+    const e = erg[fid], war = frAn(fid);
+    frDaSetzen(fid, e.an, e.aus);
+    if (e.s) frStandSetzen(fid, e.s); else if (e.aus) frStandSetzen(fid, null);
+    if (e.an && !e.aus && !war) neu.push(fid);
+  });
+  const erst = frSpErst; frSpErst = false;
+  if (frSpSeite()) {
+    frDaAnzeigen();
+    if (frFid && erg[frFid] && location.hash === H('freund/' + frFid) && frSt.status !== 'verbinde') { /* Album-Seite: der Freund ist (wieder) da, das Album aktualisiert sich selbst */
+      const e = erg[frFid];
+      if (e.s && (frSt.status !== 'ok' || JSON.stringify(frSt.snap) !== JSON.stringify(e.s))) { frSt = { status: 'ok', snap: e.s, alt: 0, weiter: false }; frZeichnen(); }
+      else if (e.aus && frSt.status !== 'aus') { frSt = { status: 'aus', snap: null, alt: 0, weiter: false }; frZeichnen(); }
+    }
+  }
+  if (!erst && neu.length && frSpSeite()) { const ns = neu.map(f => (personById(f) || {}).name).filter(Boolean); if (ns.length) toast(undListe(ns) + (ns.length > 1 ? ' sind' : ' ist') + ' jetzt da.'); }
+}
+function freundDaHtml() { /* Hinweis oben auf der Startseite: wer gerade da ist */
+  if (!kindP() || !freundCode() || !freundListe().length) return '';
+  frDaPruefen();
+  const da = freundListe().filter(f => frAn(f.id));
+  return '<div id="frDaBox">' + (da.length ? '<div class="note frda" role="status">' + da.map(f => `<div><span class="frpunkt" aria-hidden="true">●</span> <strong>${esc(f.name)}</strong> ist gerade da. <button class="link" data-act="freund-ansehen" data-id="${f.id}">Album ansehen</button></div>`).join('') + '</div>' : '') + '</div>';
+}
 /* Nachfragen: Album eines Freundes holen */
 let frSt = { status: '', snap: null, weiter: false }, frFid = '', frTok = 0, frRetryT = null;
 const FR_WARTE = [4000, 8000, 15000]; /* Wiederholungen, wenn der Freund nicht antwortet; die Meldung steht schon da, der Versuch läuft im Hintergrund weiter */
@@ -2081,16 +2188,21 @@ function frNochmal() { /* Netz wieder da: eine gescheiterte Abfrage gleich noch 
 function freundAbfragen(fid, versuch) {
   versuch = versuch || 0; clearTimeout(frRetryT);
   const code = freundCode(), mine = cur.id, tok = versuch ? frTok : ++frTok;
-  if (!versuch) { frSt = { status: 'verbinde', snap: null, weiter: false }; frFid = fid; frZeichnen(); }
+  if (!versuch) { const alt = frStandHolen(fid); frSt = { status: 'verbinde', snap: alt ? alt.s : null, alt: alt ? alt.t : 0, weiter: false }; frFid = fid; frZeichnen(); } /* der letzte Stand steht sofort da, bis die Verbindung steht */
   const aktiv = () => tok === frTok && cur && cur.id === mine && frFid === fid && location.hash === H('freund/' + fid);
   const fertig = (st, snap) => {
     if (!aktiv()) return;
+    if (st === 'ok' && snap) { frStandSetzen(fid, snap); frDaSetzen(fid, true); }
+    else if (st === 'aus') { frStandSetzen(fid, null); frDaSetzen(fid, true, true); }
+    else if (st === 'offline') frDaSetzen(fid, false);
+    const alt = ['offline', 'zeit', 'fehler', 'bibliothek'].includes(st) ? frStandHolen(fid) : null; /* nicht erreichbar: der letzte Stand bleibt sichtbar */
+    const sn = st === 'ok' ? snap || null : alt ? alt.s : null, at = st === 'ok' || !alt ? 0 : alt.t;
     if ((st === 'offline' || st === 'zeit' || st === 'fehler') && versuch < FR_WARTE.length) {
-      frSt = { status: st, snap: null, weiter: true }; frZeichnen();
+      frSt = { status: st, snap: sn, alt: at, weiter: true }; frZeichnen();
       frRetryT = setTimeout(() => rw(() => { if (aktiv()) freundAbfragen(fid, versuch + 1); }), FR_WARTE[versuch]);
       return;
     }
-    frSt = { status: st, snap: snap || null, weiter: false }; frZeichnen();
+    frSt = { status: st, snap: sn, alt: at, weiter: false }; frZeichnen();
   };
   if (!code) return fertig('code');
   peerLaden().then(() => new Promise(resolve => {
@@ -2128,19 +2240,21 @@ function renderFreund(fid) {
 function frZeichnen() {
   const fr = personById(frFid); if (!fr || !cur || location.hash !== H('freund/' + fr.id)) return;
   const s = frSt.snap, n = esc(fr.name), w = erw() ? 'Karteikarten' : 'Karten';
-  let h = `<div class="hero"><div><h1>Album von ${n}</h1>${s ? `<p class="lead">Stufe ${s.st} · ${esc(s.sname)}</p>` : ''}</div><div class="row"><button class="btn sec" data-act="home">Zur Übersicht</button><button class="btn sec" data-act="freund-neu">Aktualisieren</button></div></div>`;
+  let h = `<div class="hero"><div><h1>Album von ${n}</h1>${s ? `<p class="lead">Stufe ${s.st} · ${esc(s.sname)}${frSt.alt ? ' · Stand: ' + esc(frWann(frSt.alt)) : ''}</p>` : ''}</div><div class="row"><button class="btn sec" data-act="home">Zur Übersicht</button><button class="btn sec" data-act="freund-neu">Aktualisieren</button></div></div>`;
   const fs = freundListe();
   if (fs.length > 1) h += `<div class="row" role="group" aria-label="Wessen Album?" style="margin:0 0 .8rem">${fs.map(f => `<button class="btn ${f.id === fr.id ? '' : 'sec'}" data-act="freund-ansehen" data-id="${f.id}"${f.id === fr.id ? ' aria-current="true"' : ''}>${esc(f.name)}</button>`).join('')}</div>`;
+  const stand = frSt.alt ? esc(frWann(frSt.alt)) : '';
   const msg = {
-    verbinde: `Verbinde mit ${n} …`,
-    offline: `${n} ist gerade nicht in der Lernhilfe. Er muss sie geöffnet haben (und sein Album nicht verborgen haben).`,
+    verbinde: frSt.alt ? `Verbinde mit ${n} … Bis dahin siehst du seinen letzten Stand (${stand}).` : `Verbinde mit ${n} …`,
+    offline: frSt.alt ? `${n} ist gerade nicht in der Lernhilfe. Du siehst seinen letzten Stand (${stand}). Bleibst du hier, wird sein Album von selbst aktualisiert, sobald er da ist.` : `${n} ist gerade nicht in der Lernhilfe. Bleibst du hier, erscheint sein Album von selbst, sobald er da ist. Er muss sie geöffnet haben (und sein Album nicht verborgen haben).`,
     aus: `${n} hat sein Album gerade verborgen.`,
     code: 'Zuerst den Freunde-Code eintragen (Startseite, ganz unten). Den bekommst du von deinen Eltern.',
     bibliothek: 'Die Verbindungs-Bibliothek konnte nicht geladen werden. Ist das Internet an?',
     zeit: `Die Verbindung zu ${n} hat zu lange gedauert. Ist das Internet an?`,
     fehler: 'Das hat nicht geklappt. Ist das Internet an? Probier es gleich noch einmal.'
   }[frSt.status];
-  if (msg) h += `<p class="note" role="status">${msg}${frSt.weiter ? ' Es wird weiter versucht.' : ''}</p>`;
+  const mitStand = frSt.alt && ['zeit', 'fehler', 'bibliothek'].includes(frSt.status) ? ` Du siehst seinen letzten Stand (${stand}).` : '';
+  if (msg) h += `<p class="note" role="status">${msg}${mitStand}${frSt.weiter ? ' Es wird weiter versucht.' : ''}</p>`;
   if (s) {
     const have = s.karten.filter(k => k.s).length;
     h += `<h2>Sammelalbum <span class="muted">(${have} von ${s.karten.length} ${w})</span></h2>${s.karten.length ? `<ul class="kgrid">${s.karten.map(freundKarteHtml).join('')}</ul>` : '<p class="muted">Noch keine Karten.</p>'}`;
@@ -2154,7 +2268,7 @@ function freundHomeHtml() {
   const ns = undListe(fs.map(f => f.name));
   if (!freundCode()) return `<p class="legend" id="frHome">Freunde-Album: <button class="link" data-act="freund-code">mit ${esc(ns)} einrichten</button></p>`;
   const an = freundAn();
-  return `<p class="legend" id="frHome">${fs.length > 1 ? 'Freunde' : 'Freund'}: Album ansehen von ${fs.map(f => `<button class="link" data-act="freund-ansehen" data-id="${f.id}">${esc(f.name)}</button>`).join(', ')} · Dein Album ist für ${fs.length > 1 ? 'deine Freunde' : esc(ns)} ${an ? 'sichtbar' : 'verborgen'} (<button class="link" data-act="freund-toggle">${an ? 'verbergen' : 'sichtbar machen'}</button>) · <button class="link" data-act="freund-code">Freunde-Code</button></p>`;
+  return `<p class="legend" id="frHome">${fs.length > 1 ? 'Freunde' : 'Freund'}: Album ansehen von ${fs.map(f => `<button class="link" data-act="freund-ansehen" data-id="${f.id}">${esc(f.name)}</button>${frAn(f.id) ? ' <span class="frpunkt" role="img" aria-label="gerade da">●</span>' : ''}`).join(', ')} · Dein Album ist für ${fs.length > 1 ? 'deine Freunde' : esc(ns)} ${an ? 'sichtbar' : 'verborgen'} (<button class="link" data-act="freund-toggle">${an ? 'verbergen' : 'sichtbar machen'}</button>) · <button class="link" data-act="freund-code">Freunde-Code</button></p>`;
 }
 function freundCodeDialog() {
   const fs = freundListe(); if (!fs.length) return;
@@ -2165,10 +2279,12 @@ function freundCodeDialog() {
 function freundCodeGo() {
   const c = elCodeNorm(($('#frCode') || {}).value);
   if (!elCodeOk(c)) { const m = $('#frCodeMsg'); if (m) m.textContent = 'Der Code hat 12 Zeichen aus Buchstaben und Zahlen (ohne 0, 1, O, I, L). Bitte noch einmal prüfen.'; return; }
+  const vorher = freundCode();
   if (!setFreundCode(c)) { toast('Speichern im Browser nicht möglich.'); return; }
+  if (vorher !== c) rw(frStandWeg); /* anderer Code, andere Runde: gemerkte Stände gehören nicht mehr dazu */
   closeDialog(); rw(freundSync); renderHome(); toast('Freunde-Code gespeichert.');
 }
-function freundCodeWeg() { setFreundCode(''); closeDialog(); rw(freundSync); renderHome(); toast(kindCode() ? 'Freunde-Code entfernt. Es gilt wieder der Familiencode.' : 'Freunde-Code entfernt.'); }
+function freundCodeWeg() { setFreundCode(''); rw(frStandWeg); closeDialog(); rw(freundSync); renderHome(); toast(kindCode() ? 'Freunde-Code entfernt. Es gilt wieder der Familiencode.' : 'Freunde-Code entfernt.'); }
 function freundKnopfHtml() { return kindP() && freundCode() ? freundListe().map(f => `<button class="btn sec" data-act="freund-ansehen" data-id="${f.id}">Album von ${esc(f.name)}</button>`).join('') : ''; }
 
 /* ----- Eltern-Gerät: Verbindung und Ansicht ----- */
