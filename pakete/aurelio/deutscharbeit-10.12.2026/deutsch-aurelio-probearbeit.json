@@ -1,0 +1,522 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": "aurelio",
+ "id": "deutsch-aurelio-probearbeit",
+ "titel": "Deutsch: Probearbeit",
+ "fach": "Deutsch",
+ "klasse": "2",
+ "beschreibung": "Eigene Probearbeit mit 36 Punkten in fünf Teilen, ohne Timer. Alle Aufgaben sind neu.",
+ "hinweis": "Das ist nicht die Arbeit aus der Schule, sondern eine Probe zum Üben. Mach sie allein. Die Lösungen siehst du am Ende. Beim Diktat tippst du auf „Anhören“. Gibt es keinen Ton, liest Mama oder Papa vor.",
+ "aufgaben": [
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 1: Hör zu und schreibe das Merkwort.",
+   "info": "**wenn:** mit **nn**. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "wenn",
+   "gross": true,
+   "vorlesen": {
+    "text": "wenn. Ich freue mich, wenn es schneit. wenn.",
+    "sprache": "de-DE"
+   },
+   "abschnitt": "Teil A – Merkwörter-Diktat (8 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-1-merkwoerter",
+     "titel": "Hier musst du aufpassen"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 2: Hör zu und schreibe das Merkwort.",
+   "info": "**ihnen:** vorne **ih**, dann **nen**. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "ihnen",
+   "gross": true,
+   "vorlesen": {
+    "text": "ihnen. Ich danke ihnen. ihnen.",
+    "sprache": "de-DE"
+   },
+   "abschnitt": "Teil A – Merkwörter-Diktat (8 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-1-merkwoerter",
+     "titel": "Hier musst du aufpassen"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 3: Hör zu und schreibe das Merkwort.",
+   "info": "**vom:** vorne **v**, hinten **m**. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "vom",
+   "gross": true,
+   "vorlesen": {
+    "text": "vom. Der Vogel fliegt vom Dach. vom.",
+    "sprache": "de-DE"
+   },
+   "abschnitt": "Teil A – Merkwörter-Diktat (8 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-1-merkwoerter",
+     "titel": "Hier musst du aufpassen"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 4: Hör zu und schreibe das Merkwort.",
+   "info": "**sehr:** Das **h** hörst du nicht. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "sehr",
+   "gross": true,
+   "vorlesen": {
+    "text": "sehr. Das Buch ist sehr spannend. sehr.",
+    "sprache": "de-DE"
+   },
+   "abschnitt": "Teil A – Merkwörter-Diktat (8 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-1-merkwoerter",
+     "titel": "Hier musst du aufpassen"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 5: Hör zu und schreibe das Merkwort.",
+   "info": "**ich bin:** zwei Wörter. **bin** hat nur ein n.",
+   "richtig": [
+    "ich bin",
+    "Ich bin"
+   ],
+   "gross": true,
+   "vorlesen": {
+    "text": "ich bin. Ich bin gleich da. ich bin.",
+    "sprache": "de-DE"
+   },
+   "abschnitt": "Teil A – Merkwörter-Diktat (8 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-1-merkwoerter",
+     "titel": "Hier musst du aufpassen"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 6: Hör zu und schreibe das Merkwort.",
+   "info": "**dir:** nur **i**, kein ie. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "dir",
+   "gross": true,
+   "vorlesen": {
+    "text": "dir. Ich erzähle dir alles. dir.",
+    "sprache": "de-DE"
+   },
+   "abschnitt": "Teil A – Merkwörter-Diktat (8 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-1-merkwoerter",
+     "titel": "Hier musst du aufpassen"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 7: Hör zu und schreibe das Merkwort.",
+   "info": "**ihm:** vorne **ih**, hinten **m**. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "ihm",
+   "gross": true,
+   "vorlesen": {
+    "text": "ihm. Der Hund bellt, ich gebe ihm Futter. ihm.",
+    "sprache": "de-DE"
+   },
+   "abschnitt": "Teil A – Merkwörter-Diktat (8 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-1-merkwoerter",
+     "titel": "Hier musst du aufpassen"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 8: Hör zu und schreibe das Merkwort.",
+   "info": "**vor:** vorne **v**, hinten **r**. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "vor",
+   "gross": true,
+   "vorlesen": {
+    "text": "vor. Das Auto parkt vor der Schule. vor.",
+    "sprache": "de-DE"
+   },
+   "abschnitt": "Teil A – Merkwörter-Diktat (8 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-1-merkwoerter",
+     "titel": "Hier musst du aufpassen"
+    }
+   ]
+  },
+  {
+   "typ": "luecke",
+   "frage": "Aufgabe 9: 🌋 Schreibe die Artikel zu **Vulkan** in die Lücken. (2 Punkte)",
+   "text": "bestimmt: {{der}} Vulkan\nunbestimmt: {{ein}} Vulkan",
+   "info": "**der Vulkan**, **ein Vulkan**",
+   "abschnitt": "Teil B – Artikel (8 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-3-artikel",
+     "titel": "Der, die, das"
+    },
+    {
+     "paket": "deutsch-aurelio-3-artikel",
+     "titel": "Ein und eine"
+    }
+   ]
+  },
+  {
+   "typ": "luecke",
+   "frage": "Aufgabe 10: 🚀 Schreibe die Artikel zu **Rakete** in die Lücken. (2 Punkte)",
+   "text": "bestimmt: {{die}} Rakete\nunbestimmt: {{eine}} Rakete",
+   "info": "**die Rakete**, **eine Rakete**",
+   "abschnitt": "Teil B – Artikel (8 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-3-artikel",
+     "titel": "Der, die, das"
+    },
+    {
+     "paket": "deutsch-aurelio-3-artikel",
+     "titel": "Ein und eine"
+    }
+   ]
+  },
+  {
+   "typ": "luecke",
+   "frage": "Aufgabe 11: 🦘 Schreibe die Artikel zu **Känguru** in die Lücken. (2 Punkte)",
+   "text": "bestimmt: {{das}} Känguru\nunbestimmt: {{ein}} Känguru",
+   "info": "**das Känguru**, **ein Känguru**",
+   "abschnitt": "Teil B – Artikel (8 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-3-artikel",
+     "titel": "Der, die, das"
+    },
+    {
+     "paket": "deutsch-aurelio-3-artikel",
+     "titel": "Ein und eine"
+    }
+   ]
+  },
+  {
+   "typ": "luecke",
+   "frage": "Aufgabe 12: 🍍 Schreibe die Artikel zu **Ananas** in die Lücken. (2 Punkte)",
+   "text": "bestimmt: {{die}} Ananas\nunbestimmt: {{eine}} Ananas",
+   "info": "**die Ananas**, **eine Ananas**",
+   "abschnitt": "Teil B – Artikel (8 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-3-artikel",
+     "titel": "Der, die, das"
+    },
+    {
+     "paket": "deutsch-aurelio-3-artikel",
+     "titel": "Ein und eine"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 13: Eins: **der Zwerg**. Viele: Schreibe mit Artikel.",
+   "info": "**der Zwerg**, **die Zwerge**",
+   "richtig": [
+    "die Zwerge",
+    "Die Zwerge"
+   ],
+   "gross": true,
+   "abschnitt": "Teil C – Einzahl und Mehrzahl (6 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-4-mehrzahl",
+     "titel": "So ändert sich das Wort"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 14: Eins: **die Zahl**. Viele: Schreibe mit Artikel.",
+   "info": "**die Zahl**, **die Zahlen**",
+   "richtig": [
+    "die Zahlen",
+    "Die Zahlen"
+   ],
+   "gross": true,
+   "abschnitt": "Teil C – Einzahl und Mehrzahl (6 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-4-mehrzahl",
+     "titel": "So ändert sich das Wort"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 15: Eins: **das Kleid**. Viele: Schreibe mit Artikel.",
+   "info": "**das Kleid**, **die Kleider**",
+   "richtig": [
+    "die Kleider",
+    "Die Kleider"
+   ],
+   "gross": true,
+   "abschnitt": "Teil C – Einzahl und Mehrzahl (6 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-4-mehrzahl",
+     "titel": "So ändert sich das Wort"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 16: Eins: **der Kamm**. Viele: Schreibe mit Artikel.",
+   "info": "**der Kamm**, **die Kämme**",
+   "richtig": [
+    "die Kämme",
+    "Die Kämme"
+   ],
+   "gross": true,
+   "abschnitt": "Teil C – Einzahl und Mehrzahl (6 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-4-mehrzahl",
+     "titel": "So ändert sich das Wort"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 17: Viele: **die Nächte**. Eins: Schreibe mit **der, die** oder **das**.",
+   "info": "**die Nacht**, **die Nächte**",
+   "richtig": [
+    "die Nacht",
+    "Die Nacht"
+   ],
+   "gross": true,
+   "abschnitt": "Teil C – Einzahl und Mehrzahl (6 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-4-mehrzahl",
+     "titel": "Eins oder viele"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 18: Viele: **die Bretter**. Eins: Schreibe mit **der, die** oder **das**.",
+   "info": "**das Brett**, **die Bretter**",
+   "richtig": [
+    "das Brett",
+    "Das Brett"
+   ],
+   "gross": true,
+   "abschnitt": "Teil C – Einzahl und Mehrzahl (6 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-4-mehrzahl",
+     "titel": "Eins oder viele"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 19: **der Regen** + **der Wurm** = ?\nSchreibe mit Artikel.",
+   "info": "**der Regenwurm**",
+   "richtig": [
+    "der Regenwurm",
+    "Der Regenwurm"
+   ],
+   "gross": true,
+   "abschnitt": "Teil D – Zusammengesetzte Nomen (4 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-5-zusammengesetzt",
+     "titel": "Aus zwei wird eins"
+    },
+    {
+     "paket": "deutsch-aurelio-5-zusammengesetzt",
+     "titel": "Das letzte Wort bestimmt"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 20: **die Milch** + **der Zahn** = ?\nSchreibe mit Artikel.",
+   "info": "**der Milchzahn**",
+   "richtig": [
+    "der Milchzahn",
+    "Der Milchzahn"
+   ],
+   "gross": true,
+   "abschnitt": "Teil D – Zusammengesetzte Nomen (4 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-5-zusammengesetzt",
+     "titel": "Aus zwei wird eins"
+    },
+    {
+     "paket": "deutsch-aurelio-5-zusammengesetzt",
+     "titel": "Das letzte Wort bestimmt"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 21: **der Berg** + **der See** = ?\nSchreibe mit Artikel.",
+   "info": "**der Bergsee**",
+   "richtig": [
+    "der Bergsee",
+    "Der Bergsee"
+   ],
+   "gross": true,
+   "abschnitt": "Teil D – Zusammengesetzte Nomen (4 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-5-zusammengesetzt",
+     "titel": "Aus zwei wird eins"
+    },
+    {
+     "paket": "deutsch-aurelio-5-zusammengesetzt",
+     "titel": "Das letzte Wort bestimmt"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 22: **das Salz** + **das Wasser** = ?\nSchreibe mit Artikel.",
+   "info": "**das Salzwasser**",
+   "richtig": [
+    "das Salzwasser",
+    "Das Salzwasser"
+   ],
+   "gross": true,
+   "abschnitt": "Teil D – Zusammengesetzte Nomen (4 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-5-zusammengesetzt",
+     "titel": "Aus zwei wird eins"
+    },
+    {
+     "paket": "deutsch-aurelio-5-zusammengesetzt",
+     "titel": "Das letzte Wort bestimmt"
+    }
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "Teil E – Nomen und groß schreiben (10 Punkte)",
+   "frage": "Aufgabe 23: Welche Wörter schreibst du **groß**? (3 Punkte)\n\nder fuchs schläft im wald.",
+   "info": "Groß: **Der** (Satzanfang), **Fuchs**, **Wald**.",
+   "antworten": [
+    "der",
+    "fuchs",
+    "schläft",
+    "im",
+    "wald"
+   ],
+   "richtig": [
+    0,
+    1,
+    4
+   ],
+   "mischen": false,
+   "punkte": 3,
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-6-nomen",
+     "titel": "Der Satzanfang"
+    },
+    {
+     "paket": "deutsch-aurelio-6-nomen",
+     "titel": "Die Artikel-Probe"
+    }
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "Teil E – Nomen und groß schreiben (10 Punkte)",
+   "frage": "Aufgabe 24: Welche Wörter sind **Nomen**? (3 Punkte)",
+   "info": "Nomen: **der Koffer, die Nichte, die Birke**.",
+   "antworten": [
+    "koffer",
+    "werfen",
+    "nichte",
+    "sauer",
+    "birke"
+   ],
+   "richtig": [
+    0,
+    2,
+    4
+   ],
+   "mischen": false,
+   "punkte": 3,
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-6-nomen",
+     "titel": "Was ist ein Nomen?"
+    },
+    {
+     "paket": "deutsch-aurelio-6-nomen",
+     "titel": "Die Artikel-Probe"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 25: Schreibe den Satz richtig. (2 Punkte)\n\n**papa kocht eine suppe.**",
+   "info": "Richtig: **Papa kocht eine Suppe.**",
+   "richtig": "Papa kocht eine Suppe.",
+   "gross": true,
+   "punkte": 2,
+   "abschnitt": "Teil E – Nomen und groß schreiben (10 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-6-nomen",
+     "titel": "Der Satzanfang"
+    },
+    {
+     "paket": "deutsch-aurelio-6-nomen",
+     "titel": "Die Artikel-Probe"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "frage": "Aufgabe 26: Schreibe den Satz richtig. (2 Punkte)\n\n**am himmel fliegt eine möwe.**",
+   "info": "Richtig: **Am Himmel fliegt eine Möwe.**",
+   "richtig": "Am Himmel fliegt eine Möwe.",
+   "gross": true,
+   "punkte": 2,
+   "abschnitt": "Teil E – Nomen und groß schreiben (10 Punkte)",
+   "lesen": [
+    {
+     "paket": "deutsch-aurelio-6-nomen",
+     "titel": "Der Satzanfang"
+    },
+    {
+     "paket": "deutsch-aurelio-6-nomen",
+     "titel": "Die Artikel-Probe"
+    }
+   ]
+  }
+ ],
+ "ueben": false,
+ "termin": "2026-12-10",
+ "reihenfolge": 7,
+ "gruppe": "Deutscharbeit 10.12.2026",
+ "dauerhaft": false,
+ "karte": {
+  "titel": "Probe-Pokal",
+  "motiv": "🏆",
+  "text": "Die ganze Probearbeit geschafft!"
+ }
+}

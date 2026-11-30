@@ -1,0 +1,424 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": "aurelio",
+ "id": "deutsch-aurelio-1-merkwoerter",
+ "titel": "Merkwörter: lesen und einsetzen",
+ "fach": "Deutsch",
+ "klasse": "2",
+ "beschreibung": "Deine 17 Merkwörter erkennen, die richtige Schreibung finden und in Sätze einsetzen.",
+ "lernblatt": [
+  {
+   "titel": "So lernst du Merkwörter",
+   "text": "Merkwörter musst du dir **merken**. So übst du:\n\n1. **Lies** das Wort.\n2. **Sprich** es leise.\n3. **Decke** es ab.\n4. **Schreibe** es auf.\n5. **Vergleiche** jeden Buchstaben."
+  },
+  {
+   "titel": "Deine Merkwörter",
+   "text": "Das sind deine 17 Merkwörter:\n\n- **ih:** ihn, ihm, ihr, ihnen\n- **v:** von, vom, vor\n- **ir:** wir, dir, mir\n- **nn:** wenn, dann\n- und, aber, sehr\n- zwei Wörter: ich bin, sie sind",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 388\" width=\"420\" height=\"388\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"420\" height=\"388\" fill=\"#ffffff\"/><rect x=\"6\" y=\"6\" width=\"408\" height=\"56\" rx=\"14\" fill=\"#fff3e6\"/><text x=\"22\" y=\"43\" font-size=\"24\" font-weight=\"bold\" fill=\"#b3261e\" text-anchor=\"start\">ih:</text><text x=\"90\" y=\"43\" font-size=\"28\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">ihn  ihm  ihr  ihnen</text><rect x=\"6\" y=\"70\" width=\"408\" height=\"56\" rx=\"14\" fill=\"#eaf3ff\"/><text x=\"22\" y=\"107\" font-size=\"24\" font-weight=\"bold\" fill=\"#b3261e\" text-anchor=\"start\">v:</text><text x=\"90\" y=\"107\" font-size=\"28\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">von  vom  vor</text><rect x=\"6\" y=\"134\" width=\"408\" height=\"56\" rx=\"14\" fill=\"#ecf8ee\"/><text x=\"22\" y=\"171\" font-size=\"24\" font-weight=\"bold\" fill=\"#b3261e\" text-anchor=\"start\">ir:</text><text x=\"90\" y=\"171\" font-size=\"28\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">wir  dir  mir</text><rect x=\"6\" y=\"198\" width=\"408\" height=\"56\" rx=\"14\" fill=\"#fdeef0\"/><text x=\"22\" y=\"235\" font-size=\"24\" font-weight=\"bold\" fill=\"#b3261e\" text-anchor=\"start\">nn:</text><text x=\"90\" y=\"235\" font-size=\"28\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">wenn  dann</text><rect x=\"6\" y=\"262\" width=\"408\" height=\"56\" rx=\"14\" fill=\"#f4efff\"/><text x=\"90\" y=\"299\" font-size=\"28\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">und · aber · sehr</text><rect x=\"6\" y=\"326\" width=\"408\" height=\"56\" rx=\"14\" fill=\"#fff9db\"/><text x=\"90\" y=\"363\" font-size=\"28\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">ich bin · sie sind</text></svg>",
+   "bildAlt": "Die Merkwörter in Gruppen: ih, v, ir, nn, dazu und, aber, sehr, ich bin und sie sind"
+  },
+  {
+   "titel": "Hier musst du aufpassen",
+   "text": "- **ihn, ihm, ihr, ihnen** und **sehr:** Da steht ein **h**. Du hörst es nicht.\n- **wir, dir, mir:** Du hörst ein langes i. Du schreibst nur **i**.\n- **von, vom, vor:** Vorne klingt es wie f. Du schreibst **v**.\n- **wenn, dann:** zwei **n**.\n- **und, sind:** Am Ende steht ein **d**.",
+   "merke": "Merkwörter schreibst du klein. Nur am Satzanfang groß."
+  }
+ ],
+ "aufgaben": [
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welches Wort ist richtig?",
+   "frage": "Welches Wort passt? Achte auf die Schreibung.\nIch lache, ___ du mich kitzelst.",
+   "info": "**wenn:** mit **nn**.",
+   "antworten": [
+    "wenn",
+    "wen",
+    "wän"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welches Wort ist richtig?",
+   "frage": "Welches Wort passt? Achte auf die Schreibung.\nErst baden, ___ schlafen.",
+   "info": "**dann:** mit **nn**.",
+   "antworten": [
+    "dann",
+    "dan",
+    "tann"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welches Wort ist richtig?",
+   "frage": "Welches Wort passt? Achte auf die Schreibung.\nDer Kuchen ist ___ süß.",
+   "info": "**sehr:** Das **h** hörst du nicht.",
+   "antworten": [
+    "sehr",
+    "ser",
+    "seer"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welches Wort ist richtig?",
+   "frage": "Welches Wort passt? Achte auf die Schreibung.\nIch habe Post ___ Oma.",
+   "info": "**von:** Vorne klingt es wie f. Du schreibst **v**.",
+   "antworten": [
+    "von",
+    "fon",
+    "vonn"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welches Wort ist richtig?",
+   "frage": "Welches Wort passt? Achte auf die Schreibung.\nDer Bus hält ___ der Schule.",
+   "info": "**vor:** vorne **v**, hinten **r**.",
+   "antworten": [
+    "vor",
+    "for",
+    "vohr"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welches Wort ist richtig?",
+   "frage": "Welches Wort passt? Achte auf die Schreibung.\nHeute spielen ___ Karten.",
+   "info": "**wir:** Langes i, aber nur **i** (kein ie).",
+   "antworten": [
+    "wir",
+    "wier",
+    "wihr"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welches Wort ist richtig?",
+   "frage": "Welches Wort passt? Achte auf die Schreibung.\nIch helfe ___ beim Tragen.",
+   "info": "**dir:** nur **i**, kein ie.",
+   "antworten": [
+    "dir",
+    "dier",
+    "dihr"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welches Wort ist richtig?",
+   "frage": "Welches Wort passt? Achte auf die Schreibung.\nGib ___ bitte den Kleber.",
+   "info": "**mir:** nur **i**, kein ie.",
+   "antworten": [
+    "mir",
+    "mier",
+    "mihr"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welches Wort ist richtig?",
+   "frage": "Welches Wort passt? Achte auf die Schreibung.\nDer Hamster ist klein, ___ flink.",
+   "info": "**aber:** nur **ein b**.",
+   "antworten": [
+    "aber",
+    "abber",
+    "aba"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welches Wort ist richtig?",
+   "frage": "Welches Wort passt? Achte auf die Schreibung.\nOpa wartet. Ich bringe ___ die Zeitung.",
+   "info": "**ihm:** vorne **ih**, hinten **m**.",
+   "antworten": [
+    "ihm",
+    "iem",
+    "iehm"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Welche Buchstaben fehlen?",
+   "frage": "Der Turm ist **se_r** hoch. Was fehlt?",
+   "info": "**sehr:** Das **h** hörst du nicht.",
+   "antworten": [
+    "h",
+    "e",
+    "eh"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Welche Buchstaben fehlen?",
+   "frage": "Ich singe, **we__** ich froh bin. Was fehlt?",
+   "info": "**wenn:** mit **nn**.",
+   "antworten": [
+    "nn",
+    "n",
+    "hn"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Welche Buchstaben fehlen?",
+   "frage": "Das Bild ist **_on** Papa. Was fehlt?",
+   "info": "**von:** Vorne klingt es wie f. Du schreibst **v**.",
+   "antworten": [
+    "v",
+    "f",
+    "w"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Welche Buchstaben fehlen?",
+   "frage": "**W__** malen ein Schiff. Was fehlt?",
+   "info": "**wir:** Langes i, aber nur **i** (kein ie).",
+   "antworten": [
+    "ir",
+    "ier",
+    "ihr"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Welche Buchstaben fehlen?",
+   "frage": "Ich winke **__nen**. Was fehlt?",
+   "info": "**ihnen:** vorne **ih**, dann **nen**.",
+   "antworten": [
+    "ih",
+    "i",
+    "ie"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Welche Buchstaben fehlen?",
+   "frage": "Er ist müde, **a_er** er liest noch. Was fehlt?",
+   "info": "**aber:** nur **ein b**.",
+   "antworten": [
+    "b",
+    "bb",
+    "p"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Welche Buchstaben fehlen?",
+   "frage": "Tim **un_** Ben rennen. Was fehlt?",
+   "info": "**und:** Am Ende klingt es wie t. Du schreibst **d**.",
+   "antworten": [
+    "d",
+    "t",
+    "tt"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Welche Buchstaben fehlen?",
+   "frage": "Erst essen, **da__** spielen. Was fehlt?",
+   "info": "**dann:** mit **nn**.",
+   "antworten": [
+    "nn",
+    "n",
+    "hn"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Setze in die Sätze ein",
+   "frage": "Ziehe die Wörter in die Lücken oder tippe sie an.",
+   "text": "Mia {{und}} Ben lachen.\n{{Wenn}} es regnet, bleiben wir drin.\nErst malen wir, {{dann}} räumen wir auf.",
+   "info": "**und** mit d, **wenn** und **dann** mit nn. Am Satzanfang: **Wenn** groß.",
+   "wortbank": [
+    "und",
+    "Wenn",
+    "dann"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Setze in die Sätze ein",
+   "frage": "Ziehe die Wörter in die Lücken oder tippe sie an.",
+   "text": "Das Eis ist {{sehr}} lecker.\nDer Hund ist alt, {{aber}} fit.\nOma {{und}} Opa kommen.",
+   "info": "**sehr** mit h, **aber** mit einem b, **und** mit d.",
+   "wortbank": [
+    "sehr",
+    "aber",
+    "und"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Setze in die Sätze ein",
+   "frage": "Ziehe die Wörter in die Lücken oder tippe sie an.",
+   "text": "Das ist ein Brief {{von}} Oma.\nDas Rad steht {{vor}} dem Haus.\nPapa holt mich {{vom}} Turnen ab.",
+   "info": "**von, vor, vom:** alle drei mit **v**.",
+   "wortbank": [
+    "von",
+    "vor",
+    "vom"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Setze in die Sätze ein",
+   "frage": "Ziehe die Wörter in die Lücken oder tippe sie an.",
+   "text": "Der Hund ist weg. Wir suchen {{ihn}}.\nPapa hat Durst. Ich bringe {{ihm}} Wasser.\nMia ist traurig. Ich male {{ihr}} ein Herz.\nDie Gäste kommen. Wir öffnen {{ihnen}} die Tür.",
+   "info": "**ihn, ihm, ihr, ihnen:** alle mit **ih**.",
+   "wortbank": [
+    "ihn",
+    "ihm",
+    "ihr",
+    "ihnen"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Setze in die Sätze ein",
+   "frage": "Ziehe die Wörter in die Lücken oder tippe sie an.",
+   "text": "Heute backen {{wir}} Kekse.\nDu bist nett. Ich schenke {{dir}} eine Blume.\nIch schaffe das nicht. Hilfst du {{mir}}?",
+   "info": "**wir, dir, mir:** nur i, kein ie.",
+   "wortbank": [
+    "wir",
+    "dir",
+    "mir"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Setze in die Sätze ein",
+   "frage": "Ziehe die Wörter in die Lücken oder tippe sie an.",
+   "text": "{{Ich bin}} heute früh wach.\nWo sind Tom und Lisa? {{Sie sind}} im Hof.",
+   "info": "**ich bin** und **sie sind** sind immer zwei Wörter. Am Satzanfang groß.",
+   "wortbank": [
+    "Ich bin",
+    "Sie sind"
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Wörter sammeln",
+   "frage": "In welchen Wörtern steht ein **h**, das du nicht hörst?",
+   "info": "**sehr, ihn, ihnen** haben ein stummes h.",
+   "antworten": [
+    "sehr",
+    "ihn",
+    "ihnen",
+    "mir",
+    "und",
+    "wir"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Wörter sammeln",
+   "frage": "Welche Wörter schreibst du mit **nn**?",
+   "info": "**wenn** und **dann** haben nn.",
+   "antworten": [
+    "wenn",
+    "dann",
+    "von",
+    "bin",
+    "sind"
+   ],
+   "richtig": [
+    0,
+    1
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Wörter sammeln",
+   "frage": "Welche Wörter sind **richtig** geschrieben?",
+   "info": "Richtig sind **vom, ihm, aber**. Die anderen heißen: von, wir, sehr.",
+   "antworten": [
+    "vom",
+    "ihm",
+    "aber",
+    "fon",
+    "wier",
+    "seer"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "E – Wortschlange",
+   "frage": "Wortschlange: **vonvomvor**\nSchreibe die Wörter einzeln auf. Lass dazwischen Platz.",
+   "info": "Richtig: **von vom vor**",
+   "richtig": "von vom vor",
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "E – Wortschlange",
+   "frage": "Wortschlange: **unddannwenn**\nSchreibe die Wörter einzeln auf. Lass dazwischen Platz.",
+   "info": "Richtig: **und dann wenn**",
+   "richtig": "und dann wenn",
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "E – Wortschlange",
+   "frage": "Wortschlange: **wirdirmir**\nSchreibe die Wörter einzeln auf. Lass dazwischen Platz.",
+   "info": "Richtig: **wir dir mir**",
+   "richtig": "wir dir mir",
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "E – Wortschlange",
+   "frage": "Wortschlange: **ihnihmihrihnen**\nSchreibe die Wörter einzeln auf. Lass dazwischen Platz.",
+   "info": "Richtig: **ihn ihm ihr ihnen**",
+   "richtig": "ihn ihm ihr ihnen",
+   "gross": true
+  }
+ ],
+ "nachlesen": {
+  "A – Welches Wort ist richtig?": [
+   "Deine Merkwörter",
+   "Hier musst du aufpassen"
+  ],
+  "B – Welche Buchstaben fehlen?": "Hier musst du aufpassen",
+  "C – Setze in die Sätze ein": "Deine Merkwörter",
+  "D – Wörter sammeln": "Hier musst du aufpassen",
+  "E – Wortschlange": "Deine Merkwörter"
+ },
+ "termin": "2026-12-10",
+ "reihenfolge": 1,
+ "gruppe": "Deutscharbeit 10.12.2026",
+ "dauerhaft": false,
+ "probe": false,
+ "karte": {
+  "titel": "Wörter-Sammler",
+  "motiv": "🧺",
+  "text": "und, wenn, dann, ihn, ihm, ihr: Du hast deine Merkwörter gesammelt."
+ }
+}

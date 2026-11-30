@@ -1,0 +1,452 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": "aurelio",
+ "id": "deutsch-aurelio-3-artikel",
+ "titel": "Artikel: der, die, das und ein, eine",
+ "fach": "Deutsch",
+ "klasse": "2",
+ "beschreibung": "Bestimmte und unbestimmte Artikel zu Nomen finden, schreiben und im Satz benutzen.",
+ "lernblatt": [
+  {
+   "titel": "Der, die, das",
+   "text": "**der, die, das** heißen **bestimmte Artikel**. Sie stehen vor einem Nomen.\n\nLerne jedes Nomen **mit** seinem Artikel.",
+   "merke": "der Hund, die Katze, das Haus",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 238\" width=\"420\" height=\"238\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"420\" height=\"238\" fill=\"#ffffff\"/><rect x=\"6\" y=\"6\" width=\"408\" height=\"70\" rx=\"14\" fill=\"#fff3e6\"/><text x=\"26\" y=\"55\" font-size=\"36\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">🐶</text><text x=\"100\" y=\"52\" font-size=\"32\" font-weight=\"bold\" fill=\"#1b5fbf\" text-anchor=\"start\">der</text><text x=\"175\" y=\"52\" font-size=\"32\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">Hund</text><rect x=\"6\" y=\"84\" width=\"408\" height=\"70\" rx=\"14\" fill=\"#eaf3ff\"/><text x=\"26\" y=\"133\" font-size=\"36\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">🐱</text><text x=\"100\" y=\"130\" font-size=\"32\" font-weight=\"bold\" fill=\"#b3261e\" text-anchor=\"start\">die</text><text x=\"175\" y=\"130\" font-size=\"32\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">Katze</text><rect x=\"6\" y=\"162\" width=\"408\" height=\"70\" rx=\"14\" fill=\"#ecf8ee\"/><text x=\"26\" y=\"211\" font-size=\"36\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">🏠</text><text x=\"100\" y=\"208\" font-size=\"32\" font-weight=\"bold\" fill=\"#17703a\" text-anchor=\"start\">das</text><text x=\"175\" y=\"208\" font-size=\"32\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">Haus</text></svg>",
+   "bildAlt": "der Hund, die Katze, das Haus"
+  },
+  {
+   "titel": "Ein und eine",
+   "text": "**ein, eine** heißen **unbestimmte Artikel**.\n\n- **der** wird zu **ein**.\n- **die** wird zu **eine**.\n- **das** wird zu **ein**.",
+   "merke": "Nur bei die heißt es eine.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 214\" width=\"420\" height=\"214\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"420\" height=\"214\" fill=\"#ffffff\"/><rect x=\"6\" y=\"6\" width=\"408\" height=\"62\" rx=\"14\" fill=\"#fff3e6\"/><text x=\"30\" y=\"47\" font-size=\"28\" font-weight=\"bold\" fill=\"#1b5fbf\" text-anchor=\"start\">der Hund</text><text x=\"190\" y=\"47\" font-size=\"28\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">→</text><text x=\"250\" y=\"47\" font-size=\"28\" font-weight=\"bold\" fill=\"#1b5fbf\" text-anchor=\"start\">ein Hund</text><rect x=\"6\" y=\"76\" width=\"408\" height=\"62\" rx=\"14\" fill=\"#eaf3ff\"/><text x=\"30\" y=\"117\" font-size=\"28\" font-weight=\"bold\" fill=\"#b3261e\" text-anchor=\"start\">die Katze</text><text x=\"190\" y=\"117\" font-size=\"28\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">→</text><text x=\"250\" y=\"117\" font-size=\"28\" font-weight=\"bold\" fill=\"#b3261e\" text-anchor=\"start\">eine Katze</text><rect x=\"6\" y=\"146\" width=\"408\" height=\"62\" rx=\"14\" fill=\"#ecf8ee\"/><text x=\"30\" y=\"187\" font-size=\"28\" font-weight=\"bold\" fill=\"#17703a\" text-anchor=\"start\">das Haus</text><text x=\"190\" y=\"187\" font-size=\"28\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">→</text><text x=\"250\" y=\"187\" font-size=\"28\" font-weight=\"bold\" fill=\"#17703a\" text-anchor=\"start\">ein Haus</text></svg>",
+   "bildAlt": "der Hund wird ein Hund, die Katze wird eine Katze, das Haus wird ein Haus"
+  },
+  {
+   "titel": "Erst ein, dann der",
+   "text": "Ist etwas **neu**, sagst du **ein** oder **eine**.\n\nKennst du es schon, sagst du **der, die** oder **das**.\n\nDa ist **ein** Hund. **Der** Hund bellt."
+  }
+ ],
+ "aufgaben": [
+  {
+   "typ": "mc",
+   "abschnitt": "A – Der, die oder das?",
+   "frage": "🦁 Welcher Artikel passt zu **Löwe**?",
+   "info": "Es heißt **der Löwe**.",
+   "antworten": [
+    "der",
+    "die",
+    "das"
+   ],
+   "richtig": 0,
+   "mischen": false
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Der, die oder das?",
+   "frage": "🍌 Welcher Artikel passt zu **Banane**?",
+   "info": "Es heißt **die Banane**.",
+   "antworten": [
+    "der",
+    "die",
+    "das"
+   ],
+   "richtig": 1,
+   "mischen": false
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Der, die oder das?",
+   "frage": "🦓 Welcher Artikel passt zu **Zebra**?",
+   "info": "Es heißt **das Zebra**.",
+   "antworten": [
+    "der",
+    "die",
+    "das"
+   ],
+   "richtig": 2,
+   "mischen": false
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Der, die oder das?",
+   "frage": "☀️ Welcher Artikel passt zu **Sonne**?",
+   "info": "Es heißt **die Sonne**.",
+   "antworten": [
+    "der",
+    "die",
+    "das"
+   ],
+   "richtig": 1,
+   "mischen": false
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Der, die oder das?",
+   "frage": "🌙 Welcher Artikel passt zu **Mond**?",
+   "info": "Es heißt **der Mond**.",
+   "antworten": [
+    "der",
+    "die",
+    "das"
+   ],
+   "richtig": 0,
+   "mischen": false
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Der, die oder das?",
+   "frage": "🍞 Welcher Artikel passt zu **Brot**?",
+   "info": "Es heißt **das Brot**.",
+   "antworten": [
+    "der",
+    "die",
+    "das"
+   ],
+   "richtig": 2,
+   "mischen": false
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Der, die oder das?",
+   "frage": "🐌 Welcher Artikel passt zu **Schnecke**?",
+   "info": "Es heißt **die Schnecke**.",
+   "antworten": [
+    "der",
+    "die",
+    "das"
+   ],
+   "richtig": 1,
+   "mischen": false
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Der, die oder das?",
+   "frage": "🐸 Welcher Artikel passt zu **Frosch**?",
+   "info": "Es heißt **der Frosch**.",
+   "antworten": [
+    "der",
+    "die",
+    "das"
+   ],
+   "richtig": 0,
+   "mischen": false
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Der, die oder das?",
+   "frage": "⛺ Welcher Artikel passt zu **Zelt**?",
+   "info": "Es heißt **das Zelt**.",
+   "antworten": [
+    "der",
+    "die",
+    "das"
+   ],
+   "richtig": 2,
+   "mischen": false
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Der, die oder das?",
+   "frage": "🎸 Welcher Artikel passt zu **Gitarre**?",
+   "info": "Es heißt **die Gitarre**.",
+   "antworten": [
+    "der",
+    "die",
+    "das"
+   ],
+   "richtig": 1,
+   "mischen": false
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "B – Sortiere: der, die, das",
+   "frage": "Welcher Artikel passt? Wähle aus.",
+   "info": "Richtig: **der Zug**, **die Kerze**, **das Huhn**, **der Stern**.",
+   "paare": [
+    [
+     "Zug",
+     "der"
+    ],
+    [
+     "Kerze",
+     "die"
+    ],
+    [
+     "Huhn",
+     "das"
+    ],
+    [
+     "Stern",
+     "der"
+    ]
+   ]
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "B – Sortiere: der, die, das",
+   "frage": "Welcher Artikel passt? Wähle aus.",
+   "info": "Richtig: **die Nase**, **das Dach**, **der Stuhl**, **die Tomate**.",
+   "paare": [
+    [
+     "Nase",
+     "die"
+    ],
+    [
+     "Dach",
+     "das"
+    ],
+    [
+     "Stuhl",
+     "der"
+    ],
+    [
+     "Tomate",
+     "die"
+    ]
+   ]
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "B – Sortiere: der, die, das",
+   "frage": "Welcher Artikel passt? Wähle aus.",
+   "info": "Richtig: **das Schaf**, **der Apfel**, **die Wolke**, **das Bett**.",
+   "paare": [
+    [
+     "Schaf",
+     "das"
+    ],
+    [
+     "Apfel",
+     "der"
+    ],
+    [
+     "Wolke",
+     "die"
+    ],
+    [
+     "Bett",
+     "das"
+    ]
+   ]
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "C – Ein oder eine?",
+   "frage": "Wie heißt der unbestimmte Artikel? Wähle **ein** oder **eine**.",
+   "info": "Bei **die** heißt es **eine**. Bei **der** und **das** heißt es **ein**.",
+   "paare": [
+    [
+     "der Löwe",
+     "ein"
+    ],
+    [
+     "die Banane",
+     "eine"
+    ],
+    [
+     "das Zebra",
+     "ein"
+    ],
+    [
+     "die Sonne",
+     "eine"
+    ]
+   ]
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "C – Ein oder eine?",
+   "frage": "Wie heißt der unbestimmte Artikel? Wähle **ein** oder **eine**.",
+   "info": "Bei **die** heißt es **eine**. Bei **der** und **das** heißt es **ein**.",
+   "paare": [
+    [
+     "das Zelt",
+     "ein"
+    ],
+    [
+     "die Schnecke",
+     "eine"
+    ],
+    [
+     "der Frosch",
+     "ein"
+    ],
+    [
+     "die Gitarre",
+     "eine"
+    ]
+   ]
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Artikel und Nomen schreiben",
+   "frage": "🍐 Schreibe mit **bestimmtem** Artikel: Birne",
+   "info": "Bestimmt: **die Birne**.",
+   "richtig": [
+    "die Birne",
+    "Die Birne"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Artikel und Nomen schreiben",
+   "frage": "🍐 Schreibe mit **unbestimmtem** Artikel: Birne",
+   "info": "Unbestimmt: **eine Birne**.",
+   "richtig": [
+    "eine Birne",
+    "Eine Birne"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Artikel und Nomen schreiben",
+   "frage": "🐘 Schreibe mit **bestimmtem** Artikel: Elefant",
+   "info": "Bestimmt: **der Elefant**.",
+   "richtig": [
+    "der Elefant",
+    "Der Elefant"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Artikel und Nomen schreiben",
+   "frage": "🐘 Schreibe mit **unbestimmtem** Artikel: Elefant",
+   "info": "Unbestimmt: **ein Elefant**.",
+   "richtig": [
+    "ein Elefant",
+    "Ein Elefant"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Artikel und Nomen schreiben",
+   "frage": "📻 Schreibe mit **bestimmtem** Artikel: Radio",
+   "info": "Bestimmt: **das Radio**.",
+   "richtig": [
+    "das Radio",
+    "Das Radio"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Artikel und Nomen schreiben",
+   "frage": "🌹 Schreibe mit **unbestimmtem** Artikel: Rose",
+   "info": "Unbestimmt: **eine Rose**.",
+   "richtig": [
+    "eine Rose",
+    "Eine Rose"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Erst ein, dann der",
+   "frage": "Setze die Artikel ein.",
+   "text": "Da hüpft {{ein}} Frosch.\n{{Der}} Frosch ist grün.",
+   "info": "Neu: **ein Frosch**. Schon bekannt: **Der Frosch**.",
+   "wortbank": [
+    "ein",
+    "Der",
+    "eine",
+    "Die",
+    "Das"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Erst ein, dann der",
+   "frage": "Setze die Artikel ein.",
+   "text": "Dort kriecht {{eine}} Schnecke.\n{{Die}} Schnecke ist langsam.",
+   "info": "Neu: **eine Schnecke**. Schon bekannt: **Die Schnecke**.",
+   "wortbank": [
+    "eine",
+    "Die",
+    "ein",
+    "Der",
+    "Das"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Erst ein, dann der",
+   "frage": "Setze die Artikel ein.",
+   "text": "Dort steht {{ein}} Zelt.\n{{Das}} Zelt ist blau.",
+   "info": "Neu: **ein Zelt**. Schon bekannt: **Das Zelt**.",
+   "wortbank": [
+    "ein",
+    "Das",
+    "eine",
+    "Der",
+    "Die"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Erst ein, dann der",
+   "frage": "Setze die Artikel ein.",
+   "text": "Da hält {{ein}} Zug.\n{{Der}} Zug ist lang.",
+   "info": "Neu: **ein Zug**. Schon bekannt: **Der Zug**.",
+   "wortbank": [
+    "ein",
+    "Der",
+    "eine",
+    "Die",
+    "Das"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Erst ein, dann der",
+   "frage": "Setze die Artikel ein.",
+   "text": "Hier brennt {{eine}} Kerze.\n{{Die}} Kerze ist rot.",
+   "info": "Neu: **eine Kerze**. Schon bekannt: **Die Kerze**.",
+   "wortbank": [
+    "eine",
+    "Die",
+    "ein",
+    "Der",
+    "Das"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Erst ein, dann der",
+   "frage": "Setze die Artikel ein.",
+   "text": "Da liegt {{ein}} Brot.\n{{Das}} Brot ist frisch.",
+   "info": "Neu: **ein Brot**. Schon bekannt: **Das Brot**.",
+   "wortbank": [
+    "ein",
+    "Das",
+    "eine",
+    "Der",
+    "Die"
+   ]
+  }
+ ],
+ "nachlesen": {
+  "A – Der, die oder das?": "Der, die, das",
+  "B – Sortiere: der, die, das": "Der, die, das",
+  "C – Ein oder eine?": "Ein und eine",
+  "D – Artikel und Nomen schreiben": [
+   "Der, die, das",
+   "Ein und eine"
+  ],
+  "E – Erst ein, dann der": "Erst ein, dann der"
+ },
+ "termin": "2026-12-10",
+ "reihenfolge": 3,
+ "gruppe": "Deutscharbeit 10.12.2026",
+ "dauerhaft": false,
+ "probe": false,
+ "karte": {
+  "titel": "Artikel-Löwe",
+  "motiv": "🦁",
+  "text": "der, die, das und ein, eine: Du weißt, was passt."
+ }
+}

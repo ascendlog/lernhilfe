@@ -1,0 +1,383 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": "aurelio",
+ "id": "deutsch-aurelio-5-zusammengesetzt",
+ "titel": "Zusammengesetzte Nomen",
+ "fach": "Deutsch",
+ "klasse": "2",
+ "beschreibung": "Aus zwei Nomen ein neues bauen, den richtigen Artikel finden und Wörter wieder trennen.",
+ "lernblatt": [
+  {
+   "titel": "Aus zwei wird eins",
+   "text": "Aus **zwei Nomen** kannst du **ein neues Nomen** bauen.\n\nDas neue Wort schreibst du **zusammen**. Nur **vorne** ist ein großer Buchstabe: **Haustür**.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 284\" width=\"420\" height=\"284\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"420\" height=\"284\" fill=\"#ffffff\"/><rect x=\"6\" y=\"6\" width=\"408\" height=\"62\" rx=\"14\" fill=\"#fff3e6\"/><text x=\"26\" y=\"47\" font-size=\"28\" font-weight=\"bold\" fill=\"#17703a\" text-anchor=\"start\">🏠 das Haus</text><text x=\"230\" y=\"47\" font-size=\"28\" font-weight=\"bold\" fill=\"#b3261e\" text-anchor=\"start\">+ 🚪 die Tür</text><rect x=\"6\" y=\"76\" width=\"408\" height=\"62\" rx=\"14\" fill=\"#eaf3ff\"/><text x=\"26\" y=\"117\" font-size=\"30\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">=</text><text x=\"80\" y=\"117\" font-size=\"30\" font-weight=\"bold\" fill=\"#b3261e\" text-anchor=\"start\">die</text><text x=\"145\" y=\"117\" font-size=\"30\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">Haustür</text><rect x=\"6\" y=\"146\" width=\"408\" height=\"62\" rx=\"14\" fill=\"#ecf8ee\"/><text x=\"26\" y=\"187\" font-size=\"28\" font-weight=\"bold\" fill=\"#1b5fbf\" text-anchor=\"start\">🍎 der Apfel</text><text x=\"230\" y=\"187\" font-size=\"25\" font-weight=\"bold\" fill=\"#1b5fbf\" text-anchor=\"start\">+ 🌳 der Baum</text><rect x=\"6\" y=\"216\" width=\"408\" height=\"62\" rx=\"14\" fill=\"#fdeef0\"/><text x=\"26\" y=\"257\" font-size=\"30\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">=</text><text x=\"80\" y=\"257\" font-size=\"30\" font-weight=\"bold\" fill=\"#1b5fbf\" text-anchor=\"start\">der</text><text x=\"145\" y=\"257\" font-size=\"30\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">Apfelbaum</text></svg>",
+   "bildAlt": "das Haus und die Tür ergeben die Haustür, der Apfel und der Baum ergeben der Apfelbaum"
+  },
+  {
+   "titel": "Das letzte Wort bestimmt",
+   "text": "Der Artikel kommt vom **letzten** Wort.\n\n- das Haus + **die** Tür = **die** Haustür\n- der Garten + **das** Tor = **das** Gartentor\n- der Sand + **die** Burg = **die** Sandburg",
+   "merke": "Das letzte Wort bestimmt den Artikel."
+  },
+  {
+   "titel": "Manchmal kommt ein n dazu",
+   "text": "Manche Wörter brauchen in der Mitte noch ein **n**. Sprich das Wort, dann hörst du es.\n\n- die Katze + das Futter = das Katze**n**futter\n- die Tasche + die Lampe = die Tasche**n**lampe"
+  }
+ ],
+ "aufgaben": [
+  {
+   "typ": "mc",
+   "abschnitt": "A – Wie heißt das neue Nomen?",
+   "frage": "**der Hals** + **das Tuch** = ?",
+   "info": "**das Halstuch**: Der Artikel kommt von **das Tuch**. In der Mitte schreibst du klein.",
+   "antworten": [
+    "das Halstuch",
+    "der Halstuch",
+    "das HalsTuch"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Wie heißt das neue Nomen?",
+   "frage": "**die Tür** + **der Griff** = ?",
+   "info": "**der Türgriff**: Der Artikel kommt von **der Griff**. In der Mitte schreibst du klein.",
+   "antworten": [
+    "der Türgriff",
+    "die Türgriff",
+    "der TürGriff"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Wie heißt das neue Nomen?",
+   "frage": "**der Turm** + **die Uhr** = ?",
+   "info": "**die Turmuhr**: Der Artikel kommt von **die Uhr**. In der Mitte schreibst du klein.",
+   "antworten": [
+    "die Turmuhr",
+    "der Turmuhr",
+    "die TurmUhr"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Wie heißt das neue Nomen?",
+   "frage": "**das Bett** + **die Decke** = ?",
+   "info": "**die Bettdecke**: Der Artikel kommt von **die Decke**. In der Mitte schreibst du klein.",
+   "antworten": [
+    "die Bettdecke",
+    "das Bettdecke",
+    "die BettDecke"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Wie heißt das neue Nomen?",
+   "frage": "**der Wind** + **das Rad** = ?",
+   "info": "**das Windrad**: Der Artikel kommt von **das Rad**. In der Mitte schreibst du klein.",
+   "antworten": [
+    "das Windrad",
+    "der Windrad",
+    "das WindRad"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Wie heißt das neue Nomen?",
+   "frage": "**die Milch** + **die Flasche** = ?",
+   "info": "**die Milchflasche**: Der Artikel kommt von **die Flasche**. In der Mitte schreibst du klein.",
+   "antworten": [
+    "die Milchflasche",
+    "das Milchflasche",
+    "die MilchFlasche"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Wie heißt das neue Nomen?",
+   "frage": "**der Stein** + **die Mauer** = ?",
+   "info": "**die Steinmauer**: Der Artikel kommt von **die Mauer**. In der Mitte schreibst du klein.",
+   "antworten": [
+    "die Steinmauer",
+    "der Steinmauer",
+    "die SteinMauer"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Wie heißt das neue Nomen?",
+   "frage": "**das Gras** + **der Halm** = ?",
+   "info": "**der Grashalm**: Der Artikel kommt von **der Halm**. In der Mitte schreibst du klein.",
+   "antworten": [
+    "der Grashalm",
+    "das Grashalm",
+    "der GrasHalm"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Wie heißt das neue Nomen?",
+   "frage": "**das Buch** + **die Seite** = ?",
+   "info": "**die Buchseite**: Der Artikel kommt von **die Seite**. In der Mitte schreibst du klein.",
+   "antworten": [
+    "die Buchseite",
+    "das Buchseite",
+    "die BuchSeite"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Wie heißt das neue Nomen?",
+   "frage": "**die Hand** + **der Ball** = ?",
+   "info": "**der Handball**: Der Artikel kommt von **der Ball**. In der Mitte schreibst du klein.",
+   "antworten": [
+    "der Handball",
+    "die Handball",
+    "der HandBall"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "B – Verbinde, was zusammenpasst",
+   "frage": "Welches Wort passt dahinter?",
+   "info": "Richtig: **der Regenbogen**, **das Handtuch**, **der Apfelsaft**, **der Zahnarzt**.",
+   "paare": [
+    [
+     "Regen",
+     "der Bogen"
+    ],
+    [
+     "Hand",
+     "das Tuch"
+    ],
+    [
+     "Apfel",
+     "der Saft"
+    ],
+    [
+     "Zahn",
+     "der Arzt"
+    ]
+   ]
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "B – Verbinde, was zusammenpasst",
+   "frage": "Welches Wort passt dahinter?",
+   "info": "Richtig: **die Briefmarke**, **die Fischgräte**, **das Nachthemd**, **der Kuhstall**.",
+   "paare": [
+    [
+     "Brief",
+     "die Marke"
+    ],
+    [
+     "Fisch",
+     "die Gräte"
+    ],
+    [
+     "Nacht",
+     "das Hemd"
+    ],
+    [
+     "Kuh",
+     "der Stall"
+    ]
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Mit n in der Mitte",
+   "frage": "**die Blume** + **der Topf** = ?",
+   "info": "**der Blumentopf**: in der Mitte ein n, der Artikel kommt von **der Topf**.",
+   "antworten": [
+    "der Blumentopf",
+    "der Blumetopf",
+    "die Blumentopf"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Mit n in der Mitte",
+   "frage": "**die Sonne** + **der Schirm** = ?",
+   "info": "**der Sonnenschirm**: in der Mitte ein n, der Artikel kommt von **der Schirm**.",
+   "antworten": [
+    "der Sonnenschirm",
+    "der Sonneschirm",
+    "die Sonnenschirm"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Baue das Wort und schreibe es",
+   "frage": "**das Haus** + **das Boot** = ?\nSchreibe mit Artikel.",
+   "info": "**das Hausboot**: Artikel vom letzten Wort, nur vorne groß.",
+   "richtig": [
+    "das Hausboot",
+    "Das Hausboot"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Baue das Wort und schreibe es",
+   "frage": "**das Eis** + **die Tüte** = ?\nSchreibe mit Artikel.",
+   "info": "**die Eistüte**: Artikel vom letzten Wort, nur vorne groß.",
+   "richtig": [
+    "die Eistüte",
+    "Die Eistüte"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Baue das Wort und schreibe es",
+   "frage": "**der Ball** + **das Spiel** = ?\nSchreibe mit Artikel.",
+   "info": "**das Ballspiel**: Artikel vom letzten Wort, nur vorne groß.",
+   "richtig": [
+    "das Ballspiel",
+    "Das Ballspiel"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Baue das Wort und schreibe es",
+   "frage": "**die Wand** + **die Uhr** = ?\nSchreibe mit Artikel.",
+   "info": "**die Wanduhr**: Artikel vom letzten Wort, nur vorne groß.",
+   "richtig": [
+    "die Wanduhr",
+    "Die Wanduhr"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Baue das Wort und schreibe es",
+   "frage": "**der Fisch** + **der Teich** = ?\nSchreibe mit Artikel.",
+   "info": "**der Fischteich**: Artikel vom letzten Wort, nur vorne groß.",
+   "richtig": [
+    "der Fischteich",
+    "Der Fischteich"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Baue das Wort und schreibe es",
+   "frage": "**das Holz** + **der Tisch** = ?\nSchreibe mit Artikel.",
+   "info": "**der Holztisch**: Artikel vom letzten Wort, nur vorne groß.",
+   "richtig": [
+    "der Holztisch",
+    "Der Holztisch"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Baue das Wort und schreibe es",
+   "frage": "**die Luft** + **der Ballon** = ?\nSchreibe mit Artikel.",
+   "info": "**der Luftballon**: Artikel vom letzten Wort, nur vorne groß.",
+   "richtig": [
+    "der Luftballon",
+    "Der Luftballon"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Baue das Wort und schreibe es",
+   "frage": "**die Nacht** + **das Licht** = ?\nSchreibe mit Artikel.",
+   "info": "**das Nachtlicht**: Artikel vom letzten Wort, nur vorne groß.",
+   "richtig": [
+    "das Nachtlicht",
+    "Das Nachtlicht"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Trenne in zwei Nomen",
+   "frage": "Aus welchen zwei Nomen besteht das Wort? Schreibe mit Artikel.",
+   "text": "**der Sandkasten** =\n{{der Sand|Der Sand}} +\n{{der Kasten|Der Kasten}}",
+   "info": "**der Sandkasten** = **der Sand** + **der Kasten**",
+   "gross": true
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Trenne in zwei Nomen",
+   "frage": "Aus welchen zwei Nomen besteht das Wort? Schreibe mit Artikel.",
+   "text": "**die Regenjacke** =\n{{der Regen|Der Regen}} +\n{{die Jacke|Die Jacke}}",
+   "info": "**die Regenjacke** = **der Regen** + **die Jacke**",
+   "gross": true
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Trenne in zwei Nomen",
+   "frage": "Aus welchen zwei Nomen besteht das Wort? Schreibe mit Artikel.",
+   "text": "**das Segelboot** =\n{{das Segel|Das Segel}} +\n{{das Boot|Das Boot}}",
+   "info": "**das Segelboot** = **das Segel** + **das Boot**",
+   "gross": true
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Trenne in zwei Nomen",
+   "frage": "Aus welchen zwei Nomen besteht das Wort? Schreibe mit Artikel.",
+   "text": "**die Teekanne** =\n{{der Tee|Der Tee}} +\n{{die Kanne|Die Kanne}}",
+   "info": "**die Teekanne** = **der Tee** + **die Kanne**",
+   "gross": true
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Trenne in zwei Nomen",
+   "frage": "Aus welchen zwei Nomen besteht das Wort? Schreibe mit Artikel.",
+   "text": "**der Apfelkuchen** =\n{{der Apfel|Der Apfel}} +\n{{der Kuchen|Der Kuchen}}",
+   "info": "**der Apfelkuchen** = **der Apfel** + **der Kuchen**",
+   "gross": true
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Trenne in zwei Nomen",
+   "frage": "Aus welchen zwei Nomen besteht das Wort? Schreibe mit Artikel.",
+   "text": "**die Haarbürste** =\n{{das Haar|Das Haar}} +\n{{die Bürste|Die Bürste}}",
+   "info": "**die Haarbürste** = **das Haar** + **die Bürste**",
+   "gross": true
+  }
+ ],
+ "nachlesen": {
+  "A – Wie heißt das neue Nomen?": [
+   "Das letzte Wort bestimmt",
+   "Aus zwei wird eins"
+  ],
+  "B – Verbinde, was zusammenpasst": "Aus zwei wird eins",
+  "C – Mit n in der Mitte": "Manchmal kommt ein n dazu",
+  "D – Baue das Wort und schreibe es": [
+   "Das letzte Wort bestimmt",
+   "Aus zwei wird eins"
+  ],
+  "E – Trenne in zwei Nomen": [
+   "Aus zwei wird eins",
+   "Das letzte Wort bestimmt"
+  ]
+ },
+ "termin": "2026-12-10",
+ "reihenfolge": 5,
+ "gruppe": "Deutscharbeit 10.12.2026",
+ "dauerhaft": false,
+ "probe": false,
+ "karte": {
+  "titel": "Wort-Baumeister",
+  "motiv": "🏗️",
+  "text": "Aus zwei Nomen baust du ein neues Wort."
+ }
+}

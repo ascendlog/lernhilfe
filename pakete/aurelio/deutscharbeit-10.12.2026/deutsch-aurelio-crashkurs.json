@@ -1,0 +1,205 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": "aurelio",
+ "id": "deutsch-aurelio-crashkurs",
+ "titel": "Deutsch: Kurz wiederholt",
+ "fach": "Deutsch",
+ "klasse": "2",
+ "beschreibung": "Das Wichtigste am Tag vor der Arbeit: kurz lesen, dann der Blitz-Check.",
+ "hinweis": "Erst alles in Ruhe lesen, danach den Blitz-Check machen.",
+ "lernblatt": [
+  {
+   "titel": "Merkwörter",
+   "text": "Diese Wörter musst du dir merken:\n\n- **ih:** ihn, ihm, ihr, ihnen\n- **v:** von, vom, vor\n- **nur i:** wir, dir, mir\n- **nn:** wenn, dann\n- und, aber, sehr (mit h)\n- zwei Wörter: ich bin, sie sind\n\nIm Satz schreibst du sie klein. Nur am Satzanfang groß.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 388\" width=\"420\" height=\"388\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"420\" height=\"388\" fill=\"#ffffff\"/><rect x=\"6\" y=\"6\" width=\"408\" height=\"56\" rx=\"14\" fill=\"#fff3e6\"/><text x=\"22\" y=\"43\" font-size=\"24\" font-weight=\"bold\" fill=\"#b3261e\" text-anchor=\"start\">ih:</text><text x=\"90\" y=\"43\" font-size=\"28\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">ihn  ihm  ihr  ihnen</text><rect x=\"6\" y=\"70\" width=\"408\" height=\"56\" rx=\"14\" fill=\"#eaf3ff\"/><text x=\"22\" y=\"107\" font-size=\"24\" font-weight=\"bold\" fill=\"#b3261e\" text-anchor=\"start\">v:</text><text x=\"90\" y=\"107\" font-size=\"28\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">von  vom  vor</text><rect x=\"6\" y=\"134\" width=\"408\" height=\"56\" rx=\"14\" fill=\"#ecf8ee\"/><text x=\"22\" y=\"171\" font-size=\"24\" font-weight=\"bold\" fill=\"#b3261e\" text-anchor=\"start\">i:</text><text x=\"90\" y=\"171\" font-size=\"28\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">wir  dir  mir</text><rect x=\"6\" y=\"198\" width=\"408\" height=\"56\" rx=\"14\" fill=\"#fdeef0\"/><text x=\"22\" y=\"235\" font-size=\"24\" font-weight=\"bold\" fill=\"#b3261e\" text-anchor=\"start\">nn:</text><text x=\"90\" y=\"235\" font-size=\"28\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">wenn  dann</text><rect x=\"6\" y=\"262\" width=\"408\" height=\"56\" rx=\"14\" fill=\"#f4efff\"/><text x=\"90\" y=\"299\" font-size=\"28\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">und · aber · sehr</text><rect x=\"6\" y=\"326\" width=\"408\" height=\"56\" rx=\"14\" fill=\"#fff9db\"/><text x=\"90\" y=\"363\" font-size=\"28\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">ich bin · sie sind</text></svg>",
+   "bildAlt": "Merkwörter in Gruppen: ih, v, i und nn, dazu und, aber, sehr, ich bin und sie sind"
+  },
+  {
+   "titel": "Artikel",
+   "text": "**der, die, das** sind bestimmte Artikel. **ein, eine** sind unbestimmte Artikel.\n\n- **der** wird zu **ein**\n- **die** wird zu **eine**\n- **das** wird zu **ein**\n\nIst etwas neu, sagst du ein oder eine. Kennst du es schon, sagst du der, die oder das.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" width=\"420\" height=\"220\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"420\" height=\"220\" fill=\"#ffffff\"/><rect x=\"6\" y=\"6\" width=\"408\" height=\"64\" rx=\"14\" fill=\"#fff3e6\"/><text x=\"22\" y=\"51\" font-size=\"32\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">🐟</text><text x=\"80\" y=\"48\" font-size=\"26\" font-weight=\"bold\" fill=\"#1b5fbf\" text-anchor=\"start\">der Fisch</text><text x=\"238\" y=\"48\" font-size=\"26\" font-weight=\"bold\" fill=\"#1b5fbf\" text-anchor=\"start\">ein Fisch</text><rect x=\"6\" y=\"78\" width=\"408\" height=\"64\" rx=\"14\" fill=\"#eaf3ff\"/><text x=\"22\" y=\"123\" font-size=\"32\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">🐭</text><text x=\"80\" y=\"120\" font-size=\"26\" font-weight=\"bold\" fill=\"#b3261e\" text-anchor=\"start\">die Maus</text><text x=\"238\" y=\"120\" font-size=\"26\" font-weight=\"bold\" fill=\"#b3261e\" text-anchor=\"start\">eine Maus</text><rect x=\"6\" y=\"150\" width=\"408\" height=\"64\" rx=\"14\" fill=\"#ecf8ee\"/><text x=\"22\" y=\"195\" font-size=\"32\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">⛵</text><text x=\"80\" y=\"192\" font-size=\"26\" font-weight=\"bold\" fill=\"#17703a\" text-anchor=\"start\">das Boot</text><text x=\"238\" y=\"192\" font-size=\"26\" font-weight=\"bold\" fill=\"#17703a\" text-anchor=\"start\">ein Boot</text></svg>",
+   "bildAlt": "der Fisch und ein Fisch, die Maus und eine Maus, das Boot und ein Boot"
+  },
+  {
+   "titel": "Einzahl und Mehrzahl",
+   "text": "Einzahl ist eins. Mehrzahl sind viele. In der Mehrzahl heißt es immer **die**. Sprich **zwei** davor.\n\n- der Hund, die Hunde\n- das Kind, die Kinder\n- der Baum, die Bäume\n- die Blume, die Blumen\n\nAus a, o, u wird manchmal ä, ö, ü.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 148\" width=\"420\" height=\"148\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"420\" height=\"148\" fill=\"#ffffff\"/><rect x=\"6\" y=\"6\" width=\"408\" height=\"64\" rx=\"14\" fill=\"#fff3e6\"/><text x=\"22\" y=\"51\" font-size=\"32\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">🐶</text><text x=\"90\" y=\"48\" font-size=\"28\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">ein Hund</text><rect x=\"6\" y=\"78\" width=\"408\" height=\"64\" rx=\"14\" fill=\"#eaf3ff\"/><text x=\"22\" y=\"123\" font-size=\"30\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">🐶🐶🐶</text><text x=\"180\" y=\"120\" font-size=\"28\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">die Hunde</text></svg>",
+   "bildAlt": "ein Hund, die Hunde"
+  },
+  {
+   "titel": "Zusammengesetzte Nomen",
+   "text": "Zwei Nomen werden ein Wort: die Hand + der Schuh = **der Handschuh**.\n\n- Der Artikel kommt vom **letzten** Wort.\n- Du schreibst alles zusammen.\n- Nur vorne ist ein großer Buchstabe.\n\nManchmal hörst du in der Mitte ein n: der Blumentopf. Sprich das neue Wort leise vor dich hin.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 148\" width=\"420\" height=\"148\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"420\" height=\"148\" fill=\"#ffffff\"/><rect x=\"6\" y=\"6\" width=\"408\" height=\"64\" rx=\"14\" fill=\"#fff3e6\"/><text x=\"30\" y=\"51\" font-size=\"32\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">✋ + 👞</text><text x=\"190\" y=\"48\" font-size=\"32\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">= 🧤</text><rect x=\"6\" y=\"78\" width=\"408\" height=\"64\" rx=\"14\" fill=\"#eaf3ff\"/><text x=\"30\" y=\"120\" font-size=\"30\" font-weight=\"bold\" fill=\"#1b5fbf\" text-anchor=\"start\">der</text><text x=\"95\" y=\"120\" font-size=\"30\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">Handschuh</text></svg>",
+   "bildAlt": "Hand und Schuh ergeben der Handschuh"
+  },
+  {
+   "titel": "Nomen groß schreiben",
+   "text": "Nomen sind Menschen, Tiere, Pflanzen und Dinge. Passt **der, die** oder **das** davor? Dann schreibst du groß.\n\nTu-Wörter wie rufen und Wie-Wörter wie schön bleiben klein.\n\nAm Satzanfang schreibst du immer groß. Am Ende steht ein Punkt. Prüfe jeden Satz noch einmal.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 152\" width=\"420\" height=\"152\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"420\" height=\"152\" fill=\"#ffffff\"/><rect x=\"6\" y=\"6\" width=\"408\" height=\"70\" rx=\"14\" fill=\"#fff3e6\"/><text x=\"30\" y=\"55\" font-size=\"38\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">👩  🐶  🌷  ⚽</text><rect x=\"6\" y=\"84\" width=\"408\" height=\"62\" rx=\"14\" fill=\"#eaf3ff\"/><text x=\"30\" y=\"125\" font-size=\"28\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">Der Hund holt den Ball.</text></svg>",
+   "bildAlt": "Mensch, Tier, Pflanze und Ding; der Satz: Der Hund holt den Ball."
+  },
+  {
+   "titel": "Checkliste für morgen",
+   "text": "**Ich kann:**\n\n- die Merkwörter richtig schreiben\n- der, die, das und ein, eine finden\n- Einzahl und Mehrzahl bilden\n- zwei Nomen zusammensetzen\n- Nomen groß schreiben\n\nPacke am Abend deine Stifte ein. Lies in der Arbeit jede Aufgabe genau. Du hast geübt, das hilft dir!"
+  }
+ ],
+ "aufgaben": [
+  {
+   "typ": "kurz",
+   "abschnitt": "Blitz-Check",
+   "frage": "Blitz-Check, Diktat 1: Hör zu und schreibe. Das ist ein Wort.",
+   "info": "**ihr:** vorne **ih**, hinten **r**. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "ihr",
+   "gross": true,
+   "vorlesen": {
+    "text": "ihr. Ich zeige ihr den Weg. ihr.",
+    "sprache": "de-DE"
+   },
+   "lesen": "Merkwörter"
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "Blitz-Check",
+   "frage": "Blitz-Check, Diktat 2: Hör zu und schreibe. Das ist ein Wort.",
+   "info": "**von:** Vorne klingt es wie f. Du schreibst **v**. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "von",
+   "gross": true,
+   "vorlesen": {
+    "text": "von. Der Gruß ist von uns. von.",
+    "sprache": "de-DE"
+   },
+   "lesen": "Merkwörter"
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "Blitz-Check",
+   "frage": "Blitz-Check, Diktat 3: Hör zu und schreibe. Das sind zwei Wörter.",
+   "info": "**sie sind:** Das sind zwei Wörter. **sie** mit ie, **sind** mit d am Ende.",
+   "richtig": [
+    "sie sind",
+    "Sie sind"
+   ],
+   "gross": true,
+   "vorlesen": {
+    "text": "sie sind. Sie sind schon da. sie sind.",
+    "sprache": "de-DE"
+   },
+   "lesen": "Merkwörter"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "Blitz-Check",
+   "frage": "Blitz-Check: 🍋 Welcher Artikel passt zu **Zitrone**?",
+   "info": "**die Zitrone**",
+   "antworten": [
+    "der",
+    "die",
+    "das"
+   ],
+   "richtig": 1,
+   "mischen": false,
+   "lesen": "Artikel"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "Blitz-Check",
+   "frage": "Blitz-Check: Aus **das Schiff** wird …",
+   "info": "Bei **das** heißt es **ein**.",
+   "antworten": [
+    "ein Schiff",
+    "eine Schiff"
+   ],
+   "richtig": 0,
+   "mischen": false,
+   "lesen": "Artikel"
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "Blitz-Check",
+   "frage": "Blitz-Check: Eins: **der Zaun**. Viele: Schreibe mit Artikel.",
+   "info": "**die Zäune**",
+   "richtig": [
+    "die Zäune",
+    "Die Zäune"
+   ],
+   "gross": true,
+   "lesen": "Einzahl und Mehrzahl"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "Blitz-Check",
+   "frage": "Blitz-Check: Viele: **die Pilze**. Wie heißt es bei einem?",
+   "info": "**der Pilz**",
+   "antworten": [
+    "der Pilz",
+    "die Pilz",
+    "der Pilze"
+   ],
+   "richtig": 0,
+   "lesen": "Einzahl und Mehrzahl"
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "Blitz-Check",
+   "frage": "Blitz-Check: **der Honig** + **das Brot** = ?\nSchreibe mit Artikel.",
+   "info": "**das Honigbrot**",
+   "richtig": [
+    "das Honigbrot",
+    "Das Honigbrot"
+   ],
+   "gross": true,
+   "lesen": "Zusammengesetzte Nomen"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "Blitz-Check",
+   "frage": "Blitz-Check: **der Ofen** + **das Rohr**. Welcher Artikel passt zu **Ofenrohr**?",
+   "info": "Das letzte Wort ist **das Rohr**, also **das Ofenrohr**.",
+   "antworten": [
+    "der",
+    "die",
+    "das"
+   ],
+   "richtig": 2,
+   "mischen": false,
+   "lesen": "Zusammengesetzte Nomen"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "Blitz-Check",
+   "frage": "Blitz-Check: Welche Wörter sind **Nomen**?",
+   "info": "**die Wolke**, **der Pinsel**",
+   "antworten": [
+    "wolke",
+    "pinsel",
+    "pfeifen",
+    "leise"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "lesen": "Nomen groß schreiben"
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "Blitz-Check",
+   "frage": "Blitz-Check: Schreibe den Satz richtig.\n\n**die eule sitzt im baum.**",
+   "info": "Richtig: **Die Eule sitzt im Baum.**",
+   "richtig": "Die Eule sitzt im Baum.",
+   "gross": true,
+   "lesen": "Nomen groß schreiben"
+  }
+ ],
+ "termin": "2026-12-10",
+ "reihenfolge": 8,
+ "gruppe": "Deutscharbeit 10.12.2026",
+ "dauerhaft": false,
+ "probe": false,
+ "karte": {
+  "titel": "Blitz-Karte",
+  "motiv": "⚡",
+  "text": "Alles noch einmal kurz wiederholt."
+ }
+}

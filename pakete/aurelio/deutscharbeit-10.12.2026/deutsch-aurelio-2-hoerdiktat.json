@@ -1,0 +1,353 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": "aurelio",
+ "id": "deutsch-aurelio-2-hoerdiktat",
+ "titel": "Merkwörter: Hördiktat",
+ "fach": "Deutsch",
+ "klasse": "2",
+ "beschreibung": "Merkwörter anhören und richtig schreiben, erst einzeln, dann zu zweit.",
+ "hinweis": "Mach den Ton an. Du kannst jedes Wort so oft anhören, wie du willst.",
+ "lernblatt": [
+  {
+   "titel": "So geht das Hördiktat",
+   "text": "Tippe auf **Anhören**. Du hörst das Wort, dann einen Satz, dann noch einmal das Wort.\n\n- Schreibe **nur das Merkwort**.\n- Du darfst so oft hören, wie du willst.\n- Kein Ton? Dann liest dir Mama oder Papa den Text vor.",
+   "merke": "Erst genau hören, dann schreiben, dann prüfen.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 238\" width=\"420\" height=\"238\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"420\" height=\"238\" fill=\"#ffffff\"/><rect x=\"6\" y=\"6\" width=\"408\" height=\"70\" rx=\"14\" fill=\"#fff3e6\"/><text x=\"30\" y=\"55\" font-size=\"36\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">👂</text><text x=\"100\" y=\"52\" font-size=\"30\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">1. Hören</text><rect x=\"6\" y=\"84\" width=\"408\" height=\"70\" rx=\"14\" fill=\"#eaf3ff\"/><text x=\"30\" y=\"133\" font-size=\"36\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">✏️</text><text x=\"100\" y=\"130\" font-size=\"30\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">2. Schreiben</text><rect x=\"6\" y=\"162\" width=\"408\" height=\"70\" rx=\"14\" fill=\"#ecf8ee\"/><text x=\"30\" y=\"211\" font-size=\"36\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">🔍</text><text x=\"100\" y=\"208\" font-size=\"30\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">3. Prüfen</text></svg>",
+   "bildAlt": "Drei Schritte: hören, schreiben, prüfen"
+  },
+  {
+   "titel": "Prüfe jedes Wort",
+   "text": "Schau dein Wort Buchstabe für Buchstabe an:\n\n- Fehlt ein **h**? ihn, ihm, ihr, ihnen, sehr\n- Vorne ein **v**? von, vom, vor\n- Nur **i**? wir, dir, mir\n- Zwei **n**? wenn, dann\n- Zwei Wörter? ich bin, sie sind",
+   "merke": "Merkwörter schreibst du klein. Nur am Satzanfang groß."
+  }
+ ],
+ "aufgaben": [
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Ein Merkwort schreiben",
+   "frage": "Wort 1: Hör zu und schreibe das Merkwort.",
+   "info": "**und:** Am Ende klingt es wie t. Du schreibst **d**. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "und",
+   "gross": true,
+   "vorlesen": {
+    "text": "und. Tim und Lea singen. und.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Ein Merkwort schreiben",
+   "frage": "Wort 2: Hör zu und schreibe das Merkwort.",
+   "info": "**wir:** Langes i, aber nur **i** (kein ie). Als einzelnes Wort schreibst du es klein.",
+   "richtig": "wir",
+   "gross": true,
+   "vorlesen": {
+    "text": "wir. Am Abend lesen wir. wir.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Ein Merkwort schreiben",
+   "frage": "Wort 3: Hör zu und schreibe das Merkwort.",
+   "info": "**ihn:** vorne **ih**, hinten **n**. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "ihn",
+   "gross": true,
+   "vorlesen": {
+    "text": "ihn. Der Ball ist weg, ich suche ihn. ihn.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Ein Merkwort schreiben",
+   "frage": "Wort 4: Hör zu und schreibe das Merkwort.",
+   "info": "**dann:** mit **nn**. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "dann",
+   "gross": true,
+   "vorlesen": {
+    "text": "dann. Erst waschen, dann essen. dann.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Ein Merkwort schreiben",
+   "frage": "Wort 5: Hör zu und schreibe das Merkwort.",
+   "info": "**von:** Vorne klingt es wie f. Du schreibst **v**. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "von",
+   "gross": true,
+   "vorlesen": {
+    "text": "von. Das Geschenk ist von Papa. von.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Ein Merkwort schreiben",
+   "frage": "Wort 6: Hör zu und schreibe das Merkwort.",
+   "info": "**ich bin:** zwei Wörter. **bin** hat nur ein n.",
+   "richtig": [
+    "ich bin",
+    "Ich bin"
+   ],
+   "gross": true,
+   "vorlesen": {
+    "text": "ich bin. Ich bin heute sehr froh. ich bin.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Ein Merkwort schreiben",
+   "frage": "Wort 7: Hör zu und schreibe das Merkwort.",
+   "info": "**sehr:** Das **h** hörst du nicht. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "sehr",
+   "gross": true,
+   "vorlesen": {
+    "text": "sehr. Der Berg ist sehr hoch. sehr.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Ein Merkwort schreiben",
+   "frage": "Wort 8: Hör zu und schreibe das Merkwort.",
+   "info": "**ihr:** vorne **ih**, hinten **r**. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "ihr",
+   "gross": true,
+   "vorlesen": {
+    "text": "ihr. Mia hat Durst, ich gebe ihr Wasser. ihr.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Ein Merkwort schreiben",
+   "frage": "Wort 9: Hör zu und schreibe das Merkwort.",
+   "info": "**wenn:** mit **nn**. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "wenn",
+   "gross": true,
+   "vorlesen": {
+    "text": "wenn. Ich winke, wenn der Bus kommt. wenn.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Ein Merkwort schreiben",
+   "frage": "Wort 10: Hör zu und schreibe das Merkwort.",
+   "info": "**dir:** nur **i**, kein ie. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "dir",
+   "gross": true,
+   "vorlesen": {
+    "text": "dir. Ich schenke dir eine Blume. dir.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Ein Merkwort schreiben",
+   "frage": "Wort 11: Hör zu und schreibe das Merkwort.",
+   "info": "**vor:** vorne **v**, hinten **r**. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "vor",
+   "gross": true,
+   "vorlesen": {
+    "text": "vor. Die Katze wartet vor dem Haus. vor.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Ein Merkwort schreiben",
+   "frage": "Wort 12: Hör zu und schreibe das Merkwort.",
+   "info": "**ihnen:** vorne **ih**, dann **nen**. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "ihnen",
+   "gross": true,
+   "vorlesen": {
+    "text": "ihnen. Die Gäste kommen, ich öffne ihnen die Tür. ihnen.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Ein Merkwort schreiben",
+   "frage": "Wort 13: Hör zu und schreibe das Merkwort.",
+   "info": "**aber:** nur **ein b**. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "aber",
+   "gross": true,
+   "vorlesen": {
+    "text": "aber. Der Hund ist klein, aber schnell. aber.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Ein Merkwort schreiben",
+   "frage": "Wort 14: Hör zu und schreibe das Merkwort.",
+   "info": "**mir:** nur **i**, kein ie. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "mir",
+   "gross": true,
+   "vorlesen": {
+    "text": "mir. Kannst du mir helfen? mir.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Ein Merkwort schreiben",
+   "frage": "Wort 15: Hör zu und schreibe das Merkwort.",
+   "info": "**vom:** vorne **v**, hinten **m**. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "vom",
+   "gross": true,
+   "vorlesen": {
+    "text": "vom. Ich komme gerade vom Spielplatz. vom.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Ein Merkwort schreiben",
+   "frage": "Wort 16: Hör zu und schreibe das Merkwort.",
+   "info": "**sie sind:** Das sind zwei Wörter. **sie** mit ie, **sind** mit d am Ende.",
+   "richtig": [
+    "sie sind",
+    "Sie sind"
+   ],
+   "gross": true,
+   "vorlesen": {
+    "text": "sie sind. Die Kinder lachen, sie sind froh. sie sind.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Ein Merkwort schreiben",
+   "frage": "Wort 17: Hör zu und schreibe das Merkwort.",
+   "info": "**ihm:** vorne **ih**, hinten **m**. Als einzelnes Wort schreibst du es klein.",
+   "richtig": "ihm",
+   "gross": true,
+   "vorlesen": {
+    "text": "ihm. Opa friert, ich bringe ihm die Decke. ihm.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "B – Zwei Wörter schreiben",
+   "frage": "Wörterpaar 1: Hör zu und schreibe die **zwei Wörter**.",
+   "info": "Richtig: **und dann**. **und:** Am Ende klingt es wie t. Du schreibst **d**. **dann:** mit **nn**.",
+   "richtig": "und dann",
+   "gross": true,
+   "vorlesen": {
+    "text": "und dann. Erst lesen wir und dann malen wir. und dann.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "B – Zwei Wörter schreiben",
+   "frage": "Wörterpaar 2: Hör zu und schreibe die **zwei Wörter**.",
+   "info": "Richtig: **von mir**. **von:** Vorne klingt es wie f. Du schreibst **v**. **mir:** nur **i**, kein ie.",
+   "richtig": "von mir",
+   "gross": true,
+   "vorlesen": {
+    "text": "von mir. Das Bild ist von mir. von mir.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "B – Zwei Wörter schreiben",
+   "frage": "Wörterpaar 3: Hör zu und schreibe die **zwei Wörter**.",
+   "info": "Richtig: **vor ihm**. **vor:** vorne **v**, hinten **r**. **ihm:** vorne **ih**, hinten **m**.",
+   "richtig": "vor ihm",
+   "gross": true,
+   "vorlesen": {
+    "text": "vor ihm. Der Ball liegt vor ihm. vor ihm.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "B – Zwei Wörter schreiben",
+   "frage": "Wörterpaar 4: Hör zu und schreibe die **zwei Wörter**.",
+   "info": "Richtig: **aber wir**. **aber:** nur **ein b**. **wir:** Langes i, aber nur **i** (kein ie).",
+   "richtig": "aber wir",
+   "gross": true,
+   "vorlesen": {
+    "text": "aber wir. Es regnet, aber wir gehen raus. aber wir.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "B – Zwei Wörter schreiben",
+   "frage": "Wörterpaar 5: Hör zu und schreibe die **zwei Wörter**.",
+   "info": "Richtig: **von ihnen**. **von:** Vorne klingt es wie f. Du schreibst **v**. **ihnen:** vorne **ih**, dann **nen**.",
+   "richtig": "von ihnen",
+   "gross": true,
+   "vorlesen": {
+    "text": "von ihnen. Ich habe Post von ihnen. von ihnen.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "B – Zwei Wörter schreiben",
+   "frage": "Wörterpaar 6: Hör zu und schreibe die **zwei Wörter**.",
+   "info": "Richtig: **vor dir**. **vor:** vorne **v**, hinten **r**. **dir:** nur **i**, kein ie.",
+   "richtig": "vor dir",
+   "gross": true,
+   "vorlesen": {
+    "text": "vor dir. Der Stuhl steht vor dir. vor dir.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "B – Zwei Wörter schreiben",
+   "frage": "Wörterpaar 7: Hör zu und schreibe die **zwei Wörter**.",
+   "info": "Richtig: **mit ihr**. **ihr:** vorne **ih**, hinten **r**.",
+   "richtig": "mit ihr",
+   "gross": true,
+   "vorlesen": {
+    "text": "mit ihr. Ich spiele mit ihr. mit ihr.",
+    "sprache": "de-DE"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "B – Zwei Wörter schreiben",
+   "frage": "Wörterpaar 8: Hör zu und schreibe die **zwei Wörter**.",
+   "info": "Richtig: **wenn du**. **wenn:** mit **nn**.",
+   "richtig": "wenn du",
+   "gross": true,
+   "vorlesen": {
+    "text": "wenn du. Ich komme, wenn du willst. wenn du.",
+    "sprache": "de-DE"
+   }
+  }
+ ],
+ "nachlesen": {
+  "A – Ein Merkwort schreiben": [
+   "Prüfe jedes Wort",
+   "So geht das Hördiktat"
+  ],
+  "B – Zwei Wörter schreiben": [
+   "Prüfe jedes Wort",
+   "So geht das Hördiktat"
+  ]
+ },
+ "termin": "2026-12-10",
+ "reihenfolge": 2,
+ "gruppe": "Deutscharbeit 10.12.2026",
+ "dauerhaft": false,
+ "probe": false,
+ "karte": {
+  "titel": "Super-Ohr",
+  "motiv": "👂",
+  "text": "Genau hingehört und richtig geschrieben."
+ }
+}

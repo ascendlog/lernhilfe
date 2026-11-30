@@ -1,0 +1,463 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": "aurelio",
+ "id": "deutsch-aurelio-6-nomen",
+ "titel": "Nomen erkennen und großschreiben",
+ "fach": "Deutsch",
+ "klasse": "2",
+ "beschreibung": "Nomen finden, mit der Artikel-Probe prüfen und ganze Sätze richtig schreiben.",
+ "lernblatt": [
+  {
+   "titel": "Was ist ein Nomen?",
+   "text": "Nomen sind Wörter für **Menschen, Tiere, Pflanzen** und **Dinge**.\n\nNomen schreibst du **groß**.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 292\" width=\"420\" height=\"292\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"420\" height=\"292\" fill=\"#ffffff\"/><rect x=\"6\" y=\"6\" width=\"408\" height=\"64\" rx=\"14\" fill=\"#fff3e6\"/><text x=\"24\" y=\"50\" font-size=\"32\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">👩</text><text x=\"80\" y=\"47\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">Mensch:</text><text x=\"220\" y=\"47\" font-size=\"26\" font-weight=\"bold\" fill=\"#b3261e\" text-anchor=\"start\">die Frau</text><rect x=\"6\" y=\"78\" width=\"408\" height=\"64\" rx=\"14\" fill=\"#eaf3ff\"/><text x=\"24\" y=\"122\" font-size=\"32\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">🐶</text><text x=\"80\" y=\"119\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">Tier:</text><text x=\"220\" y=\"119\" font-size=\"26\" font-weight=\"bold\" fill=\"#1b5fbf\" text-anchor=\"start\">der Hund</text><rect x=\"6\" y=\"150\" width=\"408\" height=\"64\" rx=\"14\" fill=\"#ecf8ee\"/><text x=\"24\" y=\"194\" font-size=\"32\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">🌷</text><text x=\"80\" y=\"191\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">Pflanze:</text><text x=\"220\" y=\"191\" font-size=\"26\" font-weight=\"bold\" fill=\"#b3261e\" text-anchor=\"start\">die Blume</text><rect x=\"6\" y=\"222\" width=\"408\" height=\"64\" rx=\"14\" fill=\"#fdeef0\"/><text x=\"24\" y=\"266\" font-size=\"32\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">⚽</text><text x=\"80\" y=\"263\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">Ding:</text><text x=\"220\" y=\"263\" font-size=\"26\" font-weight=\"bold\" fill=\"#1b5fbf\" text-anchor=\"start\">der Ball</text></svg>",
+   "bildAlt": "Mensch: die Frau, Tier: der Hund, Pflanze: die Blume, Ding: der Ball"
+  },
+  {
+   "titel": "Die Artikel-Probe",
+   "text": "Passt **der, die** oder **das** davor? Dann ist es ein **Nomen**.\n\n- **der Baum:** passt, also groß.\n- **hüpfen:** Das kannst du tun. Kein Nomen.\n- **schön:** So kann etwas sein. Kein Nomen.",
+   "merke": "Tu-Wörter und Wie-Wörter schreibst du im Satz klein."
+  },
+  {
+   "titel": "Der Satzanfang",
+   "text": "Am **Satzanfang** schreibst du **immer groß**.\n\nAm Ende steht ein Punkt.\n\n**D**er **H**ase hüpft im **G**ras.",
+   "merke": "Groß: der Satzanfang und alle Nomen."
+  }
+ ],
+ "aufgaben": [
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welche Wörter sind Nomen?",
+   "frage": "Welche Wörter sind **Nomen**? Mach die Artikel-Probe.",
+   "info": "Nomen sind: **Maus**, **Blume**, **Lampe**. Sie schreibt man groß.",
+   "antworten": [
+    "maus",
+    "blume",
+    "lampe",
+    "hüpfen",
+    "schön"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welche Wörter sind Nomen?",
+   "frage": "Welche Wörter sind **Nomen**? Mach die Artikel-Probe.",
+   "info": "Nomen sind: **Arzt**, **Gurke**. Sie schreibt man groß.",
+   "antworten": [
+    "arzt",
+    "gurke",
+    "schwimmen",
+    "schnell",
+    "müde"
+   ],
+   "richtig": [
+    0,
+    1
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welche Wörter sind Nomen?",
+   "frage": "Welche Wörter sind **Nomen**? Mach die Artikel-Probe.",
+   "info": "Nomen sind: **Buch**, **Pilz**, **Tante**. Sie schreibt man groß.",
+   "antworten": [
+    "buch",
+    "pilz",
+    "tante",
+    "malen",
+    "kalt",
+    "warm"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welche Wörter sind Nomen?",
+   "frage": "Welche Wörter sind **Nomen**? Mach die Artikel-Probe.",
+   "info": "Nomen sind: **Wiese**, **Schuh**. Sie schreibt man groß.",
+   "antworten": [
+    "wiese",
+    "schuh",
+    "tanzen",
+    "lustig",
+    "klettern",
+    "frech"
+   ],
+   "richtig": [
+    0,
+    1
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welche Wörter sind Nomen?",
+   "frage": "Welche Wörter sind **Nomen**? Mach die Artikel-Probe.",
+   "info": "Nomen sind: **Onkel**, **Ameise**, **Teller**. Sie schreibt man groß.",
+   "antworten": [
+    "onkel",
+    "ameise",
+    "teller",
+    "singen",
+    "leise"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welche Wörter sind Nomen?",
+   "frage": "Welche Wörter sind **Nomen**? Mach die Artikel-Probe.",
+   "info": "Nomen sind: **Igel**, **Tanne**. Sie schreibt man groß.",
+   "antworten": [
+    "igel",
+    "tanne",
+    "kochen",
+    "weich",
+    "rufen"
+   ],
+   "richtig": [
+    0,
+    1
+   ]
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "B – Mensch, Tier, Pflanze oder Ding?",
+   "frage": "Wohin gehört das Nomen?",
+   "info": "der Bäcker: **Mensch**, die Eule: **Tier**, die Tulpe: **Pflanze**, der Eimer: **Ding**",
+   "paare": [
+    [
+     "der Bäcker",
+     "Mensch"
+    ],
+    [
+     "die Eule",
+     "Tier"
+    ],
+    [
+     "die Tulpe",
+     "Pflanze"
+    ],
+    [
+     "der Eimer",
+     "Ding"
+    ]
+   ]
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "B – Mensch, Tier, Pflanze oder Ding?",
+   "frage": "Wohin gehört das Nomen?",
+   "info": "die Schere: **Ding**, die Tante: **Mensch**, die Tanne: **Pflanze**, der Dachs: **Tier**",
+   "paare": [
+    [
+     "die Schere",
+     "Ding"
+    ],
+    [
+     "die Tante",
+     "Mensch"
+    ],
+    [
+     "die Tanne",
+     "Pflanze"
+    ],
+    [
+     "der Dachs",
+     "Tier"
+    ]
+   ]
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "B – Mensch, Tier, Pflanze oder Ding?",
+   "frage": "Wohin gehört das Nomen?",
+   "info": "das Gras: **Pflanze**, der Löffel: **Ding**, das Baby: **Mensch**, die Ameise: **Tier**",
+   "paare": [
+    [
+     "das Gras",
+     "Pflanze"
+    ],
+    [
+     "der Löffel",
+     "Ding"
+    ],
+    [
+     "das Baby",
+     "Mensch"
+    ],
+    [
+     "die Ameise",
+     "Tier"
+    ]
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Welcher Satz ist richtig?",
+   "frage": "Welcher Satz ist **richtig** geschrieben?",
+   "info": "Groß sind der Satzanfang und die Nomen: **Die Maus frisst Käse.**",
+   "antworten": [
+    "Die Maus frisst Käse.",
+    "die Maus frisst Käse.",
+    "Die maus Frisst käse."
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Welcher Satz ist richtig?",
+   "frage": "Welcher Satz ist **richtig** geschrieben?",
+   "info": "Groß sind der Satzanfang und die Nomen: **Mein Opa angelt im See.**",
+   "antworten": [
+    "Mein Opa angelt im See.",
+    "Mein opa angelt im See.",
+    "Mein Opa Angelt im see."
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Welcher Satz ist richtig?",
+   "frage": "Welcher Satz ist **richtig** geschrieben?",
+   "info": "Groß sind der Satzanfang und die Nomen: **Das Kind baut einen Turm.**",
+   "antworten": [
+    "Das Kind baut einen Turm.",
+    "das Kind baut einen turm.",
+    "Das kind Baut einen Turm."
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Welcher Satz ist richtig?",
+   "frage": "Welcher Satz ist **richtig** geschrieben?",
+   "info": "Groß sind der Satzanfang und die Nomen: **Im Garten blüht eine Rose.**",
+   "antworten": [
+    "Im Garten blüht eine Rose.",
+    "Im garten blüht eine Rose.",
+    "Im Garten Blüht eine rose."
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Welcher Satz ist richtig?",
+   "frage": "Welcher Satz ist **richtig** geschrieben?",
+   "info": "Groß sind der Satzanfang und die Nomen: **Der Vogel hat bunte Federn.**",
+   "antworten": [
+    "Der Vogel hat bunte Federn.",
+    "Der Vogel hat Bunte federn.",
+    "der vogel hat bunte Federn."
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Welcher Satz ist richtig?",
+   "frage": "Welcher Satz ist **richtig** geschrieben?",
+   "info": "Groß sind der Satzanfang und die Nomen: **Am Morgen kräht der Hahn.**",
+   "antworten": [
+    "Am Morgen kräht der Hahn.",
+    "am Morgen kräht der hahn.",
+    "Am morgen Kräht der Hahn."
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Welcher Satz ist richtig?",
+   "frage": "Welcher Satz ist **richtig** geschrieben?",
+   "info": "Groß sind der Satzanfang und die Nomen: **Lea trinkt warmen Kakao.**",
+   "antworten": [
+    "Lea trinkt warmen Kakao.",
+    "lea trinkt warmen Kakao.",
+    "Lea trinkt Warmen kakao."
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Welcher Satz ist richtig?",
+   "frage": "Welcher Satz ist **richtig** geschrieben?",
+   "info": "Groß sind der Satzanfang und die Nomen: **Die Eule schläft am Tag.**",
+   "antworten": [
+    "Die Eule schläft am Tag.",
+    "Die eule schläft am tag.",
+    "Die Eule Schläft am Tag."
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Welche Wörter musst du groß schreiben?",
+   "frage": "Welche Wörter schreibst du **groß**?\n\nder vogel singt im baum.",
+   "info": "Groß: **Der**, **Vogel**, **Baum**. Denk an den Satzanfang.",
+   "antworten": [
+    "der",
+    "vogel",
+    "singt",
+    "im",
+    "baum"
+   ],
+   "richtig": [
+    0,
+    1,
+    4
+   ],
+   "mischen": false
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Welche Wörter musst du groß schreiben?",
+   "frage": "Welche Wörter schreibst du **groß**?\n\nmeine oma strickt einen schal.",
+   "info": "Groß: **Meine**, **Oma**, **Schal**. Denk an den Satzanfang.",
+   "antworten": [
+    "meine",
+    "oma",
+    "strickt",
+    "einen",
+    "schal"
+   ],
+   "richtig": [
+    0,
+    1,
+    4
+   ],
+   "mischen": false
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Welche Wörter musst du groß schreiben?",
+   "frage": "Welche Wörter schreibst du **groß**?\n\nwir sehen einen bunten drachen.",
+   "info": "Groß: **Wir**, **Drachen**. Denk an den Satzanfang.",
+   "antworten": [
+    "wir",
+    "sehen",
+    "einen",
+    "bunten",
+    "drachen"
+   ],
+   "richtig": [
+    0,
+    4
+   ],
+   "mischen": false
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Welche Wörter musst du groß schreiben?",
+   "frage": "Welche Wörter schreibst du **groß**?\n\nim teich schwimmt ein fisch.",
+   "info": "Groß: **Im**, **Teich**, **Fisch**. Denk an den Satzanfang.",
+   "antworten": [
+    "im",
+    "teich",
+    "schwimmt",
+    "ein",
+    "fisch"
+   ],
+   "richtig": [
+    0,
+    1,
+    4
+   ],
+   "mischen": false
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "E – Schreibe den Satz richtig",
+   "frage": "Hier ist alles klein geschrieben. Schreibe den Satz richtig.\n\n**der hase frisst gras.**",
+   "tipp": "Satzanfang groß. Dann die Artikel-Probe.",
+   "info": "Richtig: **Der Hase frisst Gras.** Groß: Der, Hase, Gras.",
+   "richtig": "Der Hase frisst Gras.",
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "E – Schreibe den Satz richtig",
+   "frage": "Hier ist alles klein geschrieben. Schreibe den Satz richtig.\n\n**opa liest ein buch.**",
+   "tipp": "Satzanfang groß. Dann die Artikel-Probe.",
+   "info": "Richtig: **Opa liest ein Buch.** Groß: Opa, Buch.",
+   "richtig": "Opa liest ein Buch.",
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "E – Schreibe den Satz richtig",
+   "frage": "Hier ist alles klein geschrieben. Schreibe den Satz richtig.\n\n**die sonne ist warm.**",
+   "tipp": "Satzanfang groß. Dann die Artikel-Probe.",
+   "info": "Richtig: **Die Sonne ist warm.** Groß: Die, Sonne.",
+   "richtig": "Die Sonne ist warm.",
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "E – Schreibe den Satz richtig",
+   "frage": "Hier ist alles klein geschrieben. Schreibe den Satz richtig.\n\n**lisa malt ein haus.**",
+   "tipp": "Satzanfang groß. Dann die Artikel-Probe.",
+   "info": "Richtig: **Lisa malt ein Haus.** Groß: Lisa, Haus.",
+   "richtig": "Lisa malt ein Haus.",
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "E – Schreibe den Satz richtig",
+   "frage": "Hier ist alles klein geschrieben. Schreibe den Satz richtig.\n\n**das baby lacht laut.**",
+   "tipp": "Satzanfang groß. Dann die Artikel-Probe.",
+   "info": "Richtig: **Das Baby lacht laut.** Groß: Das, Baby.",
+   "richtig": "Das Baby lacht laut.",
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "E – Schreibe den Satz richtig",
+   "frage": "Hier ist alles klein geschrieben. Schreibe den Satz richtig.\n\n**im zoo brüllt ein tiger.**",
+   "tipp": "Satzanfang groß. Dann die Artikel-Probe.",
+   "info": "Richtig: **Im Zoo brüllt ein Tiger.** Groß: Im, Zoo, Tiger.",
+   "richtig": "Im Zoo brüllt ein Tiger.",
+   "gross": true
+  }
+ ],
+ "nachlesen": {
+  "A – Welche Wörter sind Nomen?": [
+   "Was ist ein Nomen?",
+   "Die Artikel-Probe"
+  ],
+  "B – Mensch, Tier, Pflanze oder Ding?": "Was ist ein Nomen?",
+  "C – Welcher Satz ist richtig?": [
+   "Der Satzanfang",
+   "Die Artikel-Probe"
+  ],
+  "D – Welche Wörter musst du groß schreiben?": [
+   "Der Satzanfang",
+   "Die Artikel-Probe"
+  ],
+  "E – Schreibe den Satz richtig": [
+   "Der Satzanfang",
+   "Die Artikel-Probe"
+  ]
+ },
+ "termin": "2026-12-10",
+ "reihenfolge": 6,
+ "gruppe": "Deutscharbeit 10.12.2026",
+ "dauerhaft": false,
+ "probe": false,
+ "karte": {
+  "titel": "Nomen-Detektiv",
+  "motiv": "🔎",
+  "text": "Du findest die Nomen und schreibst sie groß."
+ }
+}

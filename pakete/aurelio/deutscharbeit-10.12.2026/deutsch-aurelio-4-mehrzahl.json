@@ -1,0 +1,469 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": "aurelio",
+ "id": "deutsch-aurelio-4-mehrzahl",
+ "titel": "Nomen: Einzahl und Mehrzahl",
+ "fach": "Deutsch",
+ "klasse": "2",
+ "beschreibung": "Die Mehrzahl finden und schreiben und aus der Mehrzahl wieder die Einzahl bilden.",
+ "lernblatt": [
+  {
+   "titel": "Eins oder viele",
+   "text": "**Einzahl** heißt: **eins**. der Apfel, die Maus, das Auto\n\n**Mehrzahl** heißt: **zwei oder mehr**. die Äpfel, die Mäuse, die Autos",
+   "merke": "In der Mehrzahl heißt der Artikel immer die.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 238\" width=\"420\" height=\"238\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"420\" height=\"238\" fill=\"#ffffff\"/><rect x=\"6\" y=\"6\" width=\"408\" height=\"70\" rx=\"14\" fill=\"#fff3e6\"/><text x=\"26\" y=\"55\" font-size=\"34\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">🍎</text><text x=\"78\" y=\"51\" font-size=\"24\" font-weight=\"bold\" fill=\"#1b5fbf\" text-anchor=\"start\">der Apfel</text><text x=\"214\" y=\"51\" font-size=\"24\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">→</text><text x=\"246\" y=\"55\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">🍎🍎</text><text x=\"320\" y=\"51\" font-size=\"24\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">Äpfel</text><rect x=\"6\" y=\"84\" width=\"408\" height=\"70\" rx=\"14\" fill=\"#eaf3ff\"/><text x=\"26\" y=\"133\" font-size=\"34\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">🐭</text><text x=\"78\" y=\"129\" font-size=\"24\" font-weight=\"bold\" fill=\"#b3261e\" text-anchor=\"start\">die Maus</text><text x=\"214\" y=\"129\" font-size=\"24\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">→</text><text x=\"246\" y=\"133\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">🐭🐭</text><text x=\"320\" y=\"129\" font-size=\"24\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">Mäuse</text><rect x=\"6\" y=\"162\" width=\"408\" height=\"70\" rx=\"14\" fill=\"#ecf8ee\"/><text x=\"26\" y=\"211\" font-size=\"34\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">🚗</text><text x=\"78\" y=\"207\" font-size=\"24\" font-weight=\"bold\" fill=\"#17703a\" text-anchor=\"start\">das Auto</text><text x=\"214\" y=\"207\" font-size=\"24\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">→</text><text x=\"246\" y=\"211\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">🚗🚗</text><text x=\"320\" y=\"207\" font-size=\"24\" font-weight=\"bold\" fill=\"#1d1d1d\" text-anchor=\"start\">Autos</text></svg>",
+   "bildAlt": "der Apfel wird die Äpfel, die Maus wird die Mäuse, das Auto wird die Autos"
+  },
+  {
+   "titel": "So ändert sich das Wort",
+   "text": "Sprich das Wort mit **zwei** davor. Dann hörst du die Mehrzahl.\n\n- **e:** der Hund, die Hunde\n- **n** oder **en:** die Blume, die Blumen\n- **er:** das Kind, die Kinder\n- **s:** das Auto, die Autos\n- **ä, ö, ü:** der Baum, die Bäume\n- **gleich:** der Löffel, die Löffel"
+  }
+ ],
+ "aufgaben": [
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welche Mehrzahl ist richtig?",
+   "frage": "Eins: **das Pferd**. Viele: …?",
+   "info": "**das Pferd**, **die Pferde**.",
+   "antworten": [
+    "die Pferde",
+    "die Pferder",
+    "die Pferden"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welche Mehrzahl ist richtig?",
+   "frage": "Eins: **die Banane**. Viele: …?",
+   "info": "**die Banane**, **die Bananen**.",
+   "antworten": [
+    "die Bananen",
+    "die Bananes",
+    "die Bananer"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welche Mehrzahl ist richtig?",
+   "frage": "Eins: **das Huhn**. Viele: …?",
+   "info": "**das Huhn**, **die Hühner**.",
+   "antworten": [
+    "die Hühner",
+    "die Huhne",
+    "die Huhner"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welche Mehrzahl ist richtig?",
+   "frage": "Eins: **der Frosch**. Viele: …?",
+   "info": "**der Frosch**, **die Frösche**.",
+   "antworten": [
+    "die Frösche",
+    "die Froschen",
+    "die Froscher"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welche Mehrzahl ist richtig?",
+   "frage": "Eins: **das Zebra**. Viele: …?",
+   "info": "**das Zebra**, **die Zebras**.",
+   "antworten": [
+    "die Zebras",
+    "die Zebrase",
+    "die Zebrer"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welche Mehrzahl ist richtig?",
+   "frage": "Eins: **der Wurm**. Viele: …?",
+   "info": "**der Wurm**, **die Würmer**.",
+   "antworten": [
+    "die Würmer",
+    "die Wurmen",
+    "die Wurms"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welche Mehrzahl ist richtig?",
+   "frage": "Eins: **die Kuh**. Viele: …?",
+   "info": "**die Kuh**, **die Kühe**.",
+   "antworten": [
+    "die Kühe",
+    "die Kuhen",
+    "die Kuhs"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welche Mehrzahl ist richtig?",
+   "frage": "Eins: **das Rad**. Viele: …?",
+   "info": "**das Rad**, **die Räder**.",
+   "antworten": [
+    "die Räder",
+    "die Rade",
+    "die Rads"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welche Mehrzahl ist richtig?",
+   "frage": "Eins: **die Gabel**. Viele: …?",
+   "info": "**die Gabel**, **die Gabeln**.",
+   "antworten": [
+    "die Gabeln",
+    "die Gäbel",
+    "die Gabels"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Welche Mehrzahl ist richtig?",
+   "frage": "Eins: **der Wolf**. Viele: …?",
+   "info": "**der Wolf**, **die Wölfe**.",
+   "antworten": [
+    "die Wölfe",
+    "die Wolfen",
+    "die Wolfs"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "B – Verbinde Einzahl und Mehrzahl",
+   "frage": "Welche Mehrzahl gehört dazu?",
+   "info": "der Zug → **die Züge**; die Kerze → **die Kerzen**; das Nest → **die Nester**; der Schuh → **die Schuhe**",
+   "paare": [
+    [
+     "der Zug",
+     "die Züge"
+    ],
+    [
+     "die Kerze",
+     "die Kerzen"
+    ],
+    [
+     "das Nest",
+     "die Nester"
+    ],
+    [
+     "der Schuh",
+     "die Schuhe"
+    ]
+   ]
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "B – Verbinde Einzahl und Mehrzahl",
+   "frage": "Welche Mehrzahl gehört dazu?",
+   "info": "die Nase → **die Nasen**; das Dach → **die Dächer**; der Stuhl → **die Stühle**; das Sofa → **die Sofas**",
+   "paare": [
+    [
+     "die Nase",
+     "die Nasen"
+    ],
+    [
+     "das Dach",
+     "die Dächer"
+    ],
+    [
+     "der Stuhl",
+     "die Stühle"
+    ],
+    [
+     "das Sofa",
+     "die Sofas"
+    ]
+   ]
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "B – Verbinde Einzahl und Mehrzahl",
+   "frage": "Welche Mehrzahl gehört dazu?",
+   "info": "der Vogel → **die Vögel**; das Lamm → **die Lämmer**; die Tomate → **die Tomaten**; der Brief → **die Briefe**",
+   "paare": [
+    [
+     "der Vogel",
+     "die Vögel"
+    ],
+    [
+     "das Lamm",
+     "die Lämmer"
+    ],
+    [
+     "die Tomate",
+     "die Tomaten"
+    ],
+    [
+     "der Brief",
+     "die Briefe"
+    ]
+   ]
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "C – Schreibe die Mehrzahl",
+   "frage": "Eins: **das Schwein**. Viele: Schreibe mit Artikel.",
+   "info": "**das Schwein**, **die Schweine**. In der Mehrzahl: **die**.",
+   "richtig": [
+    "die Schweine",
+    "Die Schweine"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "C – Schreibe die Mehrzahl",
+   "frage": "Eins: **die Feder**. Viele: Schreibe mit Artikel.",
+   "info": "**die Feder**, **die Federn**. In der Mehrzahl: **die**.",
+   "richtig": [
+    "die Federn",
+    "Die Federn"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "C – Schreibe die Mehrzahl",
+   "frage": "Eins: **der Berg**. Viele: Schreibe mit Artikel.",
+   "info": "**der Berg**, **die Berge**. In der Mehrzahl: **die**.",
+   "richtig": [
+    "die Berge",
+    "Die Berge"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "C – Schreibe die Mehrzahl",
+   "frage": "Eins: **die Frau**. Viele: Schreibe mit Artikel.",
+   "info": "**die Frau**, **die Frauen**. In der Mehrzahl: **die**.",
+   "richtig": [
+    "die Frauen",
+    "Die Frauen"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "C – Schreibe die Mehrzahl",
+   "frage": "Eins: **das Ei**. Viele: Schreibe mit Artikel.",
+   "info": "**das Ei**, **die Eier**. In der Mehrzahl: **die**.",
+   "richtig": [
+    "die Eier",
+    "Die Eier"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "C – Schreibe die Mehrzahl",
+   "frage": "Eins: **das Feld**. Viele: Schreibe mit Artikel.",
+   "info": "**das Feld**, **die Felder**. In der Mehrzahl: **die**.",
+   "richtig": [
+    "die Felder",
+    "Die Felder"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "C – Schreibe die Mehrzahl",
+   "frage": "Eins: **die Hand**. Viele: Schreibe mit Artikel.",
+   "info": "**die Hand**, **die Hände**. In der Mehrzahl: **die**.",
+   "richtig": [
+    "die Hände",
+    "Die Hände"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "C – Schreibe die Mehrzahl",
+   "frage": "Eins: **der Hut**. Viele: Schreibe mit Artikel.",
+   "info": "**der Hut**, **die Hüte**. In der Mehrzahl: **die**.",
+   "richtig": [
+    "die Hüte",
+    "Die Hüte"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "C – Schreibe die Mehrzahl",
+   "frage": "Eins: **die Tasche**. Viele: Schreibe mit Artikel.",
+   "info": "**die Tasche**, **die Taschen**. In der Mehrzahl: **die**.",
+   "richtig": [
+    "die Taschen",
+    "Die Taschen"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "C – Schreibe die Mehrzahl",
+   "frage": "Eins: **das Heft**. Viele: Schreibe mit Artikel.",
+   "info": "**das Heft**, **die Hefte**. In der Mehrzahl: **die**.",
+   "richtig": [
+    "die Hefte",
+    "Die Hefte"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Zurück zur Einzahl",
+   "frage": "Viele: **die Wände**. Eins: Schreibe mit **der, die** oder **das**.",
+   "info": "Eins: **die Wand**. Viele: **die Wände**.",
+   "richtig": [
+    "die Wand",
+    "Die Wand"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Zurück zur Einzahl",
+   "frage": "Viele: **die Körbe**. Eins: Schreibe mit **der, die** oder **das**.",
+   "info": "Eins: **der Korb**. Viele: **die Körbe**.",
+   "richtig": [
+    "der Korb",
+    "Der Korb"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Zurück zur Einzahl",
+   "frage": "Viele: **die Blätter**. Eins: Schreibe mit **der, die** oder **das**.",
+   "info": "Eins: **das Blatt**. Viele: **die Blätter**.",
+   "richtig": [
+    "das Blatt",
+    "Das Blatt"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Zurück zur Einzahl",
+   "frage": "Viele: **die Kerne**. Eins: Schreibe mit **der, die** oder **das**.",
+   "info": "Eins: **der Kern**. Viele: **die Kerne**.",
+   "richtig": [
+    "der Kern",
+    "Der Kern"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Zurück zur Einzahl",
+   "frage": "Viele: **die Türme**. Eins: Schreibe mit **der, die** oder **das**.",
+   "info": "Eins: **der Turm**. Viele: **die Türme**.",
+   "richtig": [
+    "der Turm",
+    "Der Turm"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Zurück zur Einzahl",
+   "frage": "Viele: **die Gläser**. Eins: Schreibe mit **der, die** oder **das**.",
+   "info": "Eins: **das Glas**. Viele: **die Gläser**.",
+   "richtig": [
+    "das Glas",
+    "Das Glas"
+   ],
+   "gross": true
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "E – Eins oder viele?",
+   "frage": "Einzahl oder Mehrzahl? Aufgepasst bei **die**!",
+   "info": "**die** kann vor einem Wort stehen, das nur **eins** meint: die Blume, die Uhr, die Katze, die Tür.",
+   "paare": [
+    [
+     "die Blume",
+     "Einzahl"
+    ],
+    [
+     "die Hüte",
+     "Mehrzahl"
+    ],
+    [
+     "die Uhr",
+     "Einzahl"
+    ],
+    [
+     "die Bälle",
+     "Mehrzahl"
+    ],
+    [
+     "das Kind",
+     "Einzahl"
+    ]
+   ]
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "E – Eins oder viele?",
+   "frage": "Einzahl oder Mehrzahl? Aufgepasst bei **die**!",
+   "info": "**die** kann vor einem Wort stehen, das nur **eins** meint: die Blume, die Uhr, die Katze, die Tür.",
+   "paare": [
+    [
+     "die Mäuse",
+     "Mehrzahl"
+    ],
+    [
+     "die Katze",
+     "Einzahl"
+    ],
+    [
+     "der Baum",
+     "Einzahl"
+    ],
+    [
+     "die Bücher",
+     "Mehrzahl"
+    ],
+    [
+     "die Tür",
+     "Einzahl"
+    ]
+   ]
+  }
+ ],
+ "nachlesen": {
+  "A – Welche Mehrzahl ist richtig?": "So ändert sich das Wort",
+  "B – Verbinde Einzahl und Mehrzahl": "So ändert sich das Wort",
+  "C – Schreibe die Mehrzahl": "So ändert sich das Wort",
+  "D – Zurück zur Einzahl": [
+   "Eins oder viele",
+   "So ändert sich das Wort"
+  ],
+  "E – Eins oder viele?": "Eins oder viele"
+ },
+ "termin": "2026-12-10",
+ "reihenfolge": 4,
+ "gruppe": "Deutscharbeit 10.12.2026",
+ "dauerhaft": false,
+ "probe": false,
+ "karte": {
+  "titel": "Viele-Zauberer",
+  "motiv": "🪄",
+  "text": "Aus eins wird viele: der Baum, die Bäume."
+ }
+}
