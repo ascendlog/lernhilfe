@@ -1,0 +1,202 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": [
+  "joel",
+  "dario",
+  "lio",
+  "luca"
+ ],
+ "id": "mathe-crashkurs",
+ "titel": "Mathe Klasse 6: Crashkurs (das Wichtigste kurz gefasst)",
+ "fach": "Mathe",
+ "klasse": "6",
+ "beschreibung": "Das Wichtigste kurz gefasst, für den letzten Blick vor der Arbeit: Lernblatt, Tipps, Checkliste und ein Blitz-Check mit 11 Kurzaufgaben.",
+ "hinweis": "Kein neuer Stoff: Alles steht auch in den Lernblättern der Übungspakete. Die Beispiele sind selbst ausgedacht, nicht aus dem Schulbuch.",
+ "lernblatt": [
+  {
+   "titel": "So nutzt du den Crashkurs",
+   "text": "Das ist dein **letzter Blick** am Tag vor der Arbeit. Lies alles einmal in Ruhe (etwa 10 Minuten). Mach danach den **Blitz-Check** (etwa 5 Minuten). Hier steht nichts Neues. Bist du bei einem Thema unsicher, geh in das passende Übungspaket zurück und lies dort nach."
+  },
+  {
+   "titel": "Grundbegriffe und Anteile",
+   "text": "- Der **Zähler** steht oben. Er zählt, wie viele Teile gemeint sind.\n- Der **Nenner** steht unten. Er nennt, in wie viele gleich große Teile das Ganze geteilt ist.\n- Der **Bruchstrich** trennt Zähler und Nenner.\n- Anteil ablesen: gefärbte Teile oben, alle Teile unten. Die Teile müssen gleich groß sein.\n- Was fehlt zum Ganzen? Nenner minus Zähler: Bei 3/8 fehlen 5/8.\n- Mehrere Ganze: 2 ganze Pizzen und 3/4 Pizza sind 2 3/4 Pizzen, als unechter Bruch 11/4.\n- **Typischer Fehler:** gefärbte Teile durch weiße Teile teilen. 3 blaue und 5 weiße Teile sind 3/8, nicht 3/5.",
+   "merke": "Der Zähler zählt, der Nenner nennt."
+  },
+  {
+   "titel": "Teil eines Ganzen",
+   "text": "- Rechenweg: **Ganzes : Nenner · Zähler**. 3/4 von 20 €: 20 € : 4 = 5 €, dann 5 € · 3 = 15 €.\n- Im **Pfeilbild** steht oben „davon 3/4“, unten gehst du über den Zwischenwert: erst : 4, dann · 3.\n- Geht es nicht glatt auf? Erst in die kleinere Einheit umrechnen: 3/4 von 1 h = 3/4 von 60 min = 45 min.\n- 1 h = 60 min, 1 kg = 1000 g, 1 km = 1000 m, 1 € = 100 ct.\n- Rest: Sind 3/7 der Kinder Jungen, sind 4/7 Mädchen.\n- Anteil einer Stunde: Minuten über 60 schreiben und kürzen. 20 min = 20/60 h = 1/3 h.\n- **Typischer Fehler:** durch den Zähler teilen statt durch den Nenner.",
+   "merke": "Erst durch den Nenner teilen, dann mit dem Zähler malnehmen.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 260\" width=\"640\" height=\"260\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"260\" fill=\"#ffffff\"/><rect x=\"78.2\" y=\"48.0\" width=\"83.5\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"120\" y=\"78.64\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">20 €</text><rect x=\"478.2\" y=\"48.0\" width=\"83.5\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"520\" y=\"78.64\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">15 €</text><rect x=\"285.0\" y=\"178.0\" width=\"70.0\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"320\" y=\"208.64\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5 €</text><line x1=\"195\" y1=\"70\" x2=\"445\" y2=\"70\" stroke=\"#3b6ea5\" stroke-width=\"3\"/><polygon points=\"445,70 434.9,74.3 434.9,65.7\" fill=\"#3b6ea5\"/><text x=\"296.0\" y=\"46\" font-size=\"20\" font-weight=\"normal\" fill=\"#3b6ea5\" text-anchor=\"middle\">davon</text><text x=\"354.0\" y=\"35\" font-size=\"18\" font-weight=\"bold\" fill=\"#3b6ea5\" text-anchor=\"middle\">3</text><line x1=\"343.4\" y1=\"40\" x2=\"364.6\" y2=\"40\" stroke=\"#3b6ea5\" stroke-width=\"2.2\"/><text x=\"354.0\" y=\"59\" font-size=\"18\" font-weight=\"bold\" fill=\"#3b6ea5\" text-anchor=\"middle\">4</text><line x1=\"140\" y1=\"96\" x2=\"258\" y2=\"186\" stroke=\"#e2701a\" stroke-width=\"3\"/><polygon points=\"258,186 247.3,183.3 252.5,176.4\" fill=\"#e2701a\"/><line x1=\"382\" y1=\"186\" x2=\"500\" y2=\"96\" stroke=\"#e2701a\" stroke-width=\"3\"/><polygon points=\"500,96 494.5,105.6 489.3,98.7\" fill=\"#e2701a\"/><text x=\"160\" y=\"170\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">: 4</text><text x=\"480\" y=\"170\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">· 3</text></svg>",
+   "bildAlt": "Pfeilbild: 20 €, davon 3/4, sind 15 €. Unten: 20 € geteilt durch 4 sind 5 €, 5 € mal 3 sind 15 €."
+  },
+  {
+   "titel": "Echte und unechte Brüche, gemischte Zahlen",
+   "text": "- **echter Bruch**: Zähler kleiner als Nenner, kleiner als 1 (5/8).\n- **unechter Bruch**: Zähler größer als Nenner, größer als 1 (11/4).\n- **gemischte Zahl**: Ganze und ein echter Bruch. 2 3/4 bedeutet 2 + 3/4.\n- Unecht in gemischt: Zähler : Nenner. 17/5: 17 : 5 = 3 Rest 2, also 3 2/5. Ohne Rest ist es eine natürliche Zahl: 12/4 = 3.\n- Gemischt in unecht: Ganze · Nenner + Zähler. 3 2/5: 3 · 5 + 2 = 17, also 17/5.\n- Danach kürzen: 2 6/8 = 2 3/4 = 11/4.\n- **Typischer Fehler:** den Rest vergessen oder den Nenner verändern.",
+   "merke": "Beim Umwandeln bleibt der Nenner gleich."
+  },
+  {
+   "titel": "Erweitern und Kürzen",
+   "text": "- **Erweitern**: Zähler und Nenner mal dieselbe Zahl. 2/3 = 8/12 (mal 4).\n- **Kürzen**: Zähler und Nenner durch dieselbe Zahl. 18/24 = 3/4 (durch 6).\n- Der Wert bleibt gleich. Nur die Stücke werden feiner oder gröber.\n- Fehlende Zahl: 3/5 = ?/20. Von 5 nach 20 ist mal 4, also 3 · 4 = 12.\n- **Vollständig gekürzt** heißt: Zähler und Nenner haben keinen gemeinsamen Teiler außer 1. Frag am Ende: Geht noch was?\n- Teilbarkeit hilft: durch 2 bei gerader Zahl, durch 3 bei Quersumme in der 3er-Reihe, durch 5 bei 0 oder 5 am Ende.\n- Bei gemischten Zahlen nur den Bruchteil verändern: 3 4/7 = 3 20/35.",
+   "merke": "Was du oben machst, machst du auch unten."
+  },
+  {
+   "titel": "Brüche vergleichen",
+   "text": "- **Gleicher Nenner**: Der größere Zähler gewinnt. 5/9 > 4/9.\n- **Gleicher Zähler**: Der kleinere Nenner gewinnt. 3/5 > 3/8, denn Fünftel sind größer als Achtel.\n- Verschiedene Nenner: erst **gleichnamig** machen. Den **Hauptnenner** findest du in der Reihe des größeren Nenners: Bei 3/4 und 5/6 ist es 12. 3/4 = 9/12 und 5/6 = 10/12, also 3/4 < 5/6.\n- Unechte Brüche: erst in gemischte Zahlen umwandeln und die Ganzen vergleichen.\n- Ordnen: alle auf denselben Nenner bringen und die Zähler ordnen.\n- **Typischer Fehler:** Ein größerer Nenner macht den Bruch nicht größer.",
+   "merke": "Am sichersten vergleichst du mit gleichem Nenner."
+  },
+  {
+   "titel": "Brüche addieren",
+   "text": "- Gleichnamig: Zähler addieren, der Nenner bleibt. 2/9 + 5/9 = 7/9.\n- Ungleichnamig: zuerst auf den Hauptnenner erweitern. 1/4 + 2/5 = 5/20 + 8/20 = 13/20.\n- Ergebnis vollständig kürzen. Ist es größer als 1, schreib eine gemischte Zahl: 5/6 + 3/6 = 8/6 = 4/3 = 1 1/3.\n- Gemischte Zahlen: Ganze plus Ganze, Brüche plus Brüche. Ist der Bruchteil 1 oder größer, wandert ein Ganzes hinüber: 2 3/4 + 1 2/4 = 3 5/4 = 4 1/4.\n- Zweiter Weg: in unechte Brüche umwandeln, rechnen, zurück umwandeln.\n- **Typischer Fehler:** die Nenner addieren. 1/2 + 1/3 ist nicht 2/5.",
+   "merke": "Nur gleichnamige Brüche addieren, der Nenner bleibt.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 110\" width=\"640\" height=\"110\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"110\" fill=\"#ffffff\"/><text x=\"38.44\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"26.0\" y1=\"52\" x2=\"50.9\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"38.44\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"75.08\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">+</text><text x=\"109.72\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"97.3\" y1=\"52\" x2=\"122.2\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"109.72\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"146.35999999999999\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"188.44\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><line x1=\"168.6\" y1=\"52\" x2=\"208.3\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"188.44\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">20</text><text x=\"232.51999999999998\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">+</text><text x=\"274.6\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">8</text><line x1=\"254.7\" y1=\"52\" x2=\"294.5\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"274.6\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">20</text><text x=\"318.68\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"360.76\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">13</text><line x1=\"340.9\" y1=\"52\" x2=\"380.6\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"360.76\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">20</text></svg>",
+   "bildAlt": "Rechnung: 1/4 plus 2/5 gleich 5/20 plus 8/20 gleich 13/20."
+  },
+  {
+   "titel": "Brüche subtrahieren",
+   "text": "- Gleichnamig: Zähler subtrahieren, der Nenner bleibt. 7/8 − 3/8 = 4/8 = 1/2.\n- Ungleichnamig: erst gleichnamig machen. 5/6 − 3/4 = 10/12 − 9/12 = 1/12.\n- Von 1 subtrahieren: 1 = 8/8, also 1 − 3/8 = 5/8.\n- Gemischte Zahlen: Ganze minus Ganze, Bruch minus Bruch. Reicht der Bruch nicht, ein Ganzes umwandeln: 5 1/4 − 2 3/4 = 4 5/4 − 2 3/4 = 2 2/4 = 2 1/2.\n- Probe: Ergebnis plus abgezogene Zahl ergibt die Anfangszahl.\n- **Typischer Fehler:** Bei 5 1/4 − 2 3/4 einfach 3/4 − 1/4 rechnen. Richtig: erst ein Ganzes umwandeln.",
+   "merke": "Reicht der Bruch nicht, mach aus einem Ganzen Bruchteile."
+  },
+  {
+   "titel": "Tipps für die Arbeit",
+   "text": "- Lies jede Aufgabe zweimal. Was ist gefragt: gekürzt, gemischte Zahl, Einheit?\n- Schreib Zwischenschritte auf das Schmierblatt: Hauptnenner, erweiterte Brüche.\n- Kürze am Ende immer vollständig.\n- Mach die Probe: beim Subtrahieren mit Plus, beim Kürzen mit Erweitern.\n- Vergiss die Einheiten nicht (€, min, km).\n- Bleibst du hängen, geh weiter und komm am Ende zurück."
+  },
+  {
+   "titel": "Checkliste für morgen",
+   "text": "**Ich kann:**\n\n- Zähler, Nenner, Bruchstrich, erweitern, kürzen und gleichnamig erklären\n- einen Anteil aus einem Bild ablesen und sagen, was zum Ganzen fehlt\n- mehrere Ganze als gemischte Zahl und als unechten Bruch aufschreiben\n- einen Teil eines Ganzen berechnen, auch mit Einheiten\n- echte und unechte Brüche und gemischte Zahlen erkennen und umwandeln\n- erweitern, kürzen und fehlende Zahlen ergänzen\n- vollständig kürzen\n- Brüche vergleichen und ordnen\n- Brüche und gemischte Zahlen addieren und subtrahieren"
+  }
+ ],
+ "aufgaben": [
+  {
+   "typ": "tf",
+   "abschnitt": "Blitz-Check",
+   "frage": "Bei dem Bruch 5/8 ist die 8 der Zähler.",
+   "info": "Die 8 steht unten, sie ist der Nenner. Der Zähler ist die 5.",
+   "richtig": false,
+   "lesen": "Grundbegriffe und Anteile"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Blitz-Check",
+   "frage": "Von einer Pizza sind 3/10 gegessen. Welcher Anteil ist noch da?",
+   "text": "{{7}}/{{10}} der Pizza",
+   "info": "Nenner minus Zähler: 10 − 3 = 7, also sind noch 7/10 da.",
+   "lesen": "Grundbegriffe und Anteile"
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "Blitz-Check",
+   "frage": "Berechne 5/9 von 36 kg.",
+   "info": "36 kg : 9 = 4 kg, dann 4 kg · 5 = 20 kg.",
+   "richtig": [
+    "20",
+    "20 kg",
+    "20kg"
+   ],
+   "einheit": "kg",
+   "lesen": "Teil eines Ganzen"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Blitz-Check",
+   "frage": "Schreibe 37/8 als gemischte Zahl.",
+   "text": "37/8 = {{4}} {{5}}/{{8}}",
+   "info": "37 : 8 = 4 Rest 5, also 4 5/8.",
+   "lesen": "Echte und unechte Brüche, gemischte Zahlen"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Blitz-Check",
+   "frage": "Schreibe 5 2/9 als unechten Bruch.",
+   "text": "5 2/9 = {{47}}/{{9}}",
+   "info": "5 · 9 + 2 = 47, der Nenner bleibt 9: 47/9.",
+   "lesen": "Echte und unechte Brüche, gemischte Zahlen"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Blitz-Check",
+   "frage": "Ergänze die fehlende Zahl.",
+   "text": "5/8 = {{30}}/48",
+   "info": "8 · 6 = 48, also auch 5 · 6 = 30.",
+   "lesen": "Erweitern und Kürzen"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Blitz-Check",
+   "frage": "Kürze 24/36 vollständig.",
+   "text": "24/36 = {{2}}/{{3}}",
+   "info": "24 und 36 sind beide durch 12 teilbar: 24/36 = 2/3. Schrittweise geht es auch: durch 2, durch 2, durch 3.",
+   "lesen": "Erweitern und Kürzen"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Blitz-Check",
+   "frage": "Setze < oder > ein.",
+   "text": "a) 5/12 {{<}} 3/4\nb) 4/9 {{>}} 4/11",
+   "info": "a) 3/4 = 9/12, und 5/12 < 9/12. b) gleicher Zähler: Neuntel sind größer als Elftel.",
+   "wortbank": [
+    "<",
+    ">",
+    "="
+   ],
+   "lesen": "Brüche vergleichen"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "Blitz-Check",
+   "frage": "Was ist 1/3 + 1/5?",
+   "info": "Hauptnenner 15: 5/15 + 3/15 = 8/15. Die Nenner werden nicht addiert.",
+   "antworten": [
+    "8/15",
+    "2/8",
+    "2/15",
+    "1/15"
+   ],
+   "richtig": 0,
+   "lesen": "Brüche addieren"
+  },
+  {
+   "typ": "reihenfolge",
+   "abschnitt": "Blitz-Check",
+   "frage": "In welcher Reihenfolge addierst du zwei ungleichnamige Brüche?",
+   "info": "Erst gleichnamig machen (Hauptnenner, erweitern), dann die Zähler addieren und am Ende kürzen.",
+   "schritte": [
+    "Hauptnenner suchen",
+    "beide Brüche auf den Hauptnenner erweitern",
+    "die Zähler addieren",
+    "das Ergebnis vollständig kürzen"
+   ],
+   "lesen": "Brüche addieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Blitz-Check",
+   "frage": "Berechne. Schreibe das Ergebnis als gemischte Zahl.",
+   "text": "4 1/3 − 1 2/3 = {{2}} {{2}}/{{3}}",
+   "tipp": "1/3 reicht nicht für 2/3.",
+   "info": "Ein Ganzes umwandeln: 3 4/3 − 1 2/3 = 2 2/3.",
+   "lesen": "Brüche subtrahieren"
+  }
+ ],
+ "nachlesen": {
+  "Blitz-Check": [
+   "Grundbegriffe und Anteile",
+   "Teil eines Ganzen",
+   "Echte und unechte Brüche, gemischte Zahlen",
+   "Erweitern und Kürzen",
+   "Brüche vergleichen",
+   "Brüche addieren",
+   "Brüche subtrahieren"
+  ]
+ },
+ "termin": "2026-12-15",
+ "reihenfolge": 14,
+ "gruppe": "Mathearbeit 15.12.2026",
+ "dauerhaft": false,
+ "probe": false,
+ "karte": {
+  "titel": "Spickzettel",
+  "motiv": "⚡",
+  "text": "Das Wichtigste über Brüche für die Mathearbeit kurz gefasst – schnell wiederholt."
+ }
+}

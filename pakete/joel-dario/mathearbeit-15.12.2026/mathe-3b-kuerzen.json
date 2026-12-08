@@ -1,0 +1,644 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": [
+  "joel",
+  "dario",
+  "lio",
+  "luca"
+ ],
+ "id": "mathe-3b-kuerzen",
+ "titel": "Mathe Teil 3b: Brüche kürzen",
+ "fach": "Mathe",
+ "klasse": "6",
+ "beschreibung": "Brüche kürzen: mit einer gemeinsamen Zahl, mit Hilfe der Teilbarkeitsregeln, vollständig und in einem Schritt mit der größten Kürzungszahl. Dazu gemischte Zahlen kürzen, Anteile gekürzt angeben und typische Fehler finden.",
+ "hinweis": "Brüche tippst du in zwei Felder: erst den Zähler, dann den Nenner. Gemischte Zahlen tippst du in drei Felder: Ganze, Zähler, Nenner. Alle Aufgaben und Namen sind selbst ausgedacht. Rechnet ihr im Heft einen anderen Weg, gilt der Weg aus dem Heft.",
+ "lernblatt": [
+  {
+   "titel": "Kürzen: Zähler und Nenner durch dieselbe Zahl",
+   "text": "**Kürzen** ist das Gegenteil von **Erweitern**. Du teilst **Zähler und Nenner durch dieselbe Zahl**. Diese Zahl heißt **Kürzungszahl**.\n\nDie Kürzungszahl muss in beide Zahlen genau hineinpassen. Sie ist ein **gemeinsamer Teiler** von Zähler und Nenner.\n\nBeispiel: Kürze 10/16 durch 2. Rechne 10 : 2 = 5 und 16 : 2 = 8. Also ist 10/16 = 5/8.\n\nWas passiert dabei? Immer 2 kleine Stücke werden zu einem großen Stück. Aus 16 Stücken werden 8. Aus 10 gefärbten Stücken werden 5. Die gefärbte Fläche bleibt gleich groß. Der **Wert** des Bruchs ändert sich nicht.\n\nFehlt eine Zahl, suchst du zuerst die Kürzungszahl. Beispiel: 20/28 = 5/?. Von 20 zu 5 rechnet man : 4. Also rechnest du 28 : 4 = 7. Ergebnis: 20/28 = 5/7.\n\nProbe: Erweitere das Ergebnis mit der Kürzungszahl. Dann kommst du wieder beim Anfangsbruch an.",
+   "merke": "Kürzen heißt: Zähler und Nenner durch dieselbe Zahl teilen, dann bleibt der Wert gleich.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 164\" width=\"640\" height=\"164\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"164\" fill=\"#ffffff\"/><rect x=\"100.0\" y=\"20\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"132.5\" y=\"20\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"165.0\" y=\"20\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"197.5\" y=\"20\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"230.0\" y=\"20\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"262.5\" y=\"20\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"295.0\" y=\"20\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"327.5\" y=\"20\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"20\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"392.5\" y=\"20\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"425.0\" y=\"20\" width=\"32.5\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"457.5\" y=\"20\" width=\"32.5\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"490.0\" y=\"20\" width=\"32.5\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"522.5\" y=\"20\" width=\"32.5\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"555.0\" y=\"20\" width=\"32.5\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"587.5\" y=\"20\" width=\"32.5\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"33.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">10</text><line x1=\"29.4\" y1=\"38.0\" x2=\"66.6\" y2=\"38.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"48\" y=\"61.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">16</text><rect x=\"100.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"165.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"230.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"295.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"425.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"490.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"555.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"103.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><line x1=\"36.2\" y1=\"108.0\" x2=\"59.8\" y2=\"108.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"48\" y=\"131.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">8</text></svg>",
+   "bildAlt": "Zwei gleich lange Streifen: oben 10/16, unten 5/8. Bei beiden ist gleich viel gefärbt. Unten sind die Stücke doppelt so groß."
+  },
+  {
+   "titel": "Teilbarkeitsregeln helfen beim Kürzen",
+   "text": "Zum Kürzen brauchst du einen gemeinsamen Teiler. Die **Teilbarkeitsregeln** helfen dir beim Suchen. Die **Quersumme** ist die Summe aller Ziffern einer Zahl. Die Quersumme von 51 ist 5 + 1 = 6.\n\nEine Zahl ist teilbar …\n\n- durch 2, wenn die letzte Ziffer 0, 2, 4, 6 oder 8 ist (58).\n- durch 3, wenn die Quersumme durch 3 teilbar ist (51).\n- durch 4, wenn die Zahl aus den letzten beiden Ziffern durch 4 teilbar ist (132, denn 32 ist durch 4 teilbar).\n- durch 5, wenn die letzte Ziffer 0 oder 5 ist (45).\n- durch 9, wenn die Quersumme durch 9 teilbar ist (378, denn 3 + 7 + 8 = 18).\n- durch 10, wenn die letzte Ziffer 0 ist (90).\n\nWichtig: **Zähler und Nenner** müssen beide teilbar sein. Prüfe also beide Zahlen mit derselben Regel.\n\nBeispiel: 45/72. Die Quersumme von 45 ist 9. Die Quersumme von 72 ist auch 9. Beide Zahlen sind durch 9 teilbar. 45 : 9 = 5 und 72 : 9 = 8. Also ist 45/72 = 5/8.\n\nEnden beide Zahlen auf 0, kürzt du durch 10. Du streichst bei beiden eine Null: 40/70 = 4/7.",
+   "merke": "Eine Kürzungszahl muss Zähler und Nenner teilen, darum prüfst du immer beide Zahlen.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 232\" width=\"600\" height=\"232\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"600\" height=\"232\" fill=\"#ffffff\"/><text x=\"170\" y=\"103\" font-size=\"34\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">45</text><line x1=\"143.9\" y1=\"108\" x2=\"196.1\" y2=\"108\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"170\" y=\"143\" font-size=\"34\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">72</text><text x=\"300.0\" y=\"120\" font-size=\"40\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"430\" y=\"103\" font-size=\"34\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><line x1=\"414.5\" y1=\"108\" x2=\"445.5\" y2=\"108\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"430\" y=\"143\" font-size=\"34\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">8</text><path d=\"M226,62 Q300.0,26 374,62\" fill=\"none\" stroke=\"#e2701a\" stroke-width=\"3\"/><polygon points=\"374,62 361.5,62.6 366.8,51.7\" fill=\"#e2701a\"/><path d=\"M226,160 Q300.0,196 374,160\" fill=\"none\" stroke=\"#e2701a\" stroke-width=\"3\"/><polygon points=\"374,160 366.8,170.3 361.5,159.4\" fill=\"#e2701a\"/><text x=\"300.0\" y=\"32\" font-size=\"28\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">: 9</text><text x=\"300.0\" y=\"212\" font-size=\"28\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">: 9</text></svg>",
+   "bildAlt": "45/72 wird durch 9 gekürzt: Zähler und Nenner geteilt durch 9. Ergebnis 5/8."
+  },
+  {
+   "titel": "Vollständig kürzen",
+   "text": "Ein Bruch ist **vollständig gekürzt** (so weit wie möglich gekürzt), wenn Zähler und Nenner keinen gemeinsamen Teiler mehr haben. Nur die 1 teilt dann noch beide. Beispiele: 3/4, 5/9 und 7/12.\n\nOft musst du mehrmals kürzen. Das ist erlaubt. So gehst du vor:\n\n- Suche einen gemeinsamen Teiler. Die Teilbarkeitsregeln helfen.\n- Kürze durch diese Zahl.\n- Frage dich: Geht noch etwas?\n- Wenn ja, kürze weiter. Wenn nein, bist du fertig.\n\nBeispiel: 40/56. Durch 2 ergibt 20/28. Noch einmal durch 2 ergibt 10/14. Noch einmal durch 2 ergibt 5/7. 5 und 7 haben keinen gemeinsamen Teiler mehr. Also ist 40/56 = 5/7.\n\nBei einer **gemischten Zahl** bleiben die Ganzen stehen. Nur der Bruchteil wird gekürzt. 2 6/8 liest man „zwei sechs Achtel“ und meint 2 + 6/8. Es gilt 6/8 = 3/4, also ist 2 6/8 = 2 3/4.",
+   "merke": "Kürze so lange, bis nur noch die 1 Zähler und Nenner teilt.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 180\" width=\"620\" height=\"180\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"620\" height=\"180\" fill=\"#ffffff\"/><text x=\"70\" y=\"123\" font-size=\"32\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">40</text><line x1=\"45.2\" y1=\"128\" x2=\"94.8\" y2=\"128\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"70\" y=\"161\" font-size=\"32\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">56</text><text x=\"230\" y=\"123\" font-size=\"32\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">20</text><line x1=\"205.2\" y1=\"128\" x2=\"254.8\" y2=\"128\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"230\" y=\"161\" font-size=\"32\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">28</text><text x=\"150.0\" y=\"140\" font-size=\"36\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><path d=\"M104,82 Q150.0,48 196,82\" fill=\"none\" stroke=\"#e2701a\" stroke-width=\"3\"/><polygon points=\"196,82 183.6,80.3 190.8,70.6\" fill=\"#e2701a\"/><text x=\"150.0\" y=\"48\" font-size=\"24\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">: 2</text><text x=\"390\" y=\"123\" font-size=\"32\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">10</text><line x1=\"365.2\" y1=\"128\" x2=\"414.8\" y2=\"128\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"390\" y=\"161\" font-size=\"32\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">14</text><text x=\"310.0\" y=\"140\" font-size=\"36\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><path d=\"M264,82 Q310.0,48 356,82\" fill=\"none\" stroke=\"#e2701a\" stroke-width=\"3\"/><polygon points=\"356,82 343.6,80.3 350.8,70.6\" fill=\"#e2701a\"/><text x=\"310.0\" y=\"48\" font-size=\"24\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">: 2</text><text x=\"550\" y=\"123\" font-size=\"32\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><line x1=\"535.1\" y1=\"128\" x2=\"564.9\" y2=\"128\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"550\" y=\"161\" font-size=\"32\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">7</text><text x=\"470.0\" y=\"140\" font-size=\"36\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><path d=\"M424,82 Q470.0,48 516,82\" fill=\"none\" stroke=\"#e2701a\" stroke-width=\"3\"/><polygon points=\"516,82 503.6,80.3 510.8,70.6\" fill=\"#e2701a\"/><text x=\"470.0\" y=\"48\" font-size=\"24\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">: 2</text></svg>",
+   "bildAlt": "40/56 wird dreimal durch 2 gekürzt: 40/56 = 20/28 = 10/14 = 5/7."
+  },
+  {
+   "titel": "Die größte Kürzungszahl finden",
+   "text": "Du kannst auch **in einem Schritt** vollständig kürzen. Dazu brauchst du die **größte Kürzungszahl**. Das ist der **größte gemeinsame Teiler** von Zähler und Nenner, kurz **ggT**.\n\nSo findest du ihn: Schreibe alle Teiler der kleineren Zahl auf. Prüfe dann von groß nach klein: Welcher Teiler passt auch in die größere Zahl?\n\nBeispiel: 24/60. Die Teiler von 24 sind 1, 2, 3, 4, 6, 8, 12 und 24. Die 24 passt nicht in 60. Die 12 passt in 60, denn 60 : 12 = 5. Also ist 12 die größte Kürzungszahl. 24 : 12 = 2 und 60 : 12 = 5. Ergebnis: 24/60 = 2/5.\n\nSchrittweise geht es auch: 24/60 durch 2 ergibt 12/30. Dann durch 6 ergibt 2/5. Wenn du bis zum Ende kürzt, ergeben die Kürzungszahlen malgenommen die größte Kürzungszahl: 2 · 6 = 12.\n\nKürzt du mit der größten Kürzungszahl, bist du sofort fertig. Kürzt du mit einer kleineren Zahl, musst du weiterkürzen.",
+   "merke": "Mit der größten Kürzungszahl (dem ggT) kürzt du in einem Schritt vollständig.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 232\" width=\"600\" height=\"232\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"600\" height=\"232\" fill=\"#ffffff\"/><text x=\"170\" y=\"103\" font-size=\"34\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">24</text><line x1=\"143.9\" y1=\"108\" x2=\"196.1\" y2=\"108\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"170\" y=\"143\" font-size=\"34\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">60</text><text x=\"300.0\" y=\"120\" font-size=\"40\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"430\" y=\"103\" font-size=\"34\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"414.5\" y1=\"108\" x2=\"445.5\" y2=\"108\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"430\" y=\"143\" font-size=\"34\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><path d=\"M226,62 Q300.0,26 374,62\" fill=\"none\" stroke=\"#e2701a\" stroke-width=\"3\"/><polygon points=\"374,62 361.5,62.6 366.8,51.7\" fill=\"#e2701a\"/><path d=\"M226,160 Q300.0,196 374,160\" fill=\"none\" stroke=\"#e2701a\" stroke-width=\"3\"/><polygon points=\"374,160 366.8,170.3 361.5,159.4\" fill=\"#e2701a\"/><text x=\"300.0\" y=\"32\" font-size=\"28\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">: 12</text><text x=\"300.0\" y=\"212\" font-size=\"28\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">: 12</text></svg>",
+   "bildAlt": "24/60 wird durch 12 gekürzt: Zähler und Nenner geteilt durch 12. Ergebnis 2/5."
+  },
+  {
+   "titel": "Typische Fehler beim Kürzen",
+   "text": "Diese Fehler passieren beim Kürzen oft. Wenn du sie kennst, kannst du sie vermeiden.\n\n- Nur eine Zahl teilen. Falsch: 14/35 = 2/35. Richtig: 14/35 = 2/5, beide durch 7.\n- Minus statt geteilt. Falsch: 10/14 = 8/12, weil bei beiden 2 abgezogen wurde. Richtig: 10/14 = 5/7.\n- Zu früh aufhören. 24/40 durch 2 ergibt 12/20. Das geht noch weiter: 12/20 = 3/5.\n- Ziffern wegstreichen. Bei 12/42 darf man nicht die 2 streichen. 1/4 ist falsch. Richtig: 12/42 = 2/7, beide durch 6.\n- Die Ganzen mitkürzen. Falsch: 6 4/10 = 3 2/5. Richtig: 6 4/10 = 6 2/5.\n- Durch eine Zahl kürzen, die nicht in beide passt. 15/22 kann man nicht durch 5 kürzen, denn 22 : 5 geht nicht auf. 15/22 ist schon vollständig gekürzt.\n\nMache zum Schluss die Probe: Erweitere dein Ergebnis mit der Kürzungszahl. Dann musst du beim Anfangsbruch ankommen.",
+   "merke": "Teile immer Zähler und Nenner durch dieselbe Zahl und lass die Ganzen stehen."
+  }
+ ],
+ "aufgaben": [
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Kürzen verstehen",
+   "frage": "Ergänze die Fachwörter. Ziehe die Wörter in die Lücken.",
+   "text": "Beim {{Kürzen}} teilst du Zähler und Nenner durch dieselbe Zahl.\nDiese Zahl heißt {{Kürzungszahl}}.\nSie muss ein gemeinsamer {{Teiler}} von Zähler und Nenner sein.\nGeht es nicht mehr weiter, ist der Bruch {{vollständig}} gekürzt.\nDer Wert des Bruchs {{bleibt gleich}}.",
+   "info": "Kürzen heißt: Zähler und Nenner durch dieselbe Zahl teilen. Diese Zahl ist die Kürzungszahl. Sie muss in beide Zahlen passen, also ein gemeinsamer Teiler sein. Geht nichts mehr, ist der Bruch vollständig gekürzt. Der Wert bleibt immer gleich.",
+   "wortbank": [
+    "Kürzen",
+    "Kürzungszahl",
+    "Teiler",
+    "vollständig",
+    "bleibt gleich",
+    "Erweitern",
+    "Vielfaches",
+    "wird kleiner"
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Kürzen verstehen",
+   "frage": "Du kürzt 21/35 durch 7. Welcher Bruch entsteht?",
+   "info": "Zähler und Nenner durch 7: 21 : 7 = 3 und 35 : 7 = 5. Bei 3/35 und 21/5 wurde nur eine Zahl geteilt. 14/28 entsteht, wenn man minus 7 rechnet.",
+   "antworten": [
+    "3/5",
+    "3/35",
+    "21/5",
+    "14/28"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Kürzen verstehen",
+   "frage": "Kürze durch die angegebene Zahl.",
+   "text": "a) 14/16 durch 2: 14/16 = {{7}}/{{8}}\nb) 25/40 durch 5: 25/40 = {{5}}/{{8}}\nc) 27/33 durch 3: 27/33 = {{9}}/{{11}}",
+   "info": "Zähler und Nenner durch dieselbe Zahl teilen. a) 14 : 2 = 7 und 16 : 2 = 8. b) 25 : 5 = 5 und 40 : 5 = 8. c) 27 : 3 = 9 und 33 : 3 = 11."
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Kürzen verstehen",
+   "frage": "Durch welche Zahl wurde gekürzt? 32/40 = 4/5",
+   "tipp": "Vergleiche die beiden Nenner. Wie oft passt der neue Nenner in den alten?",
+   "info": "40 : 5 = 8 und 32 : 4 = 8. Es wurde durch 8 gekürzt.",
+   "richtig": [
+    "8",
+    "durch 8",
+    ": 8",
+    ":8"
+   ]
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "A – Kürzen verstehen",
+   "frage": "Beim Kürzen werden die Stücke größer. Dafür sind es weniger Stücke.",
+   "info": "Beispiel: 6/8 durch 2 gekürzt ist 3/4. Immer 2 Achtel werden zu einem Viertel. Statt 6 kleinen Stücken sind es 3 große Stücke. Die gefärbte Fläche bleibt gleich groß.",
+   "richtig": true
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "A – Kürzen verstehen",
+   "frage": "Kürzt man 6/10 durch 2, wird der Bruch halb so groß.",
+   "info": "6/10 durch 2 gekürzt ist 3/5. Die Stücke sind doppelt so groß, dafür sind es halb so viele. Der Wert bleibt gleich: 6/10 = 3/5.",
+   "richtig": false
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Kürzen verstehen",
+   "frage": "Beide Streifen sind gleich lang. Oben siehst du 6/15. Der untere Streifen hat 5 gleich große Teile. Lies ab und ergänze.",
+   "text": "6/15 = {{2}}/{{5}}\nKürzungszahl: {{3}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 164\" width=\"640\" height=\"164\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"164\" fill=\"#ffffff\"/><rect x=\"100.0\" y=\"20\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"134.7\" y=\"20\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"169.3\" y=\"20\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"204.0\" y=\"20\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"238.7\" y=\"20\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"273.3\" y=\"20\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"308.0\" y=\"20\" width=\"34.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"342.7\" y=\"20\" width=\"34.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"377.3\" y=\"20\" width=\"34.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"412.0\" y=\"20\" width=\"34.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"446.7\" y=\"20\" width=\"34.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"481.3\" y=\"20\" width=\"34.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"516.0\" y=\"20\" width=\"34.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"550.7\" y=\"20\" width=\"34.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"585.3\" y=\"20\" width=\"34.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"33.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">6</text><line x1=\"29.4\" y1=\"38.0\" x2=\"66.6\" y2=\"38.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"48\" y=\"61.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">15</text><rect x=\"100.0\" y=\"90\" width=\"104.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"204.0\" y=\"90\" width=\"104.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"308.0\" y=\"90\" width=\"104.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"412.0\" y=\"90\" width=\"104.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"516.0\" y=\"90\" width=\"104.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Zwei gleich lange Streifen. Oben: 15 Teile, 6 davon gefärbt. Unten: 5 Teile. Wie viele davon gefärbt sind, siehst du im Bild.",
+   "tipp": "Zähle unten die gefärbten Teile.",
+   "info": "Unten sind 2 von 5 Teilen gefärbt: 2/5. Immer 3 kleine Teile oben sind ein großes Teil unten (15 : 5 = 3). Also wurde durch 3 gekürzt: 6 : 3 = 2."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Kürzen verstehen",
+   "frage": "Welche Zahl fehlt? Ergänze.",
+   "text": "a) 15/27 = {{5}}/9\nb) 18/42 = 3/{{7}}\nc) 30/45 = {{2}}/3",
+   "tipp": "Finde zuerst die Kürzungszahl. Schau dazu auf die zwei Zahlen, die schon dastehen.",
+   "info": "Erst die Kürzungszahl, dann die fehlende Zahl. a) 27 : 9 = 3, also 15 : 3 = 5. b) 18 : 3 = 6, also 42 : 6 = 7. c) 45 : 3 = 15, also 30 : 15 = 2."
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "A – Kürzen verstehen",
+   "frage": "Ordne jedem Bruch den vollständig gekürzten Bruch zu.",
+   "info": "4/10 = 2/5 (durch 2); 6/14 = 3/7 (durch 2); 10/12 = 5/6 (durch 2); 8/18 = 4/9 (durch 2); 15/25 = 3/5 (durch 5). 4/5 passt zu keinem Bruch.",
+   "paare": [
+    [
+     "4/10",
+     "2/5"
+    ],
+    [
+     "6/14",
+     "3/7"
+    ],
+    [
+     "10/12",
+     "5/6"
+    ],
+    [
+     "8/18",
+     "4/9"
+    ],
+    [
+     "15/25",
+     "3/5"
+    ]
+   ],
+   "extra": [
+    "4/5"
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Kürzen verstehen",
+   "frage": "Die Pizza hat 8 gleich große Stücke. Immer 2 Stücke werden zu einem großen Stück. Welcher Bruch beschreibt dann den gefärbten Teil?",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 170\" width=\"190\" height=\"170\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"190\" height=\"170\" fill=\"#ffffff\"/><path d=\"M95,85 L95.0,15.0 A70,70 0 0 1 144.5,35.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L144.5,35.5 A70,70 0 0 1 165.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L165.0,85.0 A70,70 0 0 1 144.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L144.5,134.5 A70,70 0 0 1 95.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L95.0,155.0 A70,70 0 0 1 45.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L45.5,134.5 A70,70 0 0 1 25.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L25.0,85.0 A70,70 0 0 1 45.5,35.5 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L45.5,35.5 A70,70 0 0 1 95.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Eine runde Pizza in 8 gleich großen Stücken. Einige Stücke sind gefärbt. Wie viele, siehst du im Bild.",
+   "info": "6 von 8 Stücken sind gefärbt: 6/8. Immer 2 Stücke werden zu einem: 6 : 2 = 3 und 8 : 2 = 4. Also sind es 3/4.",
+   "antworten": [
+    "3/4",
+    "3/8",
+    "6/4",
+    "2/4"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "B – Teilbarkeitsregeln",
+   "frage": "Für welche Zahl ist das die Teilbarkeitsregel? Ordne zu. Eine Zahl bleibt übrig.",
+   "tipp": "Bei 2, 5 und 10 schaust du auf die letzte Ziffer. Bei 3 und 9 schaust du auf die Quersumme.",
+   "info": "Gerade letzte Ziffer: Regel für 2. Quersumme in der 3er-Reihe: Regel für 3. Zahl aus den letzten zwei Ziffern durch 4 teilbar: Regel für 4. Letzte Ziffer 0 oder 5: Regel für 5. Quersumme in der 9er-Reihe: Regel für 9. Letzte Ziffer 0: Regel für 10. Eine Zahl mit 0 am Ende ist zwar auch durch 2 und 5 teilbar. Die Regel nur mit der 0 ist aber die Regel für 10. Für 6 steht hier keine Regel.",
+   "paare": [
+    [
+     "Die letzte Ziffer ist gerade.",
+     "durch 2"
+    ],
+    [
+     "Die Quersumme steht in der 3er-Reihe.",
+     "durch 3"
+    ],
+    [
+     "Die Zahl aus den letzten zwei Ziffern ist durch 4 teilbar.",
+     "durch 4"
+    ],
+    [
+     "Die letzte Ziffer ist 0 oder 5.",
+     "durch 5"
+    ],
+    [
+     "Die Quersumme steht in der 9er-Reihe.",
+     "durch 9"
+    ],
+    [
+     "Die letzte Ziffer ist 0.",
+     "durch 10"
+    ]
+   ],
+   "extra": [
+    "durch 6"
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Teilbarkeitsregeln",
+   "frage": "Welche Zahlen sind durch 3 teilbar? Nutze die Quersumme. Kreuze alle richtigen an.",
+   "info": "Quersummen: 84: 12, 94: 13, 111: 3, 121: 4, 156: 12, 208: 10. Durch 3 teilbar sind die Zahlen, deren Quersumme in der 3er-Reihe steht: 84, 111, 156.",
+   "antworten": [
+    "84",
+    "111",
+    "156",
+    "94",
+    "121",
+    "208"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Teilbarkeitsregeln",
+   "frage": "Welche Zahlen sind durch 4 teilbar? Kreuze alle richtigen an.",
+   "tipp": "Schau nur auf die letzten zwei Ziffern.",
+   "info": "Letzte zwei Ziffern: 64: 64, 74: 74, 116: 16, 130: 30, 212: 12, 318: 18. 64 = 4 · 16, 16 = 4 · 4, 12 = 4 · 3. Also sind 64, 116, 212 durch 4 teilbar. Bei 74, 30, 18 geht : 4 nicht glatt auf.",
+   "antworten": [
+    "64",
+    "116",
+    "212",
+    "74",
+    "130",
+    "318"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "B – Teilbarkeitsregeln",
+   "frage": "Die Zahl 738 ist durch 9 teilbar.",
+   "info": "Quersumme: 7 + 3 + 8 = 18. 18 steht in der 9er-Reihe. Also ist 738 durch 9 teilbar (738 : 9 = 82).",
+   "richtig": true
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "B – Teilbarkeitsregeln",
+   "frage": "Die Zahl 1234 ist durch 3 teilbar.",
+   "info": "Quersumme: 1 + 2 + 3 + 4 = 10. 10 steht nicht in der 3er-Reihe. Also ist 1234 nicht durch 3 teilbar.",
+   "richtig": false
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "B – Teilbarkeitsregeln",
+   "frage": "Wie heißt die Summe aller Ziffern einer Zahl?",
+   "info": "Das ist die Quersumme. Beispiel: Die Quersumme von 246 ist 2 + 4 + 6 = 12.",
+   "richtig": [
+    "Quersumme",
+    "die Quersumme"
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Teilbarkeitsregeln",
+   "frage": "Durch welche Zahlen kann man 27/45 kürzen? Kreuze alle richtigen an.",
+   "tipp": "Prüfe Zähler und Nenner mit derselben Regel.",
+   "info": "Quersumme von 27: 9, von 45: 9. Beide sind durch 3 und durch 9 teilbar. Durch 2 und 10 geht es nicht, denn 27 und 45 sind ungerade. Durch 5 geht es nicht, denn 27 endet auf 7. Durch 9 gekürzt: 3/5.",
+   "antworten": [
+    "3",
+    "9",
+    "2",
+    "5",
+    "10"
+   ],
+   "richtig": [
+    0,
+    1
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Teilbarkeitsregeln",
+   "frage": "Kürze durch die angegebene Zahl. Prüfe vorher mit der Teilbarkeitsregel, ob es geht.",
+   "text": "a) 35/55 durch 5: 35/55 = {{7}}/{{11}}\nb) 18/81 durch 9: 18/81 = {{2}}/{{9}}\nc) 28/52 durch 4: 28/52 = {{7}}/{{13}}",
+   "info": "Die Regeln zeigen: Es geht bei allen. Bei 35 und 55 ist die letzte Ziffer 5. Bei 18 und 81 ist die Quersumme 9. Es gilt 28 = 4 · 7 und 52 = 4 · 13. a) 35 : 5 = 7 und 55 : 5 = 11. b) 18 : 9 = 2 und 81 : 9 = 9. c) 28 : 4 = 7 und 52 : 4 = 13."
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "B – Teilbarkeitsregeln",
+   "frage": "Man kann 35/49 durch 5 kürzen.",
+   "info": "35 ist durch 5 teilbar, 49 aber nicht (letzte Ziffer 9). Beide Zahlen müssen teilbar sein. Kürzen kann man 35/49 aber durch 7: 5/7.",
+   "richtig": false
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Vollständig kürzen und größte Kürzungszahl",
+   "frage": "Kürze vollständig.",
+   "text": "a) 16/20 = {{4}}/{{5}}\nb) 21/49 = {{3}}/{{7}}\nc) 33/55 = {{3}}/{{5}}",
+   "info": "Teile durch den größten gemeinsamen Teiler. a) 16/20 durch 4 = 4/5. b) 21/49 durch 7 = 3/7. c) 33/55 durch 11 = 3/5.",
+   "lesen": "Vollständig kürzen"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Vollständig kürzen und größte Kürzungszahl",
+   "frage": "Kürze vollständig. Du darfst in mehreren Schritten kürzen.",
+   "text": "a) 42/56 = {{3}}/{{4}}\nb) 50/75 = {{2}}/{{3}}\nc) 63/81 = {{7}}/{{9}}",
+   "tipp": "Nutze die Teilbarkeitsregeln. Frage dich nach jedem Schritt: Geht noch etwas?",
+   "info": "a) 42/56 durch 14 = 3/4. b) 50/75 durch 25 = 2/3. c) 63/81 durch 9 = 7/9. In Schritten geht es auch, zum Beispiel 42/56 erst durch 2, dann durch 7.",
+   "lesen": "Vollständig kürzen"
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "C – Vollständig kürzen und größte Kürzungszahl",
+   "frage": "Wie heißt die größte Kürzungszahl von 28/42?",
+   "tipp": "Schreibe die Teiler von 28 auf. Welcher passt auch in 42?",
+   "info": "Teiler von 28: 1, 2, 4, 7, 14, 28. Der größte, der auch 42 teilt, ist 14. 28/42 durch 14 ergibt 2/3.",
+   "richtig": [
+    "14",
+    "durch 14",
+    ": 14",
+    ":14"
+   ],
+   "lesen": "Die größte Kürzungszahl finden"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Vollständig kürzen und größte Kürzungszahl",
+   "frage": "Kürze in einem Schritt vollständig. Gib die Kürzungszahl an, mit der das geht.",
+   "text": "a) 32/48 = {{2}}/{{3}}, Kürzungszahl {{16}}\nb) 45/75 = {{3}}/{{5}}, Kürzungszahl {{15}}",
+   "tipp": "Gesucht ist die größte Kürzungszahl.",
+   "info": "a) Der ggT von 32 und 48 ist 16. 32 : 16 = 2, 48 : 16 = 3. b) Der ggT von 45 und 75 ist 15. 45 : 15 = 3, 75 : 15 = 5.",
+   "lesen": "Die größte Kürzungszahl finden"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Vollständig kürzen und größte Kürzungszahl",
+   "frage": "Welche Brüche sind schon vollständig gekürzt? Kreuze alle richtigen an.",
+   "info": "8/15, 9/20, 13/27: Zähler und Nenner haben nur den Teiler 1 gemeinsam. 21/24 kann man durch 3 kürzen. 11/33 kann man durch 11 kürzen. 12/26 kann man durch 2 kürzen.",
+   "antworten": [
+    "8/15",
+    "9/20",
+    "13/27",
+    "21/24",
+    "11/33",
+    "12/26"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "lesen": "Vollständig kürzen"
+  },
+  {
+   "typ": "reihenfolge",
+   "abschnitt": "C – Vollständig kürzen und größte Kürzungszahl",
+   "frage": "Kürze 72/90 vollständig. Bringe die Schritte in die richtige Reihenfolge.",
+   "info": "Du kürzt Schritt für Schritt: erst durch 2, dann durch 9. Dann prüfst du, ob noch etwas geht. In einem Schritt geht es mit der größten Kürzungszahl 18: 72 : 18 = 4, 90 : 18 = 5.",
+   "schritte": [
+    "72/90: Beide Zahlen sind gerade. Durch 2 kürzen ergibt 36/45.",
+    "36/45: Beide Quersummen sind 9. Durch 9 kürzen ergibt 4/5.",
+    "4/5: 4 und 5 haben keinen gemeinsamen Teiler mehr.",
+    "Ergebnis: 72/90 = 4/5. Die größte Kürzungszahl ist 2 · 9 = 18."
+   ],
+   "lesen": "Vollständig kürzen"
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "C – Vollständig kürzen und größte Kürzungszahl",
+   "frage": "Mia kürzt 20/36 durch 2 und erhält 10/18. Damit ist der Bruch vollständig gekürzt.",
+   "info": "10 und 18 kann man noch durch 2 teilen: 10/18 = 5/9. Mit der größten Kürzungszahl 4 geht es in einem Schritt: 20/36 = 5/9.",
+   "richtig": false,
+   "lesen": "Vollständig kürzen"
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "C – Vollständig kürzen und größte Kürzungszahl",
+   "frage": "Die größte Kürzungszahl von 18/45 ist 9.",
+   "info": "Teiler von 18: 1, 2, 3, 6, 9, 18. Die 18 passt nicht in 45, die 9 schon (45 : 9 = 5). Also ist 9 die größte Kürzungszahl: 18/45 = 2/5.",
+   "richtig": true,
+   "lesen": "Die größte Kürzungszahl finden"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Vollständig kürzen und größte Kürzungszahl",
+   "frage": "Kürze Schritt für Schritt. Ergänze die fehlenden Zahlen. Gib dann die größte Kürzungszahl an.",
+   "text": "60/84 = {{30}}/42 (durch 2)\n30/42 = {{15}}/21 (durch 2)\n15/21 = {{5}}/{{7}} (durch 3)\nGrößte Kürzungszahl: {{12}}",
+   "tipp": "Die Kürzungszahlen der Schritte kannst du malnehmen.",
+   "info": "60 : 2 = 30, 30 : 2 = 15, dann 15/21 durch 3 = 5/7. Die größte Kürzungszahl ist 2 · 2 · 3 = 12. Probe: 60 : 12 = 5 und 84 : 12 = 7.",
+   "lesen": "Die größte Kürzungszahl finden"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Raster, gemischte Zahlen und Fehler",
+   "frage": "Welcher Anteil des Rechtecks ist gefärbt? Schreibe zuerst den Bruch mit allen Kästchen. Kürze ihn dann vollständig.",
+   "text": "{{8}}/{{24}} = {{1}}/{{3}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 180\" width=\"260\" height=\"180\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"260\" height=\"180\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"210\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"50\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"50\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"210\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"210\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"210\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Ein Rechteck aus gleich großen Kästchen. Einige Kästchen sind blau gefärbt. Wie viele Kästchen es sind und wie viele gefärbt sind, siehst du im Bild.",
+   "tipp": "Zähle alle Kästchen. Das ist der Nenner.",
+   "info": "Das Rechteck hat 4 · 6 = 24 Kästchen. 8 davon sind gefärbt: 8/24. Durch 8 gekürzt: 1/3.",
+   "lesen": "Vollständig kürzen"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Raster, gemischte Zahlen und Fehler",
+   "frage": "Welcher Anteil des Rechtecks ist weiß? Gib den Bruch vollständig gekürzt an.",
+   "text": "{{2}}/{{5}} des Rechtecks sind weiß.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 180\" width=\"220\" height=\"180\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"220\" height=\"180\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"50\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"50\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"50\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"50\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"50\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"90\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"90\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Ein Rechteck aus gleich großen Kästchen. Einige sind blau gefärbt, die anderen sind weiß. Wie viele es sind, siehst du im Bild.",
+   "tipp": "Zähle zuerst alle Kästchen, dann die weißen.",
+   "info": "Das Rechteck hat 4 · 5 = 20 Kästchen. 12 sind blau, also sind 20 − 12 = 8 weiß: 8/20. Durch 4 gekürzt: 2/5.",
+   "lesen": "Vollständig kürzen"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Raster, gemischte Zahlen und Fehler",
+   "frage": "Diese Brüche haben alle den Nenner 24. Welche kann man nicht kürzen? Kreuze alle richtigen an.",
+   "tipp": "24 = 2 · 2 · 2 · 3. Ist der Zähler durch 2 oder durch 3 teilbar?",
+   "info": "24 hat die Teiler 1, 2, 3, 4, 6, 8, 12, 24. Ist der Zähler gerade oder durch 3 teilbar, kann man kürzen. 9/24 durch 3. 14/24 durch 2. 21/24 durch 3. 5/24, 11/24, 19/24 sind schon vollständig gekürzt.",
+   "antworten": [
+    "5/24",
+    "11/24",
+    "19/24",
+    "9/24",
+    "14/24",
+    "21/24"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "lesen": "Vollständig kürzen"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Raster, gemischte Zahlen und Fehler",
+   "frage": "Kürze vollständig.",
+   "text": "a) 3 4/14 = {{3}} {{2}}/{{7}}\nb) 1 12/16 = {{1}} {{3}}/{{4}}\nc) 4 10/25 = {{4}} {{2}}/{{5}}",
+   "tipp": "Was passiert mit den Ganzen beim Kürzen?",
+   "info": "Die Ganzen bleiben, nur der Bruchteil wird gekürzt. a) 3 bleibt, 4/14 durch 2 = 2/7. b) 1 bleibt, 12/16 durch 4 = 3/4. c) 4 bleibt, 10/25 durch 5 = 2/5.",
+   "lesen": "Vollständig kürzen"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Raster, gemischte Zahlen und Fehler",
+   "frage": "Max soll 4 6/10 vollständig kürzen. Welches Ergebnis ist richtig?",
+   "info": "Die 4 Ganzen bleiben. Nur der Bruchteil wird gekürzt: 6/10 = 3/5. Also 4 6/10 = 4 3/5. Bei 2 3/5 wurden die Ganzen mitgekürzt. Bei 4 3/10 wurde nur der Zähler geteilt. Bei 2 3/10 passiert beides.",
+   "antworten": [
+    "4 3/5",
+    "2 3/5",
+    "4 3/10",
+    "2 3/10"
+   ],
+   "richtig": 0,
+   "lesen": "Typische Fehler beim Kürzen"
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "D – Raster, gemischte Zahlen und Fehler",
+   "frage": "Jonas kürzt 13/39. Er streicht oben und unten die 3 weg und schreibt 1/9. Erkläre den Fehler. Gib das richtige Ergebnis an.",
+   "punkte": 2,
+   "muster": "Man darf keine Ziffern wegstreichen. Beim Kürzen teilt man Zähler und Nenner durch dieselbe Zahl. 13 und 39 sind beide durch 13 teilbar: 13 : 13 = 1 und 39 : 13 = 3. Richtig ist 1/3.",
+   "kriterien": [
+    "Fehler: Ziffern wegstreichen ist kein Kürzen. Man muss Zähler und Nenner durch dieselbe Zahl teilen.",
+    "Richtiges Ergebnis: 13/39 = 1/3 (durch 13 gekürzt)."
+   ],
+   "lesen": "Typische Fehler beim Kürzen"
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "D – Raster, gemischte Zahlen und Fehler",
+   "frage": "Kürzt man 2 10/12 vollständig, erhält man 2 5/6.",
+   "info": "Die 2 bleibt. 10/12 durch 2 ergibt 5/6. Also 2 10/12 = 2 5/6.",
+   "richtig": true,
+   "lesen": "Vollständig kürzen"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Raster, gemischte Zahlen und Fehler",
+   "frage": "Lena kürzt 9/15 und schreibt 6/12. Was hat sie falsch gemacht?",
+   "info": "Kürzen heißt teilen: 9 : 3 = 3 und 15 : 3 = 5. Richtig ist 3/5. 6/12 hat einen anderen Wert.",
+   "antworten": [
+    "Sie hat 3 abgezogen, statt durch 3 zu teilen.",
+    "Sie hätte mit 3 erweitern müssen.",
+    "Man kann 9/15 gar nicht kürzen.",
+    "Nichts, 6/12 ist richtig."
+   ],
+   "richtig": 0,
+   "lesen": "Typische Fehler beim Kürzen"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Raster, gemischte Zahlen und Fehler",
+   "frage": "Emma hat 32 Murmeln. 24 davon sind blau. Welcher Anteil der Murmeln ist blau? Kürze vollständig.",
+   "text": "{{3}}/{{4}} der Murmeln sind blau.",
+   "info": "24 von 32 Murmeln: 24/32. Die größte Kürzungszahl ist 8: 24 : 8 = 3 und 32 : 8 = 4. Also sind 3/4 der Murmeln blau.",
+   "lesen": "Vollständig kürzen"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Kürze vollständig.",
+   "text": "a) 35/42 = {{5}}/{{6}}\nb) 26/39 = {{2}}/{{3}}\nc) 56/63 = {{8}}/{{9}}",
+   "info": "a) 35/42 durch 7 = 5/6. b) 26/39 durch 13 = 2/3. c) 56/63 durch 7 = 8/9.",
+   "lesen": "Vollständig kürzen"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Ergänze die fehlende Zahl.",
+   "text": "a) 28/32 = 7/{{8}}\nb) 45/54 = {{5}}/6\nc) 60/100 = 3/{{5}}",
+   "tipp": "Suche zuerst die Kürzungszahl.",
+   "info": "a) 28 : 7 = 4, also 32 : 4 = 8. b) 54 : 6 = 9, also 45 : 9 = 5. c) 60 : 3 = 20, also 100 : 20 = 5.",
+   "lesen": "Kürzen: Zähler und Nenner durch dieselbe Zahl"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Kürze so weit wie möglich. Gib die Kürzungszahl an, mit der man in einem Schritt kürzen kann.",
+   "text": "a) 36/90 = {{2}}/{{5}}, Kürzungszahl {{18}}\nb) 48/64 = {{3}}/{{4}}, Kürzungszahl {{16}}",
+   "info": "a) ggT von 36 und 90 ist 18: 36 : 18 = 2, 90 : 18 = 5. b) ggT von 48 und 64 ist 16: 48 : 16 = 3, 64 : 16 = 4.",
+   "lesen": "Die größte Kürzungszahl finden"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Welche Brüche haben denselben Wert wie 2/3? Kürze zuerst. Kreuze alle richtigen an.",
+   "info": "16/24 = 2/3. 20/30 = 2/3. 22/33 = 2/3. 12/16 = 3/4. 20/25 = 4/5. 14/18 = 7/9. Nur die ersten drei ergeben 2/3.",
+   "antworten": [
+    "16/24",
+    "20/30",
+    "22/33",
+    "12/16",
+    "20/25",
+    "14/18"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "lesen": "Vollständig kürzen"
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Der Bruch 17/51 ist vollständig gekürzt.",
+   "info": "51 : 17 = 3. Also kann man durch 17 kürzen: 17/51 = 1/3. Ein Hinweis: Die Quersumme von 51 ist 6. Also ist 51 durch 3 teilbar: 51 = 3 · 17. Darum passt die 17 in 51.",
+   "richtig": false,
+   "lesen": [
+    "Vollständig kürzen",
+    "Teilbarkeitsregeln helfen beim Kürzen"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Kürze 3 28/40 vollständig.",
+   "text": "3 28/40 = {{3}} {{7}}/{{10}}",
+   "info": "Die 3 Ganzen bleiben. 28/40 durch 4 ergibt 7/10. Also 3 28/40 = 3 7/10.",
+   "lesen": "Vollständig kürzen"
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Wie heißt die größte Kürzungszahl von 54/90?",
+   "tipp": "Beide Quersummen sind 9. Geht noch mehr als 9?",
+   "info": "Teiler von 54: 1, 2, 3, 6, 9, 18, 27, 54. Der größte, der auch 90 teilt, ist 18. 54 : 18 = 3 und 90 : 18 = 5. Also 54/90 = 3/5.",
+   "richtig": [
+    "18",
+    "durch 18",
+    ": 18",
+    ":18"
+   ],
+   "lesen": "Die größte Kürzungszahl finden"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Ein Fußballspiel dauert 90 Minuten. Tim spielt 75 Minuten mit. Welchen Anteil des Spiels spielt er mit? Kürze vollständig.",
+   "text": "Tim spielt {{5}}/{{6}} des Spiels mit.",
+   "info": "75 von 90 Minuten: 75/90. Die größte Kürzungszahl ist 15: 75 : 15 = 5 und 90 : 15 = 6. Tim spielt 5/6 des Spiels mit.",
+   "lesen": "Vollständig kürzen"
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Erkläre, woran man erkennt, dass ein Bruch vollständig gekürzt ist. Zeige es an 9/16.",
+   "punkte": 2,
+   "muster": "Ein Bruch ist vollständig gekürzt, wenn Zähler und Nenner keinen gemeinsamen Teiler außer 1 haben. 9 hat die Teiler 1, 3, 9. 16 hat die Teiler 1, 2, 4, 8, 16. Gemeinsam ist nur die 1. Also ist 9/16 vollständig gekürzt.",
+   "kriterien": [
+    "Regel: Zähler und Nenner haben keinen gemeinsamen Teiler außer 1.",
+    "Beispiel richtig geprüft: Teiler von 9 und 16 verglichen, gemeinsam ist nur die 1."
+   ],
+   "lesen": "Vollständig kürzen"
+  }
+ ],
+ "nachlesen": {
+  "A – Kürzen verstehen": "Kürzen: Zähler und Nenner durch dieselbe Zahl",
+  "B – Teilbarkeitsregeln": "Teilbarkeitsregeln helfen beim Kürzen",
+  "C – Vollständig kürzen und größte Kürzungszahl": [
+   "Vollständig kürzen",
+   "Die größte Kürzungszahl finden"
+  ],
+  "D – Raster, gemischte Zahlen und Fehler": [
+   "Vollständig kürzen",
+   "Typische Fehler beim Kürzen"
+  ],
+  "E – Klassenarbeits-Mix": [
+   "Kürzen: Zähler und Nenner durch dieselbe Zahl",
+   "Teilbarkeitsregeln helfen beim Kürzen",
+   "Vollständig kürzen",
+   "Die größte Kürzungszahl finden"
+  ]
+ },
+ "termin": "2026-12-15",
+ "reihenfolge": 6,
+ "gruppe": "Mathearbeit 15.12.2026",
+ "dauerhaft": false,
+ "probe": false,
+ "karte": {
+  "titel": "Kürzungs-Künstler",
+  "motiv": "✂️",
+  "text": "Zähler und Nenner durch dieselbe Zahl: vollständig kürzen mit Teilbarkeitsregeln und der größten Kürzungszahl."
+ }
+}

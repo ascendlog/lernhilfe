@@ -1,0 +1,597 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": [
+  "joel",
+  "dario",
+  "lio",
+  "luca"
+ ],
+ "id": "mathe-6b-gemischte-zahlen-subtrahieren",
+ "titel": "Mathe Teil 6b: Gemischte Zahlen subtrahieren",
+ "fach": "Mathe",
+ "klasse": "6",
+ "beschreibung": "Gemischte Zahlen subtrahieren: Ganze und Bruchteile getrennt, ein Ganzes umwandeln, wenn der Bruchteil nicht reicht, und von natürlichen Zahlen subtrahieren. Dazu der Weg über unechte Brüche, Sachaufgaben und Zahlenrätsel.",
+ "hinweis": "Gemischte Zahlen tippst du in drei Felder: Ganze, Zähler, Nenner. Brüche tippst du in zwei Felder. Kürze den Bruchteil immer vollständig. Alle Aufgaben und Namen sind selbst ausgedacht. Rechnet ihr im Heft einen anderen Weg, gilt der Weg aus dem Heft.",
+ "lernblatt": [
+  {
+   "titel": "Gemischte Zahlen subtrahieren",
+   "text": "Eine **gemischte Zahl** besteht aus Ganzen und einem Bruchteil. 2 3/4 liest man „zwei drei Viertel“ und meint 2 + 3/4.\n\nBeim Subtrahieren rechnest du getrennt:\n\n- **Ganze minus Ganze**\n- **Bruchteil minus Bruchteil**\n\nBeispiel: 5 7/8 − 2 3/8 = 3 4/8 = 3 1/2. Die Ganzen: 5 − 2 = 3. Die Bruchteile: 7/8 − 3/8 = 4/8. Am Ende **kürzt** du den Bruchteil vollständig. Die Ganzen bleiben dabei, wie sie sind.\n\nHaben die Bruchteile **verschiedene Nenner**, machst du sie zuerst gleichnamig. Das zeigt das Bild: 4 5/6 − 1 1/4 = 4 10/12 − 1 3/12 = 3 7/12.\n\nSteht hinten nur ein Bruch, ziehst du ihn vom Bruchteil ab. Die Ganzen bleiben: 3 4/5 − 2/5 = 3 2/5.\n\nWird der Bruchteil genau 0, bleibt eine natürliche Zahl: 6 2/3 − 1 2/3 = 5.",
+   "merke": "Ganze minus Ganze, Bruchteil minus Bruchteil, dann den Bruchteil vollständig kürzen.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 110\" width=\"720\" height=\"110\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"720\" height=\"110\" fill=\"#ffffff\"/><text x=\"33.44\" y=\"61\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"59.31999999999999\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><line x1=\"46.9\" y1=\"52\" x2=\"71.8\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"59.31999999999999\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"95.96\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">−</text><text x=\"125.6\" y=\"61\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"151.48\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"139.0\" y1=\"52\" x2=\"163.9\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"151.48\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"188.11999999999998\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"217.76\" y=\"61\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"251.07999999999998\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">10</text><line x1=\"231.2\" y1=\"52\" x2=\"271.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"251.07999999999998\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">12</text><text x=\"295.15999999999997\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">−</text><text x=\"324.79999999999995\" y=\"61\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"358.11999999999995\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"338.2\" y1=\"52\" x2=\"378.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"358.11999999999995\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">12</text><text x=\"402.19999999999993\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"431.8399999999999\" y=\"61\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"465.1599999999999\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">7</text><line x1=\"445.3\" y1=\"52\" x2=\"485.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"465.1599999999999\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">12</text></svg>",
+   "bildAlt": "Rechnung: 4 5/6 − 1 1/4 = 4 10/12 − 1 3/12 = 3 7/12."
+  },
+  {
+   "titel": "Wenn der Bruchteil nicht reicht: ein Ganzes umwandeln",
+   "text": "Bei 5 1/4 − 2 3/4 gibt es ein Problem. Von 1 Viertel kannst du keine 3 Viertel wegnehmen. Der Bruchteil vorne ist zu klein.\n\nDie Lösung: Du nimmst **ein Ganzes** und **wandelst es in Bruchteile um**. Ein Ganzes sind 4 Viertel (1 = 4/4). Aus 5 Ganzen werden 4 Ganze. Aus 1/4 werden 4/4 + 1/4 = 5/4. Also 5 1/4 = 4 5/4. Der Wert bleibt gleich. Das zeigt das Bild.\n\nJetzt geht es: 5 1/4 − 2 3/4 = 4 5/4 − 2 3/4 = 2 2/4 = 2 1/2.\n\nBei verschiedenen Nennern machst du zuerst gleichnamig. Dann prüfst du, ob der Bruchteil reicht: 6 1/3 − 2 3/4 = 6 4/12 − 2 9/12 = 5 16/12 − 2 9/12 = 3 7/12.\n\n**Zweiter Weg: über unechte Brüche.** Wandle beide Zahlen in unechte Brüche um. Rechne. Wandle das Ergebnis zurück: 5 1/4 − 2 3/4 = 21/4 − 11/4 = 10/4 = 5/2 = 2 1/2. Dieser Weg ist immer erlaubt. Bei vielen Ganzen werden die Zahlen aber groß.",
+   "merke": "Reicht der Bruchteil nicht, wandle ein Ganzes in Bruchteile um: 5 1/4 = 4 5/4.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 684 218\" width=\"684\" height=\"218\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"684\" height=\"218\" fill=\"#ffffff\"/><text x=\"68\" y=\"67\" font-size=\"32\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"108\" y=\"51\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"95.6\" y1=\"56\" x2=\"120.4\" y2=\"56\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"108\" y=\"81\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><circle cx=\"204\" cy=\"56\" r=\"34\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"288\" cy=\"56\" r=\"34\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"372\" cy=\"56\" r=\"34\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"456\" cy=\"56\" r=\"34\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"540\" cy=\"56\" r=\"34\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M624,56 L624.0,22.0 A34,34 0 0 1 658.0,56.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M624,56 L658.0,56.0 A34,34 0 0 1 624.0,90.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M624,56 L624.0,90.0 A34,34 0 0 1 590.0,56.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M624,56 L590.0,56.0 A34,34 0 0 1 624.0,22.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"30\" y=\"168\" font-size=\"30\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"68\" y=\"169\" font-size=\"32\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"108\" y=\"153\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><line x1=\"95.6\" y1=\"158\" x2=\"120.4\" y2=\"158\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"108\" y=\"183\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><circle cx=\"204\" cy=\"158\" r=\"34\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"288\" cy=\"158\" r=\"34\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"372\" cy=\"158\" r=\"34\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"456\" cy=\"158\" r=\"34\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M540,158 L540.0,124.0 A34,34 0 0 1 574.0,158.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M540,158 L574.0,158.0 A34,34 0 0 1 540.0,192.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M540,158 L540.0,192.0 A34,34 0 0 1 506.0,158.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M540,158 L506.0,158.0 A34,34 0 0 1 540.0,124.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M624,158 L624.0,124.0 A34,34 0 0 1 658.0,158.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M624,158 L658.0,158.0 A34,34 0 0 1 624.0,192.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M624,158 L624.0,192.0 A34,34 0 0 1 590.0,158.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M624,158 L590.0,158.0 A34,34 0 0 1 624.0,124.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Oben: 5 ganze gefärbte Kreise und ein Kreis, von dem ein Viertel gefärbt ist. Das ist 5 1/4. Unten: 4 ganze Kreise, ein Kreis in 4 gefärbte Viertel geteilt und noch ein Viertel. Das ist 4 5/4. Beide Reihen zeigen gleich viel."
+  },
+  {
+   "titel": "Von einer natürlichen Zahl subtrahieren",
+   "text": "Bei 4 − 1 3/8 hat die 4 keinen Bruchteil. Du kannst also keine 3/8 abziehen. Auch hier **wandelst du ein Ganzes um**. Du nimmst den Nenner der gemischten Zahl: 1 = 8/8. Also 4 = 3 8/8.\n\nDann rechnest du wie gewohnt: 4 − 1 3/8 = 3 8/8 − 1 3/8 = 2 5/8.\n\nMit einem Bruch hinten geht es genauso: 3 − 2/5 = 2 5/5 − 2/5 = 2 3/5.\n\nAuch hier gibt es den **zweiten Weg** über unechte Brüche: 4 − 1 3/8 = 32/8 − 11/8 = 21/8 = 2 5/8.\n\n**Achtung, typischer Fehler:** 4 − 1 3/8 = 3 3/8 ist falsch. Hier wurden die 3/8 nicht abgezogen, sondern einfach hingeschrieben.",
+   "merke": "Von einer natürlichen Zahl: ein Ganzes in Bruchteile umwandeln (4 = 3 8/8), dann rechnen.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 110\" width=\"640\" height=\"110\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"110\" fill=\"#ffffff\"/><text x=\"36.2\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"68.6\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">−</text><text x=\"98.24\" y=\"61\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"124.11999999999999\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"111.7\" y1=\"52\" x2=\"136.6\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"124.11999999999999\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">8</text><text x=\"160.76\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"190.4\" y=\"61\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"216.28\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">8</text><line x1=\"203.8\" y1=\"52\" x2=\"228.7\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"216.28\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">8</text><text x=\"252.92\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">−</text><text x=\"282.56\" y=\"61\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"308.44\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"296.0\" y1=\"52\" x2=\"320.9\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"308.44\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">8</text><text x=\"345.08\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"374.71999999999997\" y=\"61\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"400.59999999999997\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><line x1=\"388.2\" y1=\"52\" x2=\"413.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"400.59999999999997\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">8</text></svg>",
+   "bildAlt": "Rechnung: 4 − 1 3/8 = 3 8/8 − 1 3/8 = 2 5/8."
+  },
+  {
+   "titel": "Sachaufgaben und Zahlenrätsel",
+   "text": "In Sachaufgaben geht es oft um einen **Rest**: Was bleibt übrig? Dann rechnest du minus. Schreibe die Einheit dazu.\n\nRestlänge: Ein Seil ist 5 1/3 m lang. Lea schneidet 2 1/2 m ab. Rest: 5 1/3 − 2 1/2 = 5 2/6 − 2 3/6 = 4 8/6 − 2 3/6 = 2 5/6. Es bleiben 2 5/6 m.\n\nRestzeit: Das Training dauert 1 1/2 Stunden. 3/4 Stunde ist schon vorbei. Es bleiben 1 1/2 − 3/4 = 1 2/4 − 3/4 = 6/4 − 3/4 = 3/4 Stunde. Das sind 45 Minuten.\n\n**Zahlenrätsel** löst du rückwärts. Minus wird durch Plus rückgängig gemacht. Plus wird durch Minus rückgängig gemacht.\n\nBeispiel: ? − 1 2/5 = 2 1/5. Rechne 2 1/5 + 1 2/5 = 3 3/5. Also ist ? = 3 3/5.\n\nFehlt die Zahl hinter dem Minus, rechnest du: erste Zahl minus Ergebnis. Beispiel: 4 1/2 − ? = 1 3/4. Rechne 4 1/2 − 1 3/4 = 4 2/4 − 1 3/4 = 3 6/4 − 1 3/4 = 2 3/4. Also ist ? = 2 3/4.\n\nBei **Plus und Minus gemischt** rechnest du von links nach rechts.",
+   "merke": "Rätsel rückwärts lösen: Minus wird durch Plus rückgängig gemacht und Plus durch Minus."
+  },
+  {
+   "titel": "Typische Fehler und die Probe",
+   "text": "**Typische Fehler:**\n\n- Bruchteile vertauscht: 5 1/4 − 2 3/4 = 3 2/4. Falsch! Hier wurde 3/4 − 1/4 gerechnet. Richtig ist 2 1/2.\n- Ein Ganzes umgewandelt, aber bei den Ganzen nicht 1 weggenommen: 5 1/4 = 5 5/4. Falsch! Richtig ist 4 5/4.\n- Bruchteil einfach übernommen: 4 − 1 3/8 = 3 3/8. Falsch! Richtig ist 2 5/8.\n- Falsche Bruchteile beim Umwandeln: Bei Vierteln ist 1 = 4/4. Bei Fünfteln ist 1 = 5/5.\n- Am Ende nicht gekürzt: 2 2/4 stehen gelassen. Richtig ist 2 1/2.\n\n**Die Probe:** Rechne Ergebnis plus die abgezogene Zahl. Es muss die erste Zahl herauskommen.\n\nBeispiel: 5 1/4 − 2 3/4 = 2 1/2. Probe: 2 1/2 + 2 3/4 = 2 2/4 + 2 3/4 = 4 5/4 = 5 1/4. Das ist die erste Zahl. Die Rechnung stimmt.",
+   "merke": "Probe: Ergebnis plus abgezogene Zahl muss die erste Zahl ergeben."
+  }
+ ],
+ "aufgaben": [
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Ganze und Bruchteile subtrahieren",
+   "frage": "Rechne: Ganze minus Ganze, Bruchteil minus Bruchteil. Schreibe das Ergebnis als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "a) 4 5/7 − 1 2/7 = {{3}} {{3}}/{{7}}\nb) 6 8/9 − 2 4/9 = {{4}} {{4}}/{{9}}\nc) 7 9/11 − 3 5/11 = {{4}} {{4}}/{{11}}",
+   "info": "4 5/7 − 1 2/7 = 3 3/7; 6 8/9 − 2 4/9 = 4 4/9; 7 9/11 − 3 5/11 = 4 4/11. Hier musst du nicht kürzen."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Ganze und Bruchteile subtrahieren",
+   "frage": "Rechne 6 13/16 − 2 5/16 in Schritten.",
+   "text": "Ganze: 6 − 2 = {{4}}\nBruchteile: 13/16 − 5/16 = {{8}}/16\nErgebnis, Bruchteil vollständig gekürzt: {{4}} {{1}}/{{2}}",
+   "info": "6 13/16 − 2 5/16 = 4 8/16 = 4 1/2. 8/16 kürzt man durch 8 zu 1/2. Die 4 Ganzen bleiben."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Ganze und Bruchteile subtrahieren",
+   "frage": "Was ist 8 7/12 − 5 1/12?",
+   "info": "8 7/12 − 5 1/12 = 3 6/12 = 3 1/2. 13 2/3 ist die Summe, nicht der Unterschied. Bei 3 6/24 wurden die Nenner addiert. Der Nenner bleibt aber 12. Bei 4 1/2 sind die Ganzen falsch: 8 − 5 = 3.",
+   "antworten": [
+    "3 1/2",
+    "13 2/3",
+    "3 6/24",
+    "4 1/2"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Ganze und Bruchteile subtrahieren",
+   "frage": "Rechne. Die Ganzen bleiben, nur der Bruchteil wird kleiner. Schreibe das Ergebnis als gemischte Zahl. Kürze den Bruchteil vollständig. Bleibt kein Bruchteil übrig, schreibe nur die Zahl.",
+   "text": "a) 6 7/9 − 4/9 = {{6}} {{1}}/{{3}}\nb) 5 7/10 − 1/10 = {{5}} {{3}}/{{5}}\nc) 4 3/8 − 3/8 = {{4}}",
+   "info": "6 7/9 − 4/9 = 6 3/9 = 6 1/3; 5 7/10 − 1/10 = 5 6/10 = 5 3/5; 4 3/8 − 3/8 = 4. Bei c) wird der Bruchteil 0. Dann bleibt die natürliche Zahl 4."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Ganze und Bruchteile subtrahieren",
+   "frage": "Mache die Bruchteile gleichnamig. Der Hauptnenner steht schon da. Rechne dann. Schreibe das Ergebnis als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "a) 5 3/4 − 2 1/3 = 5 {{9}}/12 − 2 {{4}}/12 = {{3}} {{5}}/{{12}}\nb) 6 5/6 − 1 4/9 = 6 {{15}}/18 − 1 {{8}}/18 = {{5}} {{7}}/{{18}}",
+   "info": "5 3/4 − 2 1/3 = 5 9/12 − 2 4/12 = 3 5/12; 6 5/6 − 1 4/9 = 6 15/18 − 1 8/18 = 5 7/18."
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "A – Ganze und Bruchteile subtrahieren",
+   "frage": "Diese Rechnung ist richtig: 6 7/10 − 2 3/10 = 4 2/5.",
+   "info": "6 7/10 − 2 3/10 = 4 4/10 = 4 2/5. 4/10 kürzt man durch 2 zu 2/5. Die 4 Ganzen bleiben.",
+   "richtig": true
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "A – Ganze und Bruchteile subtrahieren",
+   "frage": "Rechne. Kürze den Bruchteil vollständig. Ordne jeder Aufgabe ihr Ergebnis zu.",
+   "tipp": "Mache bei verschiedenen Nennern zuerst die Bruchteile gleichnamig.",
+   "info": "3 7/8 − 1 3/8 = 2 4/8 = 2 1/2; 6 7/8 − 2 1/2 = 6 7/8 − 2 4/8 = 4 3/8; 4 5/6 − 1 1/2 = 4 5/6 − 1 3/6 = 3 2/6 = 3 1/3; 5 7/12 − 3 1/4 = 5 7/12 − 3 3/12 = 2 4/12 = 2 1/3. 3 1/2 passt zu keiner Aufgabe.",
+   "paare": [
+    [
+     "3 7/8 − 1 3/8",
+     "2 1/2"
+    ],
+    [
+     "6 7/8 − 2 1/2",
+     "4 3/8"
+    ],
+    [
+     "4 5/6 − 1 1/2",
+     "3 1/3"
+    ],
+    [
+     "5 7/12 − 3 1/4",
+     "2 1/3"
+    ]
+   ],
+   "extra": [
+    "3 1/2"
+   ]
+  },
+  {
+   "typ": "reihenfolge",
+   "abschnitt": "A – Ganze und Bruchteile subtrahieren",
+   "frage": "Bringe die Rechenschritte für 6 5/8 − 2 1/6 in die richtige Reihenfolge.",
+   "info": "Erst die Bruchteile gleichnamig machen, dann rechnen, zum Schluss kürzen: 6 5/8 − 2 1/6 = 6 15/24 − 2 4/24 = 4 11/24.",
+   "schritte": [
+    "Hauptnenner der Bruchteile suchen: 24",
+    "Bruchteile erweitern: 6 15/24 − 2 4/24",
+    "Ganze minus Ganze und Bruchteil minus Bruchteil: 4 11/24",
+    "Prüfen, ob man kürzen kann: 11/24 ist schon vollständig gekürzt"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Ganze und Bruchteile subtrahieren",
+   "frage": "Rechne. Schreibe das Ergebnis als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "a) 7 11/12 − 2 1/4 = {{5}} {{2}}/{{3}}\nb) 9 7/10 − 4 1/5 = {{5}} {{1}}/{{2}}",
+   "tipp": "Mache die Bruchteile gleichnamig. Am Ende kannst du bei beiden Aufgaben kürzen.",
+   "info": "7 11/12 − 2 1/4 = 7 11/12 − 2 3/12 = 5 8/12 = 5 2/3; 9 7/10 − 4 1/5 = 9 7/10 − 4 2/10 = 5 5/10 = 5 1/2."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Ein Ganzes umwandeln",
+   "frage": "Bei welchen Aufgaben reicht der Bruchteil der ersten Zahl aus? Dort musst du kein Ganzes umwandeln. Mehrere sind richtig.",
+   "tipp": "Mache die Bruchteile gleichnamig und vergleiche dann die Zähler.",
+   "info": "Vergleiche die Bruchteile mit gleichem Nenner: 3/5 > 1/5; 1/3 < 2/3; 3/4 > 2/4; 1/6 < 3/6; 5/8 = 5/8; 4/10 < 5/10. Ist der vordere Bruchteil kleiner, musst du ein Ganzes umwandeln.",
+   "antworten": [
+    "4 3/5 − 1 1/5",
+    "5 3/4 − 2 1/2",
+    "7 5/8 − 3 5/8",
+    "6 1/3 − 2 2/3",
+    "3 1/6 − 1 1/2",
+    "8 2/5 − 1 1/2"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "lesen": [
+    "Gemischte Zahlen subtrahieren",
+    "Wenn der Bruchteil nicht reicht: ein Ganzes umwandeln"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ein Ganzes umwandeln",
+   "frage": "Nimm ein Ganzes weg und schreibe es als Bruchteil dazu. Der Wert bleibt gleich.",
+   "text": "a) 4 1/3 = {{3}} {{4}}/3\nb) 6 2/5 = {{5}} {{7}}/5\nc) 3 3/8 = {{2}} {{11}}/8",
+   "tipp": "Ein Ganzes hat so viele Teile, wie der Nenner sagt: 1 = 3/3, 1 = 5/5, 1 = 8/8.",
+   "info": "Bei den Ganzen wird 1 weggenommen. Der Zähler wird um den Nenner größer. 4 1/3 = 3 + 3/3 + 1/3 = 3 4/3; 6 2/5 = 5 + 5/5 + 2/5 = 5 7/5; 3 3/8 = 2 + 8/8 + 3/8 = 2 11/8."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ein Ganzes umwandeln",
+   "frage": "1/5 ist kleiner als 4/5. Wandle zuerst ein Ganzes um. Rechne dann. Schreibe das Ergebnis als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "6 1/5 − 3 4/5 = {{5}} {{6}}/5 − 3 4/5 = {{2}} {{2}}/{{5}}",
+   "info": "6 1/5 = 5 + 5/5 + 1/5 = 5 6/5. Dann: 6 1/5 − 3 4/5 = 5 6/5 − 3 4/5 = 2 2/5."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ein Ganzes umwandeln",
+   "frage": "Rechne. Schreibe das Ergebnis als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "a) 7 2/9 − 4 5/9 = {{2}} {{2}}/{{3}}\nb) 5 1/6 − 1 5/6 = {{3}} {{1}}/{{3}}\nc) 8 3/10 − 2 7/10 = {{5}} {{3}}/{{5}}",
+   "tipp": "Ist der Bruchteil vorne zu klein? Dann wandle ein Ganzes um.",
+   "info": "7 2/9 − 4 5/9 = 6 11/9 − 4 5/9 = 2 6/9 = 2 2/3; 5 1/6 − 1 5/6 = 4 7/6 − 1 5/6 = 3 2/6 = 3 1/3; 8 3/10 − 2 7/10 = 7 13/10 − 2 7/10 = 5 6/10 = 5 3/5."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Ein Ganzes umwandeln",
+   "frage": "Ben rechnet: 7 2/5 − 3 4/5 = 4 2/5. Was hat er falsch gemacht?",
+   "info": "2/5 ist kleiner als 4/5. Ben hat die Bruchteile einfach vertauscht. Richtig: 7 2/5 − 3 4/5 = 6 7/5 − 3 4/5 = 3 3/5. Probe: 3 3/5 + 3 4/5 = 6 7/5 = 7 2/5.",
+   "antworten": [
+    "Er hat 4/5 − 2/5 gerechnet, statt ein Ganzes umzuwandeln.",
+    "Er hat die Ganzen falsch subtrahiert. 7 − 3 ist nicht 4.",
+    "Er hätte bei den Bruchteilen die Nenner subtrahieren müssen.",
+    "Er hat nichts falsch gemacht. 4 2/5 ist richtig."
+   ],
+   "richtig": 0,
+   "lesen": [
+    "Wenn der Bruchteil nicht reicht: ein Ganzes umwandeln",
+    "Typische Fehler und die Probe"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ein Ganzes umwandeln",
+   "frage": "Der Hauptnenner ist 12. Mache die Bruchteile gleichnamig. Wandle dann ein Ganzes um. Rechne. Schreibe das Ergebnis als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "5 1/6 − 2 3/4 = 5 {{2}}/12 − 2 {{9}}/12 = 4 {{14}}/12 − 2 9/12 = {{2}} {{5}}/{{12}}",
+   "info": "5 1/6 − 2 3/4 = 5 2/12 − 2 9/12 = 4 14/12 − 2 9/12 = 2 5/12. 2/12 ist kleiner als 9/12, darum wird aus 5 2/12 die Zahl 4 14/12."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ein Ganzes umwandeln",
+   "frage": "Lies am Zahlenstrahl ab, wo A und B liegen. Schreibe beide als gemischte Zahl. Berechne dann den Abstand von A bis B. Kürze den Bruchteil vollständig.",
+   "text": "A liegt bei {{1}} {{3}}/{{4}}.\nB liegt bei {{4}} {{1}}/{{4}}.\nAbstand von A bis B: {{2}} {{1}}/{{2}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 770 180\" width=\"770\" height=\"180\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"770\" height=\"180\" fill=\"#ffffff\"/><line x1=\"26\" y1=\"120\" x2=\"742\" y2=\"120\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"750,120 736,113 736,127\" fill=\"#222\"/><line x1=\"40.0\" y1=\"106\" x2=\"40.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"40.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"74.0\" y1=\"112\" x2=\"74.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"108.0\" y1=\"112\" x2=\"108.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"142.0\" y1=\"112\" x2=\"142.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"176.0\" y1=\"106\" x2=\"176.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"176.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"210.0\" y1=\"112\" x2=\"210.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"244.0\" y1=\"112\" x2=\"244.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"278.0\" y1=\"112\" x2=\"278.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"312.0\" y1=\"106\" x2=\"312.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"312.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"346.0\" y1=\"112\" x2=\"346.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"380.0\" y1=\"112\" x2=\"380.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"414.0\" y1=\"112\" x2=\"414.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"448.0\" y1=\"106\" x2=\"448.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"448.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"482.0\" y1=\"112\" x2=\"482.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"516.0\" y1=\"112\" x2=\"516.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"550.0\" y1=\"112\" x2=\"550.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"584.0\" y1=\"106\" x2=\"584.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"584.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"618.0\" y1=\"112\" x2=\"618.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"652.0\" y1=\"112\" x2=\"652.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"686.0\" y1=\"112\" x2=\"686.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"720.0\" y1=\"106\" x2=\"720.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"720.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><circle cx=\"278.0\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"278.0\" y1=\"112\" x2=\"278.0\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"278.0\" y=\"76\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">A</text><circle cx=\"618.0\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"618.0\" y1=\"112\" x2=\"618.0\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"618.0\" y=\"76\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">B</text></svg>",
+   "bildAlt": "Zahlenstrahl von 0 bis 5. Jede Einheit ist in 4 gleich große Abschnitte geteilt. Zwei Punkte A und B sind markiert. Wo sie liegen, siehst du im Bild.",
+   "tipp": "Jeder kleine Abschnitt ist 1/4. Zähle von der Zahl links vom Punkt aus.",
+   "info": "A liegt 3 Viertel rechts von der 1, also bei 1 3/4. B liegt 1 Viertel rechts von der 4, also bei 4 1/4. Abstand: 4 1/4 − 1 3/4 = 3 5/4 − 1 3/4 = 2 2/4 = 2 1/2."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ein Ganzes umwandeln",
+   "frage": "Rechne über unechte Brüche. Kürze und wandle das Ergebnis am Ende in eine gemischte Zahl um.",
+   "text": "4 3/10 − 1 7/10 = {{43}}/10 − {{17}}/10 = {{26}}/10 = {{2}} {{3}}/{{5}}",
+   "tipp": "Ganze mal Nenner plus Zähler. Der Nenner bleibt.",
+   "info": "4 · 10 + 3 = 43 und 1 · 10 + 7 = 17. Dann: 4 3/10 − 1 7/10 = 43/10 − 17/10 = 26/10 = 13/5 = 2 3/5. 26/10 kürzt man durch 2 zu 13/5. Zurück: 13 : 5 = 2 Rest 3.",
+   "lesen": "Wenn der Bruchteil nicht reicht: ein Ganzes umwandeln"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ein Ganzes umwandeln",
+   "frage": "Mache zuerst die Bruchteile gleichnamig. Rechne dann. Schreibe das Ergebnis als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "a) 4 1/2 − 1 2/3 = {{2}} {{5}}/{{6}}\nb) 6 1/4 − 3 5/6 = {{2}} {{5}}/{{12}}\nc) 5 2/5 − 2 1/2 = {{2}} {{9}}/{{10}}",
+   "tipp": "Vergleiche die Bruchteile nach dem Gleichnamig-Machen. Ist der vordere kleiner, wandle ein Ganzes um.",
+   "info": "4 1/2 − 1 2/3 = 4 3/6 − 1 4/6 = 3 9/6 − 1 4/6 = 2 5/6; 6 1/4 − 3 5/6 = 6 3/12 − 3 10/12 = 5 15/12 − 3 10/12 = 2 5/12; 5 2/5 − 2 1/2 = 5 4/10 − 2 5/10 = 4 14/10 − 2 5/10 = 2 9/10."
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "B – Ein Ganzes umwandeln",
+   "frage": "Erkläre, warum du bei 3 1/5 − 1 3/5 ein Ganzes umwandeln musst. Rechne die Aufgabe.",
+   "punkte": 3,
+   "muster": "1/5 ist kleiner als 3/5. Man kann 3 Fünftel nicht von 1 Fünftel wegnehmen. Darum nimmt man ein Ganzes und schreibt es als 5/5 dazu: 3 1/5 = 2 6/5. Dann: 3 1/5 − 1 3/5 = 2 6/5 − 1 3/5 = 1 3/5.",
+   "kriterien": [
+    "Grund: Der Bruchteil vorne (1/5) ist kleiner als der hinten (3/5).",
+    "Umwandeln: 3 1/5 = 2 6/5 (ein Ganzes = 5/5).",
+    "Ergebnis: 1 3/5."
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Von einer natürlichen Zahl subtrahieren",
+   "frage": "Wandle ein Ganzes in Bruchteile um. Nimm den angegebenen Nenner.",
+   "text": "a) 4 mit dem Nenner 8: 4 = {{3}} {{8}}/8\nb) 2 mit dem Nenner 5: 2 = {{1}} {{5}}/5\nc) 6 mit dem Nenner 12: 6 = {{5}} {{12}}/12",
+   "info": "Ein Ganzes ist n/n, also so viele Teile, wie der Nenner sagt. 4 = 3 + 1 = 3 8/8; 2 = 1 + 1 = 1 5/5; 6 = 5 + 1 = 5 12/12."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Von einer natürlichen Zahl subtrahieren",
+   "frage": "Wandle zuerst ein Ganzes um. Rechne dann. Schreibe das Ergebnis als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "5 − 4/9 = {{4}} {{9}}/9 − 4/9 = {{4}} {{5}}/{{9}}",
+   "info": "5 = 4 9/9. Dann: 5 − 4/9 = 4 9/9 − 4/9 = 4 5/9."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Von einer natürlichen Zahl subtrahieren",
+   "frage": "Rechne. Schreibe das Ergebnis als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "a) 3 − 1 5/6 = {{1}} {{1}}/{{6}}\nb) 7 − 4 2/9 = {{2}} {{7}}/{{9}}\nc) 5 − 2 3/4 = {{2}} {{1}}/{{4}}",
+   "tipp": "Schreibe die natürliche Zahl so, dass sie einen Bruchteil mit dem richtigen Nenner hat.",
+   "info": "3 − 1 5/6 = 2 6/6 − 1 5/6 = 1 1/6; 7 − 4 2/9 = 6 9/9 − 4 2/9 = 2 7/9; 5 − 2 3/4 = 4 4/4 − 2 3/4 = 2 1/4."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Von einer natürlichen Zahl subtrahieren",
+   "frage": "Lena rechnet 6 − 2 1/5. Welches Ergebnis ist richtig?",
+   "info": "6 − 2 1/5 = 5 5/5 − 2 1/5 = 3 4/5. Bei 4 1/5 wurde 1/5 nicht abgezogen, sondern hingeschrieben. Bei 4 4/5 wurde das Ganze umgewandelt, aber bei den Ganzen nicht 1 weggenommen. 8 1/5 ist die Summe.",
+   "antworten": [
+    "3 4/5",
+    "4 1/5",
+    "4 4/5",
+    "8 1/5"
+   ],
+   "richtig": 0,
+   "lesen": [
+    "Von einer natürlichen Zahl subtrahieren",
+    "Typische Fehler und die Probe"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Von einer natürlichen Zahl subtrahieren",
+   "frage": "Rechne. Schreibe das Ergebnis als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "a) 4 − 2/3 = {{3}} {{1}}/{{3}}\nb) 5 − 7/10 = {{4}} {{3}}/{{10}}\nc) 6 − 1/9 = {{5}} {{8}}/{{9}}",
+   "info": "Ein Ganzes wird umgewandelt, die anderen Ganzen bleiben. 4 − 2/3 = 3 3/3 − 2/3 = 3 1/3; 5 − 7/10 = 4 10/10 − 7/10 = 4 3/10; 6 − 1/9 = 5 9/9 − 1/9 = 5 8/9."
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "C – Von einer natürlichen Zahl subtrahieren",
+   "frage": "Diese Rechnung ist richtig: 8 − 3 1/2 = 5 1/2.",
+   "info": "Richtig ist 8 − 3 1/2 = 7 2/2 − 3 1/2 = 4 1/2. Bei 5 1/2 wurde nur 8 − 3 gerechnet und die 1/2 einfach hingeschrieben.",
+   "richtig": false,
+   "lesen": [
+    "Von einer natürlichen Zahl subtrahieren",
+    "Typische Fehler und die Probe"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Von einer natürlichen Zahl subtrahieren",
+   "frage": "Rechne über unechte Brüche. Wandle das Ergebnis am Ende in eine gemischte Zahl um.",
+   "text": "4 − 2 3/7 = {{28}}/7 − {{17}}/7 = {{11}}/7 = {{1}} {{4}}/{{7}}",
+   "info": "4 = 28/7 (4 · 7 = 28) und 2 3/7 = 17/7 (2 · 7 + 3 = 17). Dann: 4 − 2 3/7 = 28/7 − 17/7 = 11/7 = 1 4/7.",
+   "lesen": [
+    "Von einer natürlichen Zahl subtrahieren",
+    "Wenn der Bruchteil nicht reicht: ein Ganzes umwandeln"
+   ]
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "C – Von einer natürlichen Zahl subtrahieren",
+   "frage": "Rechne. Ordne jeder Aufgabe ihr Ergebnis zu.",
+   "info": "5 − 1 1/2 = 4 2/2 − 1 1/2 = 3 1/2; 3 − 5/8 = 2 8/8 − 5/8 = 2 3/8; 4 − 2 2/3 = 3 3/3 − 2 2/3 = 1 1/3; 6 − 3 3/4 = 5 4/4 − 3 3/4 = 2 1/4. 4 1/2 passt zu keiner Aufgabe. Es entsteht, wenn man bei 5 − 1 1/2 die 1/2 einfach hinschreibt.",
+   "paare": [
+    [
+     "5 − 1 1/2",
+     "3 1/2"
+    ],
+    [
+     "3 − 5/8",
+     "2 3/8"
+    ],
+    [
+     "4 − 2 2/3",
+     "1 1/3"
+    ],
+    [
+     "6 − 3 3/4",
+     "2 1/4"
+    ]
+   ],
+   "extra": [
+    "4 1/2"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Von einer natürlichen Zahl subtrahieren",
+   "frage": "Ein Wanderweg ist 4 km lang. Mia ist schon 1 2/5 km gegangen. Wie weit ist es noch? Gib den Rest als gemischte Zahl in km an. Gib ihn dann in Metern an.",
+   "text": "a) Es fehlen noch {{2}} {{3}}/{{5}} km.\nb) Das sind {{2600}} m.",
+   "info": "a) 4 − 1 2/5 = 3 5/5 − 1 2/5 = 2 3/5 km. b) 2 km = 2000 m. 3/5 km = 1000 m : 5 · 3 = 600 m. Zusammen 2600 m.",
+   "lesen": [
+    "Von einer natürlichen Zahl subtrahieren",
+    "Sachaufgaben und Zahlenrätsel"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "Ein Brett ist 3 1/4 m lang. Paul sägt 1 7/8 m ab. Wie lang ist der Rest? Schreibe das Ergebnis als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "Der Rest ist {{1}} {{3}}/{{8}} m lang.",
+   "tipp": "Mache die Bruchteile gleichnamig. Reicht der Bruchteil vorne?",
+   "info": "3 1/4 − 1 7/8 = 3 2/8 − 1 7/8 = 2 10/8 − 1 7/8 = 1 3/8 m."
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "Ein Ausflug dauert 4 1/4 Stunden. 1 1/2 Stunden sind schon vorbei. Wie viele Minuten dauert der Ausflug noch?",
+   "tipp": "1 Stunde hat 60 Minuten.",
+   "info": "Weg 1: 4 1/4 h = 255 min und 1 1/2 h = 90 min. 255 min − 90 min = 165 min. Weg 2: 4 1/4 − 1 1/2 = 4 1/4 − 1 2/4 = 3 5/4 − 1 2/4 = 2 3/4 h. 2 h = 120 min und 3/4 h = 45 min, zusammen 165 min.",
+   "richtig": [
+    "165",
+    "165 min",
+    "165min"
+   ],
+   "einheit": "min"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "Welche Zahl fehlt? Rechne rückwärts. Schreibe die fehlende Zahl als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "a) {{3}} {{1}}/{{2}} − 2 3/8 = 1 1/8\nb) {{3}} {{2}}/{{3}} + 1 1/6 = 4 5/6",
+   "tipp": "Minus wird durch Plus rückgängig gemacht. Plus wird durch Minus rückgängig gemacht.",
+   "info": "a) Plus rechnen: 1 1/8 + 2 3/8 = 3 4/8 = 3 1/2. b) Minus rechnen: 4 5/6 − 1 1/6 = 3 4/6 = 3 2/3."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "Welche Zahl fehlt? Schreibe die fehlende Zahl als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "6 1/4 − {{2}} {{1}}/{{2}} = 3 3/4",
+   "tipp": "Was nimmst du von 6 1/4 weg, damit 3 3/4 übrig bleibt?",
+   "info": "Rechne erste Zahl minus Ergebnis: 6 1/4 − 3 3/4 = 5 5/4 − 3 3/4 = 2 2/4 = 2 1/2. Probe: 6 1/4 − 2 1/2 = 6 1/4 − 2 2/4 = 5 5/4 − 2 2/4 = 3 3/4."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "Rechne von links nach rechts. Kürze vollständig. Schreibe das Ergebnis als gemischte Zahl oder als natürliche Zahl.",
+   "text": "a) 3 1/2 + 1 1/4 − 1 3/4 = {{3}}\nb) 5 2/3 − 1 5/6 + 1/2 = {{4}} {{1}}/{{3}}",
+   "tipp": "Rechne zuerst die ersten beiden Zahlen. Rechne dann mit dem Zwischenergebnis weiter.",
+   "info": "a) 3 1/2 + 1 1/4 = 3 2/4 + 1 1/4 = 4 3/4. Dann 4 3/4 − 1 3/4 = 3. b) 5 2/3 − 1 5/6 = 5 4/6 − 1 5/6 = 4 10/6 − 1 5/6 = 3 5/6. Dann 3 5/6 + 1/2 = 3 5/6 + 3/6 = 3 8/6 = 4 2/6 = 4 1/3.",
+   "lesen": [
+    "Sachaufgaben und Zahlenrätsel",
+    "Wenn der Bruchteil nicht reicht: ein Ganzes umwandeln"
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "Lea hat 4 kg Mehl. Für Brot braucht sie 1 3/4 kg. Für Kuchen braucht sie 3/4 kg. Wie viel Mehl bleibt übrig?",
+   "tipp": "Ziehe beide Mengen nacheinander ab.",
+   "info": "Erst das Brot: 4 − 1 3/4 = 3 4/4 − 1 3/4 = 2 1/4. Dann der Kuchen: 2 1/4 − 3/4 = 1 5/4 − 3/4 = 1 2/4 = 1 1/2. Es bleiben 1 1/2 kg. 2 1/4 kg bleiben nur, wenn man den Kuchen vergisst. 2 1/2 kg entsteht, wenn man bei 2 1/4 − 3/4 die Bruchteile vertauscht. 3 kg entsteht, wenn man bei 4 − 1 3/4 die 3/4 einfach hinschreibt.",
+   "antworten": [
+    "1 1/2 kg",
+    "2 1/4 kg",
+    "2 1/2 kg",
+    "3 kg"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "Ein Seil ist 6 m lang. Tim schneidet 2 2/5 m ab. Es bleiben 4 3/5 m übrig.",
+   "info": "Richtig ist 6 − 2 2/5 = 5 5/5 − 2 2/5 = 3 3/5 m. Bei 4 3/5 wurde 6 = 6 5/5 geschrieben. Bei den Ganzen muss aber 1 weg: 6 = 5 5/5.",
+   "richtig": false,
+   "lesen": [
+    "Von einer natürlichen Zahl subtrahieren",
+    "Sachaufgaben und Zahlenrätsel"
+   ]
+  },
+  {
+   "typ": "reihenfolge",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "Rechne jede Aufgabe aus. Ordne die Aufgaben nach ihrem Ergebnis. Beginne mit dem kleinsten Ergebnis.",
+   "info": "5 1/4 − 3 3/4 = 4 5/4 − 3 3/4 = 1 2/4 = 1 1/2; 4 − 1 5/6 = 3 6/6 − 1 5/6 = 2 1/6; 6 2/3 − 4 1/3 = 2 1/3; 3 7/8 − 3/4 = 3 7/8 − 6/8 = 3 1/8. Also 1 1/2 < 2 1/6 < 2 1/3 < 3 1/8.",
+   "schritte": [
+    "5 1/4 − 3 3/4",
+    "4 − 1 5/6",
+    "6 2/3 − 4 1/3",
+    "3 7/8 − 3/4"
+   ],
+   "lesen": [
+    "Gemischte Zahlen subtrahieren",
+    "Wenn der Bruchteil nicht reicht: ein Ganzes umwandeln",
+    "Von einer natürlichen Zahl subtrahieren"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "Auf dem Tisch liegen Pizzen. Jede ist in 4 gleiche Stücke geteilt. Die gefärbten Stücke sind noch da. Die Kinder essen 1 3/4 Pizzen. Wie viel Pizza bleibt übrig? Schreibe das Ergebnis als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "Da sind {{3}} {{1}}/{{4}} Pizzen.\nEs bleiben {{1}} {{1}}/{{2}} Pizzen übrig.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 150\" width=\"620\" height=\"150\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"620\" height=\"150\" fill=\"#ffffff\"/><path d=\"M85,75 L85.0,15.0 A60,60 0 0 1 145.0,75.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M85,75 L145.0,75.0 A60,60 0 0 1 85.0,135.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M85,75 L85.0,135.0 A60,60 0 0 1 25.0,75.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M85,75 L25.0,75.0 A60,60 0 0 1 85.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M235,75 L235.0,15.0 A60,60 0 0 1 295.0,75.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M235,75 L295.0,75.0 A60,60 0 0 1 235.0,135.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M235,75 L235.0,135.0 A60,60 0 0 1 175.0,75.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M235,75 L175.0,75.0 A60,60 0 0 1 235.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M385,75 L385.0,15.0 A60,60 0 0 1 445.0,75.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M385,75 L445.0,75.0 A60,60 0 0 1 385.0,135.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M385,75 L385.0,135.0 A60,60 0 0 1 325.0,75.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M385,75 L325.0,75.0 A60,60 0 0 1 385.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M535,75 L535.0,15.0 A60,60 0 0 1 595.0,75.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M535,75 L595.0,75.0 A60,60 0 0 1 535.0,135.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M535,75 L535.0,135.0 A60,60 0 0 1 475.0,75.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M535,75 L475.0,75.0 A60,60 0 0 1 535.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Vier Pizzen, jede in 4 gleich große Stücke geteilt. Einige Stücke sind gefärbt. Wie viele, siehst du im Bild.",
+   "info": "Drei Pizzen sind ganz da, von der vierten noch 1 Stück: 3 1/4 Pizzen. Übrig: 3 1/4 − 1 3/4 = 2 5/4 − 1 3/4 = 1 2/4 = 1 1/2.",
+   "lesen": [
+    "Sachaufgaben und Zahlenrätsel",
+    "Wenn der Bruchteil nicht reicht: ein Ganzes umwandeln"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Berechne. Schreibe das Ergebnis als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "a) 8 7/9 − 5 4/9 = {{3}} {{1}}/{{3}}\nb) 6 5/8 − 2 1/4 = {{4}} {{3}}/{{8}}",
+   "info": "8 7/9 − 5 4/9 = 3 3/9 = 3 1/3; 6 5/8 − 2 1/4 = 6 5/8 − 2 2/8 = 4 3/8.",
+   "lesen": "Gemischte Zahlen subtrahieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Berechne. Schreibe das Ergebnis als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "a) 8 2/7 − 3 5/7 = {{4}} {{4}}/{{7}}\nb) 8 1/6 − 2 2/3 = {{5}} {{1}}/{{2}}",
+   "tipp": "Prüfe zuerst, ob der Bruchteil vorne reicht.",
+   "info": "8 2/7 − 3 5/7 = 7 9/7 − 3 5/7 = 4 4/7; 8 1/6 − 2 2/3 = 8 1/6 − 2 4/6 = 7 7/6 − 2 4/6 = 5 3/6 = 5 1/2.",
+   "lesen": "Wenn der Bruchteil nicht reicht: ein Ganzes umwandeln"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Berechne. Schreibe das Ergebnis als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "a) 9 − 4 5/12 = {{4}} {{7}}/{{12}}\nb) 4 − 3/7 = {{3}} {{4}}/{{7}}",
+   "info": "9 − 4 5/12 = 8 12/12 − 4 5/12 = 4 7/12; 4 − 3/7 = 3 7/7 − 3/7 = 3 4/7.",
+   "lesen": "Von einer natürlichen Zahl subtrahieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Berechne. Schreibe das Ergebnis als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "a) 6 1/4 − 2 3/5 = {{3}} {{13}}/{{20}}\nb) 7 3/10 − 4 1/2 = {{2}} {{4}}/{{5}}",
+   "tipp": "Hauptnenner: a) 20, b) 10.",
+   "info": "6 1/4 − 2 3/5 = 6 5/20 − 2 12/20 = 5 25/20 − 2 12/20 = 3 13/20; 7 3/10 − 4 1/2 = 7 3/10 − 4 5/10 = 6 13/10 − 4 5/10 = 2 8/10 = 2 4/5.",
+   "lesen": [
+    "Gemischte Zahlen subtrahieren",
+    "Wenn der Bruchteil nicht reicht: ein Ganzes umwandeln"
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Welche Rechnungen sind richtig? Mehrere sind richtig.",
+   "tipp": "Rechne selbst nach oder mache die Probe mit Plus.",
+   "info": "4 3/8 − 1 5/8 = 3 11/8 − 1 5/8 = 2 6/8 = 2 3/4; 5 − 2 1/3 = 4 3/3 − 2 1/3 = 2 2/3; 3 5/6 − 1 1/3 = 3 5/6 − 1 2/6 = 2 3/6 = 2 1/2; 6 1/2 − 2 3/4 = 6 2/4 − 2 3/4 = 5 6/4 − 2 3/4 = 3 3/4; 7 2/5 − 7/10 = 7 4/10 − 7/10 = 6 14/10 − 7/10 = 6 7/10.",
+   "antworten": [
+    "4 3/8 − 1 5/8 = 2 3/4",
+    "3 5/6 − 1 1/3 = 2 1/2",
+    "7 2/5 − 7/10 = 6 7/10",
+    "5 − 2 1/3 = 3 1/3",
+    "6 1/2 − 2 3/4 = 4 1/4"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "lesen": [
+    "Wenn der Bruchteil nicht reicht: ein Ganzes umwandeln",
+    "Von einer natürlichen Zahl subtrahieren",
+    "Typische Fehler und die Probe"
+   ]
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Ein Film dauert 2 1/4 Stunden. Emma hat schon 1 2/3 Stunden geschaut. Wie viele Minuten dauert der Film noch?",
+   "tipp": "1 Stunde hat 60 Minuten. Du kannst auch zuerst alles in Minuten umrechnen.",
+   "info": "Weg 1: 2 1/4 h = 135 min und 1 2/3 h = 100 min. 135 min − 100 min = 35 min. Weg 2: 2 1/4 − 1 2/3 = 2 3/12 − 1 8/12 = 1 15/12 − 1 8/12 = 7/12 h. 60 : 12 · 7 = 35 min.",
+   "richtig": [
+    "35",
+    "35 min",
+    "35min"
+   ],
+   "einheit": "min",
+   "lesen": "Sachaufgaben und Zahlenrätsel"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Zahlenrätsel: Ich denke mir eine Zahl. Ich subtrahiere 1 3/4. Ich erhalte 2 1/2. Welche Zahl habe ich gedacht? Schreibe die fehlende Zahl als gemischte Zahl. Kürze den Bruchteil vollständig.",
+   "text": "Die Zahl ist {{4}} {{1}}/{{4}}.",
+   "tipp": "Mache das Minus mit Plus rückgängig.",
+   "info": "Rückwärts rechnen: 2 1/2 + 1 3/4 = 2 2/4 + 1 3/4 = 3 5/4 = 4 1/4. Probe: 4 1/4 − 1 3/4 = 3 5/4 − 1 3/4 = 2 2/4 = 2 1/2.",
+   "lesen": "Sachaufgaben und Zahlenrätsel"
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Finn rechnet 7 − 2 1/4 = 5 1/4. Erkläre seinen Fehler. Rechne die Aufgabe richtig.",
+   "punkte": 2,
+   "muster": "Finn hat nur 7 − 2 = 5 gerechnet und die 1/4 einfach hingeschrieben. Aber die 1/4 muss auch abgezogen werden. Man wandelt ein Ganzes um: 7 = 6 4/4. Dann: 7 − 2 1/4 = 6 4/4 − 2 1/4 = 4 3/4.",
+   "kriterien": [
+    "Fehler: Die 1/4 wurde nicht abgezogen, sondern einfach hingeschrieben.",
+    "Richtig: 7 = 6 4/4 und 6 4/4 − 2 1/4 = 4 3/4."
+   ],
+   "lesen": [
+    "Von einer natürlichen Zahl subtrahieren",
+    "Typische Fehler und die Probe"
+   ]
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Mia rechnet 3 2/3 − 1 5/6 = 1 5/6. Ihre Probe: 1 5/6 + 1 5/6 = 3 2/3. Die Rechnung stimmt.",
+   "info": "Probe: 1 5/6 + 1 5/6 = 2 10/6 = 3 4/6 = 3 2/3. Das ist die erste Zahl. Mias Rechnung: 3 2/3 − 1 5/6 = 3 4/6 − 1 5/6 = 2 10/6 − 1 5/6 = 1 5/6.",
+   "richtig": true,
+   "lesen": "Typische Fehler und die Probe"
+  }
+ ],
+ "nachlesen": {
+  "A – Ganze und Bruchteile subtrahieren": "Gemischte Zahlen subtrahieren",
+  "B – Ein Ganzes umwandeln": "Wenn der Bruchteil nicht reicht: ein Ganzes umwandeln",
+  "C – Von einer natürlichen Zahl subtrahieren": "Von einer natürlichen Zahl subtrahieren",
+  "D – Sachaufgaben und Zahlenrätsel": "Sachaufgaben und Zahlenrätsel",
+  "E – Klassenarbeits-Mix": [
+   "Gemischte Zahlen subtrahieren",
+   "Wenn der Bruchteil nicht reicht: ein Ganzes umwandeln",
+   "Von einer natürlichen Zahl subtrahieren",
+   "Sachaufgaben und Zahlenrätsel",
+   "Typische Fehler und die Probe"
+  ]
+ },
+ "termin": "2026-12-15",
+ "reihenfolge": 12,
+ "gruppe": "Mathearbeit 15.12.2026",
+ "dauerhaft": false,
+ "probe": false,
+ "karte": {
+  "titel": "Ganze-Knacker",
+  "motiv": "🔨",
+  "text": "Reicht der Bruch nicht, wird ein Ganzes in Bruchteile umgewandelt: 5 1/4 = 4 5/4."
+ }
+}

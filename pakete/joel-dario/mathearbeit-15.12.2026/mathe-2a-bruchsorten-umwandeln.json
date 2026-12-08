@@ -1,0 +1,666 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": [
+  "joel",
+  "dario",
+  "lio",
+  "luca"
+ ],
+ "id": "mathe-2a-bruchsorten-umwandeln",
+ "titel": "Mathe Teil 2a: Echte und unechte Brüche, gemischte Zahlen",
+ "fach": "Mathe",
+ "klasse": "6",
+ "beschreibung": "Echte Brüche, unechte Brüche und gemischte Zahlen erkennen und zuordnen. Unechte Brüche in gemischte Zahlen oder natürliche Zahlen umwandeln und Zahlen am Zahlenstrahl ablesen.",
+ "hinweis": "Brüche tippst du in zwei Felder: erst den Zähler, dann den Nenner. Gemischte Zahlen tippst du in drei Felder: Ganze, Zähler, Nenner. Alle Aufgaben und Namen sind selbst ausgedacht. Rechnet ihr im Heft einen anderen Weg, gilt der Weg aus dem Heft.",
+ "lernblatt": [
+  {
+   "titel": "Echte Brüche, unechte Brüche, gemischte Zahlen",
+   "text": "Es gibt verschiedene Sorten von Brüchen. Du schaust dafür auf den Zähler und den Nenner.\n\n- **echter Bruch**: Der Zähler ist kleiner als der Nenner. Der Wert ist kleiner als 1. Beispiel: 3/4.\n- **unechter Bruch**: Der Zähler ist größer als der Nenner. Der Wert ist größer als 1. Beispiel: 7/4.\n- **gemischte Zahl**: eine natürliche Zahl und ein echter Bruch zusammen. Beispiel: 1 3/4.\n\n2 3/4 liest man „zwei drei Viertel“ und meint 2 + 3/4. Das sind 2 Ganze und dazu 3 Viertel. Der Bruchteil einer gemischten Zahl ist immer ein echter Bruch.\n\nEin unechter Bruch und eine gemischte Zahl können denselben Wert haben: 7/4 = 1 3/4.\n\n**Um wie viel größer als 1?** Ein Ganzes sind 4 Viertel. 7 Viertel sind 3 Viertel mehr. Also ist 7/4 um 3/4 größer als 1.\n\n**Am Zahlenstrahl** siehst du es gut: Echte Brüche liegen zwischen 0 und 1. Unechte Brüche und gemischte Zahlen liegen rechts von der 1.",
+   "merke": "Beim echten Bruch ist der Zähler kleiner als der Nenner, beim unechten Bruch ist er größer.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 770 180\" width=\"770\" height=\"180\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"770\" height=\"180\" fill=\"#ffffff\"/><line x1=\"26\" y1=\"120\" x2=\"742\" y2=\"120\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"750,120 736,113 736,127\" fill=\"#222\"/><line x1=\"40.0\" y1=\"106\" x2=\"40.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"40.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"96.7\" y1=\"112\" x2=\"96.7\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"153.3\" y1=\"112\" x2=\"153.3\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"210.0\" y1=\"112\" x2=\"210.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"266.7\" y1=\"106\" x2=\"266.7\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"266.7\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"323.3\" y1=\"112\" x2=\"323.3\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"380.0\" y1=\"112\" x2=\"380.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"436.7\" y1=\"112\" x2=\"436.7\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"493.3\" y1=\"106\" x2=\"493.3\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"493.3\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"550.0\" y1=\"112\" x2=\"550.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"606.7\" y1=\"112\" x2=\"606.7\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"663.3\" y1=\"112\" x2=\"663.3\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"720.0\" y1=\"106\" x2=\"720.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"720.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><circle cx=\"210.0\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"210.0\" y1=\"112\" x2=\"210.0\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"210.0\" y=\"51\" font-size=\"18\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">3</text><line x1=\"199.4\" y1=\"56\" x2=\"220.6\" y2=\"56\" stroke=\"#e2701a\" stroke-width=\"2.2\"/><text x=\"210.0\" y=\"75\" font-size=\"18\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">4</text><circle cx=\"436.7\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"436.7\" y1=\"112\" x2=\"436.7\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"422.7\" y=\"66\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">1</text><text x=\"446.7\" y=\"51\" font-size=\"16\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">3</text><line x1=\"436.7\" y1=\"56\" x2=\"456.7\" y2=\"56\" stroke=\"#e2701a\" stroke-width=\"2.2\"/><text x=\"446.7\" y=\"73\" font-size=\"16\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">4</text><circle cx=\"550.0\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"550.0\" y1=\"112\" x2=\"550.0\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"536.0\" y=\"66\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">2</text><text x=\"560.0\" y=\"51\" font-size=\"16\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">1</text><line x1=\"550.0\" y1=\"56\" x2=\"570.0\" y2=\"56\" stroke=\"#e2701a\" stroke-width=\"2.2\"/><text x=\"560.0\" y=\"73\" font-size=\"16\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">4</text></svg>",
+   "bildAlt": "Zahlenstrahl von 0 bis 3, jedes Ganze in 4 gleich große Teile geteilt. Markiert sind 3/4 (zwischen 0 und 1), 1 3/4 (zwischen 1 und 2) und 2 1/4 (zwischen 2 und 3)."
+  },
+  {
+   "titel": "Unechte Brüche in gemischte Zahlen umwandeln",
+   "text": "Einen unechten Bruch kannst du als gemischte Zahl schreiben. Du fragst: Wie viele Ganze stecken darin? Was bleibt übrig?\n\n**Mit Worten:** 11/4 sind 11 Viertel. 4 Viertel sind ein Ganzes. 8 Viertel sind 2 Ganze. Es bleiben 3 Viertel übrig. Also ist 11/4 = 2 3/4.\n\n**Mit einer Rechnung:** Teile den Zähler durch den Nenner, mit Rest.\n\n- 11 : 4 = 2 Rest 3\n- Das Ergebnis 2 sind die **Ganzen**.\n- Der **Rest** 3 ist der neue Zähler.\n- Der **Nenner** 4 bleibt.\n\nDas klappt auch mit großen Nennern: 37/10 = 3 7/10, denn 37 : 10 = 3 Rest 7. Und 143/100 = 1 43/100, denn 143 : 100 = 1 Rest 43.\n\n**Probe:** 2 Ganze sind 8 Viertel. Dazu 3 Viertel ergibt 11 Viertel. Es stimmt.",
+   "merke": "Zähler durch Nenner mit Rest: Das Ergebnis sind die Ganzen, der Rest ist der neue Zähler, der Nenner bleibt.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 170\" width=\"530\" height=\"170\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"530\" height=\"170\" fill=\"#ffffff\"/><path d=\"M95,85 L95.0,15.0 A70,70 0 0 1 165.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L165.0,85.0 A70,70 0 0 1 95.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L95.0,155.0 A70,70 0 0 1 25.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L25.0,85.0 A70,70 0 0 1 95.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,15.0 A70,70 0 0 1 335.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L335.0,85.0 A70,70 0 0 1 265.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,155.0 A70,70 0 0 1 195.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L195.0,85.0 A70,70 0 0 1 265.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,15.0 A70,70 0 0 1 505.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L505.0,85.0 A70,70 0 0 1 435.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,155.0 A70,70 0 0 1 365.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L365.0,85.0 A70,70 0 0 1 435.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Drei gleich große Kreise, jeder in 4 gleich große Stücke geteilt. Die ersten beiden sind ganz gefärbt, beim dritten sind 3 von 4 Stücken gefärbt: 11/4 = 2 3/4."
+  },
+  {
+   "titel": "Brüche, die natürliche Zahlen sind",
+   "text": "Manchmal geht die Division ohne Rest auf. Dann stellt der Bruch eine **natürliche Zahl** dar.\n\nBeispiel: 12/4. 12 : 4 = 3, es bleibt kein Rest. 12 Viertel sind genau 3 Ganze. Also stellt 12/4 die natürliche Zahl 3 dar.\n\nDas passiert immer, wenn der Zähler in der Einmaleins-Reihe des Nenners steht. Man sagt: Der Zähler ist ein **Vielfaches** des Nenners. Beispiel mit dem Nenner 5: 5/5 = 1, 10/5 = 2, 15/5 = 3, 20/5 = 4.\n\nIst der Zähler gleich dem Nenner, ist das genau 1 Ganzes: 4/4 = 1 und 9/9 = 1.\n\n**Rückwärts:** Jede natürliche Zahl kannst du als Bruch schreiben. Rechne Zahl mal Nenner. Beispiel: 2 als Bruch mit dem Nenner 7. 2 · 7 = 14, also 2 = 14/7.\n\nAuch große Nenner sind kein Problem: 300/100 = 3 und 84/12 = 7.",
+   "merke": "Geht der Zähler ohne Rest durch den Nenner, stellt der Bruch eine natürliche Zahl dar.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 170\" width=\"530\" height=\"170\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"530\" height=\"170\" fill=\"#ffffff\"/><path d=\"M95,85 L95.0,15.0 A70,70 0 0 1 165.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L165.0,85.0 A70,70 0 0 1 95.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L95.0,155.0 A70,70 0 0 1 25.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L25.0,85.0 A70,70 0 0 1 95.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,15.0 A70,70 0 0 1 335.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L335.0,85.0 A70,70 0 0 1 265.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,155.0 A70,70 0 0 1 195.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L195.0,85.0 A70,70 0 0 1 265.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,15.0 A70,70 0 0 1 505.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L505.0,85.0 A70,70 0 0 1 435.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,155.0 A70,70 0 0 1 365.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L365.0,85.0 A70,70 0 0 1 435.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Drei gleich große Kreise, jeder in 4 gleich große Stücke geteilt. Alle Stücke sind gefärbt: 12/4 = 3."
+  },
+  {
+   "titel": "Typische Fehler",
+   "text": "Diese Fehler passieren oft. Wenn du sie kennst, passieren sie dir nicht.\n\n- **Rest und Nenner vertauscht:** 19/7 = 2 7/5 ist falsch. Der Rest 5 wird der Zähler, der Nenner 7 bleibt: 19/7 = 2 5/7.\n- **Ganze vergessen:** 19/7 = 5/7 ist falsch. Die 2 Ganzen gehören dazu.\n- **Zu viele Ganze:** Bei 33/8 passen 4 Ganze hinein (4 · 8 = 32). 5 Ganze wären schon 40 Achtel. Das ist zu viel. Also 33/8 = 4 1/8.\n- **Mal statt plus:** 1 2/5 bedeutet 1 + 2/5, nicht 1 · 2/5.\n- **Bruchteil zu groß:** 2 8/5 ist keine richtige gemischte Zahl. 8/5 = 1 3/5, also ist 2 8/5 = 3 3/5.\n\nMache immer die **Probe**: Ganze mal Nenner plus Rest muss wieder den Zähler ergeben. Bei 19/7: 2 · 7 + 5 = 19. Es stimmt.",
+   "merke": "Probe: Ganze mal Nenner plus Rest ergibt wieder den Zähler."
+  }
+ ],
+ "aufgaben": [
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Bruchsorten erkennen",
+   "frage": "Bei einem Bruch ist der Zähler kleiner als der Nenner. Wie heißt so ein Bruch?",
+   "info": "Ist der Zähler kleiner als der Nenner, ist es ein echter Bruch. Sein Wert ist kleiner als 1. Beispiel: 5/6.",
+   "richtig": [
+    "echter Bruch",
+    "ein echter Bruch",
+    "der echte Bruch",
+    "echte Brüche",
+    "echte Bruch",
+    "echter",
+    "echt",
+    "ächter Bruch",
+    "echter Bruh",
+    "echte Brueche"
+   ]
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "A – Bruchsorten erkennen",
+   "frage": "Ordne jede Zahl der richtigen Sorte zu.",
+   "tipp": "Vergleiche Zähler und Nenner. Steht vor dem Bruch noch eine Zahl?",
+   "info": "3/5 und 11/12: Der Zähler ist kleiner als der Nenner, also echte Brüche. 7/3 und 15/8: Der Zähler ist größer als der Nenner, also unechte Brüche. 1 1/2 und 4 2/7: eine natürliche Zahl und ein echter Bruch, also gemischte Zahlen.",
+   "paare": [
+    [
+     "3/5",
+     "echter Bruch"
+    ],
+    [
+     "7/3",
+     "unechter Bruch"
+    ],
+    [
+     "1 1/2",
+     "gemischte Zahl"
+    ],
+    [
+     "11/12",
+     "echter Bruch"
+    ],
+    [
+     "15/8",
+     "unechter Bruch"
+    ],
+    [
+     "4 2/7",
+     "gemischte Zahl"
+    ]
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Bruchsorten erkennen",
+   "frage": "Welche Zahlen sind unechte Brüche? Kreuze alle richtigen an.",
+   "info": "Bei 9/5, 13/10 und 17/12 ist der Zähler größer als der Nenner. Das sind unechte Brüche. 5/9 und 7/8 sind echte Brüche. 2 1/4 ist eine gemischte Zahl.",
+   "antworten": [
+    "9/5",
+    "13/10",
+    "17/12",
+    "5/9",
+    "2 1/4",
+    "7/8"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Bruchsorten erkennen",
+   "frage": "Welche Zahlen sind gemischte Zahlen? Kreuze alle richtigen an.",
+   "info": "Eine gemischte Zahl hat vorne eine natürliche Zahl und dahinter einen echten Bruch: 1 3/4, 5 2/3 und 3 1/6. 7/4 und 12/7 sind unechte Brüche, 2/9 ist ein echter Bruch.",
+   "antworten": [
+    "1 3/4",
+    "5 2/3",
+    "3 1/6",
+    "7/4",
+    "2/9",
+    "12/7"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Bruchsorten erkennen",
+   "frage": "Ist der Bruch kleiner oder größer als 1? Setze < oder > ein.",
+   "text": "a) 5/7 {{<}} 1\nb) 9/8 {{>}} 1\nc) 11/12 {{<}} 1\nd) 13/10 {{>}} 1",
+   "info": "5/7: Zähler 5 < Nenner 7, also kleiner als 1. 9/8: Zähler 9 > Nenner 8, also größer als 1. 11/12: Zähler 11 < Nenner 12, also kleiner als 1. 13/10: Zähler 13 > Nenner 10, also größer als 1.",
+   "wortbank": [
+    "<",
+    ">",
+    "="
+   ]
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "A – Bruchsorten erkennen",
+   "frage": "Ein echter Bruch ist immer kleiner als 1.",
+   "info": "Richtig. Beim echten Bruch ist der Zähler kleiner als der Nenner. Es sind weniger Teile als ein Ganzes hat. Beispiel: 3/5 ist kleiner als 5/5 = 1.",
+   "richtig": true
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "A – Bruchsorten erkennen",
+   "frage": "1 5/4 ist eine richtig geschriebene gemischte Zahl.",
+   "info": "Falsch. Der Bruchteil einer gemischten Zahl muss ein echter Bruch sein. 5/4 ist größer als 1: 5/4 = 1 1/4. Darum schreibt man 1 5/4 richtig als 2 1/4.",
+   "richtig": false
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Bruchsorten erkennen",
+   "frage": "Um wie viel ist der Bruch größer als 1? Ergänze den Zähler. Der Nenner bleibt.",
+   "text": "a) 5/3 = 1 + {{2}}/3\nb) 13/8 = 1 + {{5}}/8\nc) 9/5 = 1 + {{4}}/5\nd) 17/12 = 1 + {{5}}/12",
+   "tipp": "Wie viele Teile hat ein Ganzes? Das sagt dir der Nenner.",
+   "info": "5/3: Ein Ganzes sind 3/3. 5 − 3 = 2, also 5/3 = 1 + 2/3. 13/8: Ein Ganzes sind 8/8. 13 − 8 = 5, also 13/8 = 1 + 5/8. 9/5: Ein Ganzes sind 5/5. 9 − 5 = 4, also 9/5 = 1 + 4/5. 17/12: Ein Ganzes sind 12/12. 17 − 12 = 5, also 17/12 = 1 + 5/12."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Bruchsorten erkennen",
+   "frage": "Jeder Kreis ist eine ganze Pizza. Welcher Bruch gibt den gefärbten Anteil an?",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 170\" width=\"360\" height=\"170\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"360\" height=\"170\" fill=\"#ffffff\"/><path d=\"M95,85 L95.0,15.0 A70,70 0 0 1 155.6,50.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L155.6,50.0 A70,70 0 0 1 155.6,120.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L155.6,120.0 A70,70 0 0 1 95.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L95.0,155.0 A70,70 0 0 1 34.4,120.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L34.4,120.0 A70,70 0 0 1 34.4,50.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L34.4,50.0 A70,70 0 0 1 95.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,15.0 A70,70 0 0 1 325.6,50.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L325.6,50.0 A70,70 0 0 1 325.6,120.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L325.6,120.0 A70,70 0 0 1 265.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,155.0 A70,70 0 0 1 204.4,120.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L204.4,120.0 A70,70 0 0 1 204.4,50.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L204.4,50.0 A70,70 0 0 1 265.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Zwei gleich große Kreise, jeder in 6 gleich große Stücke geteilt. Wie viele Stücke gefärbt sind, siehst du im Bild.",
+   "tipp": "In wie viele Stücke ist eine Pizza geteilt? Das ist der Nenner.",
+   "info": "Jede Pizza hat 6 Stücke, also Sechstel. Gefärbt sind 6 + 5 = 11 Sechstel: 11/6 = 1 5/6. 11/12 ist falsch: Der Nenner zählt die Stücke von einer Pizza, nicht von beiden zusammen.",
+   "antworten": [
+    "11/6",
+    "11/12",
+    "5/6",
+    "6/11"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Bruchsorten erkennen",
+   "frage": "Was bedeutet die gemischte Zahl 3 1/5?",
+   "info": "3 1/5 liest man „drei ein Fünftel“. Es bedeutet 3 Ganze und dazu 1 Fünftel, also 3 + 1/5.",
+   "antworten": [
+    "3 + 1/5",
+    "3 · 1/5",
+    "3/5 + 1/5"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Unechte Brüche umwandeln",
+   "frage": "Wandle 17/5 in eine gemischte Zahl um. Ergänze.",
+   "text": "In 17 Fünfteln stecken {{3}} Ganze.\nEs bleiben {{2}} Fünftel übrig.\nAlso ist 17/5 = {{3}} {{2}}/{{5}}",
+   "tipp": "Ein Ganzes sind 5 Fünftel.",
+   "info": "Ein Ganzes sind 5 Fünftel. 3 Ganze sind 15 Fünftel. 17 − 15 = 2 Fünftel bleiben übrig. Also 17/5 = 3 2/5."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Unechte Brüche umwandeln",
+   "frage": "Rechne mit Rest. Schreibe 35/4 dann als gemischte Zahl.",
+   "text": "35 : 4 = {{8}} Rest {{3}}\n35/4 = {{8}} {{3}}/{{4}}",
+   "info": "8 · 4 = 32 und 35 − 32 = 3. Also 35 : 4 = 8 Rest 3. Das Ergebnis 8 sind die Ganzen, der Rest 3 ist der Zähler, der Nenner 4 bleibt: 35/4 = 8 3/4."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Unechte Brüche umwandeln",
+   "frage": "Schreibe als gemischte Zahl.",
+   "text": "a) 11/3 = {{3}} {{2}}/{{3}}\nb) 25/6 = {{4}} {{1}}/{{6}}\nc) 45/8 = {{5}} {{5}}/{{8}}",
+   "info": "Zähler durch Nenner mit Rest. 11 : 3 = 3 Rest 2, also 11/3 = 3 2/3. 25 : 6 = 4 Rest 1, also 25/6 = 4 1/6. 45 : 8 = 5 Rest 5, also 45/8 = 5 5/8."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Unechte Brüche umwandeln",
+   "frage": "Schreibe als gemischte Zahl.",
+   "text": "a) 53/10 = {{5}} {{3}}/{{10}}\nb) 89/10 = {{8}} {{9}}/{{10}}\nc) 121/10 = {{12}} {{1}}/{{10}}",
+   "tipp": "Wie oft passt 10 in den Zähler?",
+   "info": "53 : 10 = 5 Rest 3, also 53/10 = 5 3/10. 89 : 10 = 8 Rest 9, also 89/10 = 8 9/10. 121 : 10 = 12 Rest 1, also 121/10 = 12 1/10. Beim Nenner 10 sind es so viele Ganze, wie der Zähler Zehner hat."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Unechte Brüche umwandeln",
+   "frage": "Schreibe als gemischte Zahl.",
+   "text": "a) 29/12 = {{2}} {{5}}/{{12}}\nb) 55/12 = {{4}} {{7}}/{{12}}\nc) 307/100 = {{3}} {{7}}/{{100}}",
+   "tipp": "Wie oft passt der Nenner in den Zähler? Denke an die Einmaleins-Reihe von 12.",
+   "info": "29 : 12 = 2 Rest 5, also 29/12 = 2 5/12. 55 : 12 = 4 Rest 7, also 55/12 = 4 7/12. 307 : 100 = 3 Rest 7, also 307/100 = 3 7/100."
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "B – Unechte Brüche umwandeln",
+   "frage": "Wie viele Ganze stecken in 47/6?",
+   "info": "47 : 6 = 7 Rest 5, denn 7 · 6 = 42. In 47/6 stecken 7 Ganze: 47/6 = 7 5/6.",
+   "richtig": [
+    "7",
+    "7 Ganze",
+    "7Ganze"
+   ],
+   "einheit": "Ganze"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Unechte Brüche umwandeln",
+   "frage": "Welche gemischte Zahl ist gleich 31/7?",
+   "info": "31 : 7 = 4 Rest 3, denn 4 · 7 = 28 und 31 − 28 = 3. Also 31/7 = 4 3/7. Bei 3 4/7 sind Ganze und Rest vertauscht. 5 Ganze wären 35/7, das ist zu viel.",
+   "antworten": [
+    "4 3/7",
+    "3 4/7",
+    "4 1/7",
+    "5 3/7"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "reihenfolge",
+   "abschnitt": "B – Unechte Brüche umwandeln",
+   "frage": "So wandelst du 26/7 in eine gemischte Zahl um. Bringe die Schritte in die richtige Reihenfolge.",
+   "info": "Zuerst teilst du: 26 : 7 = 3 Rest 5. Die 3 sind die Ganzen. Der Rest 5 ist der Zähler. Der Nenner 7 bleibt. Ergebnis: 3 5/7.",
+   "schritte": [
+    "26 durch 7 teilen.",
+    "26 : 7 = 3 Rest 5",
+    "3 Ganze, 5 Siebtel bleiben übrig.",
+    "Ergebnis: 26/7 = 3 5/7"
+   ]
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "B – Unechte Brüche umwandeln",
+   "frage": "17/3 liegt zwischen 5 und 6.",
+   "info": "Richtig. 17 : 3 = 5 Rest 2, also 17/3 = 5 2/3. Das ist mehr als 5 und weniger als 6.",
+   "richtig": true
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Unechte Brüche umwandeln",
+   "frage": "Jeder Kreis ist ein Ganzes. Lies den gefärbten Anteil ab. Schreibe ihn als unechten Bruch und als gemischte Zahl.",
+   "text": "Als unechter Bruch: {{12}}/5\nAls gemischte Zahl: {{2}} {{2}}/{{5}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 170\" width=\"530\" height=\"170\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"530\" height=\"170\" fill=\"#ffffff\"/><path d=\"M95,85 L95.0,15.0 A70,70 0 0 1 161.6,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L161.6,63.4 A70,70 0 0 1 136.1,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L136.1,141.6 A70,70 0 0 1 53.9,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L53.9,141.6 A70,70 0 0 1 28.4,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L28.4,63.4 A70,70 0 0 1 95.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,15.0 A70,70 0 0 1 331.6,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L331.6,63.4 A70,70 0 0 1 306.1,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L306.1,141.6 A70,70 0 0 1 223.9,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L223.9,141.6 A70,70 0 0 1 198.4,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L198.4,63.4 A70,70 0 0 1 265.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,15.0 A70,70 0 0 1 501.6,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L501.6,63.4 A70,70 0 0 1 476.1,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L476.1,141.6 A70,70 0 0 1 393.9,141.6 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L393.9,141.6 A70,70 0 0 1 368.4,63.4 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L368.4,63.4 A70,70 0 0 1 435.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Drei gleich große Kreise, jeder in 5 gleich große Stücke geteilt. Wie viele Stücke gefärbt sind, siehst du im Bild.",
+   "info": "Jeder Kreis hat 5 Stücke, also Fünftel. Gefärbt sind 5 + 5 + 2 = 12 Fünftel: 12/5. Zwei Kreise sind ganz voll, dazu 2 Fünftel: 2 2/5."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Natürliche Zahlen und Zahlenstrahl",
+   "frage": "Welche natürliche Zahl stellt der Bruch dar?",
+   "text": "a) 18/3 = {{6}}\nb) 40/8 = {{5}}\nc) 96/12 = {{8}}\nd) 400/100 = {{4}}",
+   "info": "Die Division geht ohne Rest auf. 18 : 3 = 6. 40 : 8 = 5. 96 : 12 = 8. 400 : 100 = 4."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Natürliche Zahlen und Zahlenstrahl",
+   "frage": "Schreibe die natürliche Zahl als Bruch. Ergänze den Zähler.",
+   "text": "a) 2 = {{6}}/3\nb) 4 = {{28}}/7\nc) 1 = {{10}}/10\nd) 5 = {{60}}/12",
+   "tipp": "Rechne Zahl mal Nenner.",
+   "info": "Zahl mal Nenner ergibt den Zähler. 2 · 3 = 6, also 2 = 6/3. 4 · 7 = 28, also 4 = 28/7. 1 · 10 = 10, also 1 = 10/10. 5 · 12 = 60, also 5 = 60/12."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Natürliche Zahlen und Zahlenstrahl",
+   "frage": "Welche Brüche stellen natürliche Zahlen dar? Kreuze alle richtigen an.",
+   "tipp": "Geht die Division ohne Rest auf?",
+   "info": "Ohne Rest: 24/6 = 4, 45/9 = 5, 64/8 = 8. Mit Rest: 23/4 = 5 3/4, 30/7 = 4 2/7, 53/6 = 8 5/6.",
+   "antworten": [
+    "24/6",
+    "45/9",
+    "64/8",
+    "23/4",
+    "30/7",
+    "53/6"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "C – Natürliche Zahlen und Zahlenstrahl",
+   "frage": "Ordne jedem Bruch die passende gemischte Zahl oder natürliche Zahl zu.",
+   "tipp": "Teile den Zähler durch den Nenner. Bleibt ein Rest?",
+   "info": "29 : 9 = 3 Rest 2, also 29/9 = 3 2/9. 48 : 8 = 6 ohne Rest, also 48/8 = 6. 19 : 4 = 4 Rest 3, also 19/4 = 4 3/4. 36 : 12 = 3 ohne Rest, also 36/12 = 3. 23 : 6 = 3 Rest 5, also 23/6 = 3 5/6. 4 1/4 passt zu keinem Bruch.",
+   "paare": [
+    [
+     "29/9",
+     "3 2/9"
+    ],
+    [
+     "48/8",
+     "6"
+    ],
+    [
+     "19/4",
+     "4 3/4"
+    ],
+    [
+     "36/12",
+     "3"
+    ],
+    [
+     "23/6",
+     "3 5/6"
+    ]
+   ],
+   "extra": [
+    "4 1/4"
+   ]
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "C – Natürliche Zahlen und Zahlenstrahl",
+   "frage": "Der Bruch 30/8 stellt eine natürliche Zahl dar.",
+   "info": "Falsch. 30 : 8 = 3 Rest 6. Es bleibt ein Rest. Also ist 30/8 = 3 6/8, gekürzt 3 3/4. Das ist keine natürliche Zahl.",
+   "richtig": false
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Natürliche Zahlen und Zahlenstrahl",
+   "frage": "Lies A, B und C am Zahlenstrahl ab. Nimm den Nenner 4. Schreibe A als Bruch, B und C als gemischte Zahlen.",
+   "text": "A = {{3}}/{{4}}\nB = {{1}} {{1}}/{{4}}\nC = {{2}} {{3}}/{{4}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 770 180\" width=\"770\" height=\"180\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"770\" height=\"180\" fill=\"#ffffff\"/><line x1=\"26\" y1=\"120\" x2=\"742\" y2=\"120\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"750,120 736,113 736,127\" fill=\"#222\"/><line x1=\"40.0\" y1=\"106\" x2=\"40.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"40.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"96.7\" y1=\"112\" x2=\"96.7\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"153.3\" y1=\"112\" x2=\"153.3\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"210.0\" y1=\"112\" x2=\"210.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"266.7\" y1=\"106\" x2=\"266.7\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"266.7\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"323.3\" y1=\"112\" x2=\"323.3\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"380.0\" y1=\"112\" x2=\"380.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"436.7\" y1=\"112\" x2=\"436.7\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"493.3\" y1=\"106\" x2=\"493.3\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"493.3\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"550.0\" y1=\"112\" x2=\"550.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"606.7\" y1=\"112\" x2=\"606.7\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"663.3\" y1=\"112\" x2=\"663.3\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"720.0\" y1=\"106\" x2=\"720.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"720.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><circle cx=\"210.0\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"210.0\" y1=\"112\" x2=\"210.0\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"210.0\" y=\"76\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">A</text><circle cx=\"323.3\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"323.3\" y1=\"112\" x2=\"323.3\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"323.3\" y=\"76\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">B</text><circle cx=\"663.3\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"663.3\" y1=\"112\" x2=\"663.3\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"663.3\" y=\"76\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">C</text></svg>",
+   "bildAlt": "Zahlenstrahl von 0 bis 3. Jedes Ganze ist in 4 gleich große Teile geteilt. Die Punkte A, B und C sind markiert. Wo sie liegen, siehst du im Bild.",
+   "tipp": "Zähle die kleinen Abschnitte ab der letzten ganzen Zahl.",
+   "info": "Jeder kleine Abschnitt ist 1/4. A liegt 3 Viertel nach der 0: 3/4. B liegt 1 Viertel nach der 1: 1 1/4. C liegt 3 Viertel nach der 2: 2 3/4."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Natürliche Zahlen und Zahlenstrahl",
+   "frage": "Lies A und B ab. Schreibe jede Zahl als Bruch mit dem Nenner 5 und als gemischte Zahl.",
+   "text": "A = {{7}}/5 = {{1}} {{2}}/{{5}}\nB = {{13}}/5 = {{2}} {{3}}/{{5}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 770 180\" width=\"770\" height=\"180\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"770\" height=\"180\" fill=\"#ffffff\"/><line x1=\"26\" y1=\"120\" x2=\"742\" y2=\"120\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"750,120 736,113 736,127\" fill=\"#222\"/><line x1=\"40.0\" y1=\"106\" x2=\"40.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"40.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"85.3\" y1=\"112\" x2=\"85.3\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"130.7\" y1=\"112\" x2=\"130.7\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"176.0\" y1=\"112\" x2=\"176.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"221.3\" y1=\"112\" x2=\"221.3\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"266.7\" y1=\"106\" x2=\"266.7\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"266.7\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"312.0\" y1=\"112\" x2=\"312.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"357.3\" y1=\"112\" x2=\"357.3\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"402.7\" y1=\"112\" x2=\"402.7\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"448.0\" y1=\"112\" x2=\"448.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"493.3\" y1=\"106\" x2=\"493.3\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"493.3\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"538.7\" y1=\"112\" x2=\"538.7\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"584.0\" y1=\"112\" x2=\"584.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"629.3\" y1=\"112\" x2=\"629.3\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"674.7\" y1=\"112\" x2=\"674.7\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"720.0\" y1=\"106\" x2=\"720.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"720.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><circle cx=\"357.3\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"357.3\" y1=\"112\" x2=\"357.3\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"357.3\" y=\"76\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">A</text><circle cx=\"629.3\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"629.3\" y1=\"112\" x2=\"629.3\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"629.3\" y=\"76\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">B</text></svg>",
+   "bildAlt": "Zahlenstrahl von 0 bis 3. Jedes Ganze ist in 5 gleich große Teile geteilt. Die Punkte A und B sind markiert. Wo sie liegen, siehst du im Bild.",
+   "info": "Jeder kleine Abschnitt ist 1/5. A liegt 7 Fünftel nach der 0: 7/5 = 1 2/5. B liegt 13 Fünftel nach der 0: 13/5 = 2 3/5."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Natürliche Zahlen und Zahlenstrahl",
+   "frage": "Welcher Buchstabe markiert 7/3?",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 770 180\" width=\"770\" height=\"180\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"770\" height=\"180\" fill=\"#ffffff\"/><line x1=\"26\" y1=\"120\" x2=\"742\" y2=\"120\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"750,120 736,113 736,127\" fill=\"#222\"/><line x1=\"40.0\" y1=\"106\" x2=\"40.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"40.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"115.6\" y1=\"112\" x2=\"115.6\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"191.1\" y1=\"112\" x2=\"191.1\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"266.7\" y1=\"106\" x2=\"266.7\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"266.7\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"342.2\" y1=\"112\" x2=\"342.2\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"417.8\" y1=\"112\" x2=\"417.8\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"493.3\" y1=\"106\" x2=\"493.3\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"493.3\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"568.9\" y1=\"112\" x2=\"568.9\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"644.4\" y1=\"112\" x2=\"644.4\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"720.0\" y1=\"106\" x2=\"720.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"720.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><circle cx=\"191.1\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"191.1\" y1=\"112\" x2=\"191.1\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"191.1\" y=\"76\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">A</text><circle cx=\"342.2\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"342.2\" y1=\"112\" x2=\"342.2\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"342.2\" y=\"76\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">B</text><circle cx=\"568.9\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"568.9\" y1=\"112\" x2=\"568.9\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"568.9\" y=\"76\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">C</text><circle cx=\"644.4\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"644.4\" y1=\"112\" x2=\"644.4\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"644.4\" y=\"76\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">D</text></svg>",
+   "bildAlt": "Zahlenstrahl von 0 bis 3. Jedes Ganze ist in 3 gleich große Teile geteilt. Die Punkte A, B, C und D sind markiert.",
+   "tipp": "Wandle 7/3 zuerst in eine gemischte Zahl um.",
+   "info": "7 : 3 = 2 Rest 1, also 7/3 = 2 1/3. Von der 2 geht man ein Drittel weiter. Dort liegt C. A = 2/3, B = 1 1/3, D = 2 2/3.",
+   "antworten": [
+    "C",
+    "A",
+    "B",
+    "D"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Natürliche Zahlen und Zahlenstrahl",
+   "frage": "Zwischen welchen natürlichen Zahlen liegt der Bruch? Schreibe die natürliche Zahl direkt davor und direkt danach.",
+   "text": "a) 38/7: direkt davor {{5}}, direkt danach {{6}}\nb) 41/9: direkt davor {{4}}, direkt danach {{5}}",
+   "tipp": "Wandle zuerst in eine gemischte Zahl um.",
+   "info": "38 : 7 = 5 Rest 3, also 38/7 = 5 3/7. 41 : 9 = 4 Rest 5, also 41/9 = 4 5/9."
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "C – Natürliche Zahlen und Zahlenstrahl",
+   "frage": "Der Bruch 36/9 stellt die natürliche Zahl 4 dar.",
+   "info": "Richtig. 36 : 9 = 4 ohne Rest. 36 Neuntel sind genau 4 Ganze.",
+   "richtig": true
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Anwenden und Fehler finden",
+   "frage": "Tim schreibt: 22/5 = 4 5/2. Was hat er falsch gemacht?",
+   "info": "22 : 5 = 4 Rest 2. Der Rest 2 ist der Zähler, der Nenner 5 bleibt: 22/5 = 4 2/5.",
+   "antworten": [
+    "Er hat Rest und Nenner vertauscht.",
+    "Er hat zu viele Ganze genommen.",
+    "Er hätte 22 · 5 rechnen müssen.",
+    "Er hat alles richtig gemacht."
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Anwenden und Fehler finden",
+   "frage": "Mia schreibt: 47/9 = 5 1/9. Wo steckt der Fehler?",
+   "info": "5 · 9 = 45 und 47 − 45 = 2. Der Rest ist 2, also 47/9 = 5 2/9. Die 5 Ganzen und der Nenner 9 stimmen.",
+   "antworten": [
+    "Der Rest ist falsch.",
+    "Die Ganzen sind falsch.",
+    "Der Nenner ist falsch.",
+    "Es ist alles richtig."
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "D – Anwenden und Fehler finden",
+   "frage": "Lena sagt: „Jede gemischte Zahl ist größer als 1.“",
+   "info": "Richtig. Eine gemischte Zahl hat mindestens 1 Ganzes und dazu noch einen Bruchteil. Beispiel: 1 1/2 ist größer als 1.",
+   "richtig": true
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Anwenden und Fehler finden",
+   "frage": "Emma füllt Saft in kleine Flaschen. In jede Flasche passt 1/4 Liter. Sie füllt 13 Flaschen. Das sind 13/4 Liter. Schreibe als gemischte Zahl.",
+   "text": "13/4 l = {{3}} {{1}}/{{4}} l",
+   "info": "13 : 4 = 3 Rest 1, also 13/4 = 3 1/4. Emma hat 3 ganze Liter und noch 1/4 Liter."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Anwenden und Fehler finden",
+   "frage": "Paul läuft im Park. Eine Runde ist 1/3 km lang. Er läuft 8 Runden. Das sind 8/3 km. Schreibe als gemischte Zahl.",
+   "text": "8/3 km = {{2}} {{2}}/{{3}} km",
+   "info": "8 : 3 = 2 Rest 2, also 8/3 = 2 2/3. 3 Runden sind 1 km. Paul läuft 2 km und noch 2/3 km."
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Anwenden und Fehler finden",
+   "frage": "Sara backt 41 Muffins. Auf ein Blech passen 12 Muffins. Wie viele Bleche werden ganz voll?",
+   "info": "41 : 12 = 3 Rest 5. 3 Bleche werden voll. 5 Muffins kommen auf ein weiteres Blech. Als Bruch: 41/12 Bleche = 3 5/12 Bleche.",
+   "richtig": [
+    "3",
+    "3 Bleche",
+    "3Bleche"
+   ],
+   "einheit": "Bleche"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Anwenden und Fehler finden",
+   "frage": "Welche Zahlen liegen zwischen 2 und 3? Kreuze alle richtigen an.",
+   "tipp": "Wandle jeden Bruch in eine gemischte Zahl um. Wie viele Ganze sind es?",
+   "info": "Zwischen 2 und 3: 9/4 = 2 1/4, 7/3 = 2 1/3, 13/5 = 2 3/5. Nicht dazwischen: 17/5 = 3 2/5, 5/3 = 1 2/3, 13/4 = 3 1/4.",
+   "antworten": [
+    "9/4",
+    "7/3",
+    "13/5",
+    "17/5",
+    "5/3",
+    "13/4"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "D – Anwenden und Fehler finden",
+   "frage": "Erkläre, wie du 19/4 in eine gemischte Zahl umwandelst. Schreibe auch das Ergebnis auf.",
+   "punkte": 2,
+   "muster": "Ich teile den Zähler durch den Nenner: 19 : 4 = 4 Rest 3. 4 Ganze sind 16 Viertel. Es bleiben 3 Viertel übrig. Der Rest 3 ist der Zähler, der Nenner 4 bleibt. Also 19/4 = 4 3/4.",
+   "kriterien": [
+    "Rechenweg: 19 : 4 = 4 Rest 3 (oder: 16 Viertel sind 4 Ganze, 3 Viertel bleiben übrig)",
+    "Ergebnis: 19/4 = 4 3/4"
+   ]
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "D – Anwenden und Fehler finden",
+   "frage": "Noah sagt: „2 1/3 bedeutet 2 · 1/3.“ Hat er recht? Begründe.",
+   "punkte": 2,
+   "muster": "Nein, Noah hat nicht recht. 2 1/3 bedeutet 2 + 1/3. Das sind 2 Ganze und dazu 1 Drittel. 2 · 1/3 wäre nur 1/3 + 1/3 = 2/3. Das ist sogar weniger als 1.",
+   "kriterien": [
+    "Antwort: Nein, Noah hat nicht recht.",
+    "Begründung: 2 1/3 bedeutet 2 + 1/3 (2 Ganze und 1 Drittel)."
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Schreibe als gemischte Zahl oder als natürliche Zahl.",
+   "text": "a) 38/9 = {{4}} {{2}}/{{9}}\nb) 54/9 = {{6}}\nc) 61/10 = {{6}} {{1}}/{{10}}",
+   "info": "38 : 9 = 4 Rest 2, also 38/9 = 4 2/9. 54 : 9 = 6 ohne Rest, also 54/9 = 6. 61 : 10 = 6 Rest 1, also 61/10 = 6 1/10.",
+   "lesen": [
+    "Unechte Brüche in gemischte Zahlen umwandeln",
+    "Brüche, die natürliche Zahlen sind"
+   ]
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Echter Bruch, unechter Bruch oder gemischte Zahl? Ordne zu.",
+   "info": "Echte Brüche: 8/9 und 19/20 (Zähler kleiner als Nenner). Unechte Brüche: 12/5 und 25/12 (Zähler größer als Nenner). Gemischte Zahlen: 3 1/4 und 1 5/6.",
+   "paare": [
+    [
+     "8/9",
+     "echter Bruch"
+    ],
+    [
+     "12/5",
+     "unechter Bruch"
+    ],
+    [
+     "3 1/4",
+     "gemischte Zahl"
+    ],
+    [
+     "1 5/6",
+     "gemischte Zahl"
+    ],
+    [
+     "19/20",
+     "echter Bruch"
+    ],
+    [
+     "25/12",
+     "unechter Bruch"
+    ]
+   ],
+   "lesen": "Echte Brüche, unechte Brüche, gemischte Zahlen"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Ergänze den Zähler. Der Nenner bleibt.",
+   "text": "a) Um wie viel ist 9/7 größer als 1?\n9/7 = 1 + {{2}}/7\nb) Um wie viel ist 14/5 größer als 2?\n14/5 = 2 + {{4}}/5",
+   "tipp": "Wie viele Teile haben 1 Ganzes und 2 Ganze?",
+   "info": "a) 1 = 7/7, und 9 − 7 = 2. Also 9/7 = 1 + 2/7. b) 2 = 10/5, und 14 − 10 = 4. Also 14/5 = 2 + 4/5.",
+   "lesen": "Echte Brüche, unechte Brüche, gemischte Zahlen"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Lies A, B und C am Zahlenstrahl ab. Schreibe jede Zahl als Bruch mit dem Nenner 3.",
+   "text": "A = {{2}}/3\nB = {{4}}/3\nC = {{10}}/3",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 770 180\" width=\"770\" height=\"180\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"770\" height=\"180\" fill=\"#ffffff\"/><line x1=\"26\" y1=\"120\" x2=\"742\" y2=\"120\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"750,120 736,113 736,127\" fill=\"#222\"/><line x1=\"40.0\" y1=\"106\" x2=\"40.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"40.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"96.7\" y1=\"112\" x2=\"96.7\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"153.3\" y1=\"112\" x2=\"153.3\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"210.0\" y1=\"106\" x2=\"210.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"210.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"266.7\" y1=\"112\" x2=\"266.7\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"323.3\" y1=\"112\" x2=\"323.3\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"380.0\" y1=\"106\" x2=\"380.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"380.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"436.7\" y1=\"112\" x2=\"436.7\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"493.3\" y1=\"112\" x2=\"493.3\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"550.0\" y1=\"106\" x2=\"550.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"550.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"606.7\" y1=\"112\" x2=\"606.7\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"663.3\" y1=\"112\" x2=\"663.3\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"720.0\" y1=\"106\" x2=\"720.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"720.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><circle cx=\"153.3\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"153.3\" y1=\"112\" x2=\"153.3\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"153.3\" y=\"76\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">A</text><circle cx=\"266.7\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"266.7\" y1=\"112\" x2=\"266.7\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"266.7\" y=\"76\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">B</text><circle cx=\"606.7\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"606.7\" y1=\"112\" x2=\"606.7\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"606.7\" y=\"76\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">C</text></svg>",
+   "bildAlt": "Zahlenstrahl von 0 bis 4. Jedes Ganze ist in 3 gleich große Teile geteilt. Die Punkte A, B und C sind markiert. Wo sie liegen, siehst du im Bild.",
+   "info": "Jeder kleine Abschnitt ist 1/3. Zähle die Drittel ab der 0: A = 2/3, B = 4/3 = 1 1/3, C = 10/3 = 3 1/3.",
+   "lesen": "Echte Brüche, unechte Brüche, gemischte Zahlen"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Welche Zahl ist größer als 1 und kleiner als 2?",
+   "info": "9/5 = 1 4/5, das liegt zwischen 1 und 2. 11/5 = 2 1/5 ist größer als 2. 4/5 ist kleiner als 1. 10/5 ist genau 2.",
+   "antworten": [
+    "9/5",
+    "11/5",
+    "4/5",
+    "10/5"
+   ],
+   "richtig": 0,
+   "lesen": "Echte Brüche, unechte Brüche, gemischte Zahlen"
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Eine Zahl wie 3 1/2 besteht aus einer natürlichen Zahl und einem echten Bruch. Wie heißt so eine Zahl?",
+   "info": "3 1/2 ist eine gemischte Zahl: 3 Ganze und dazu 1/2. Man sagt auch: gemischte Schreibweise.",
+   "richtig": [
+    "gemischte Zahl",
+    "eine gemischte Zahl",
+    "die gemischte Zahl",
+    "gemischte Zahlen",
+    "gemischte Schreibweise",
+    "die gemischte Schreibweise",
+    "eine gemischte Schreibweise",
+    "gemischte Zal",
+    "gemischte Zahll",
+    "gemischde Zahl",
+    "gemischte Schreibweiße"
+   ],
+   "lesen": "Echte Brüche, unechte Brüche, gemischte Zahlen"
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Der Bruch 50/8 stellt die natürliche Zahl 6 dar.",
+   "info": "Falsch. 50 : 8 = 6 Rest 2. Es bleibt ein Rest. 50/8 = 6 2/8, gekürzt 6 1/4. Die natürliche Zahl 6 wäre 48/8.",
+   "richtig": false,
+   "lesen": "Brüche, die natürliche Zahlen sind"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Leonie übt Klavier. In einem Monat übt sie 29 Viertelstunden. Das sind 29/4 Stunden. Schreibe als gemischte Zahl.",
+   "text": "29/4 h = {{7}} {{1}}/{{4}} h",
+   "info": "29 : 4 = 7 Rest 1, also 29/4 = 7 1/4. Leonie übt 7 ganze Stunden und noch eine Viertelstunde.",
+   "lesen": "Unechte Brüche in gemischte Zahlen umwandeln"
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Erkläre den Unterschied zwischen einem echten und einem unechten Bruch. Gib zu jedem ein Beispiel.",
+   "punkte": 3,
+   "muster": "Beim echten Bruch ist der Zähler kleiner als der Nenner. Er ist kleiner als 1, zum Beispiel 2/5. Beim unechten Bruch ist der Zähler größer als der Nenner. Er ist größer als 1, zum Beispiel 7/5.",
+   "kriterien": [
+    "echter Bruch: Zähler kleiner als Nenner (kleiner als 1)",
+    "unechter Bruch: Zähler größer als Nenner (größer als 1)",
+    "je ein passendes Beispiel"
+   ],
+   "lesen": "Echte Brüche, unechte Brüche, gemischte Zahlen"
+  }
+ ],
+ "nachlesen": {
+  "A – Bruchsorten erkennen": "Echte Brüche, unechte Brüche, gemischte Zahlen",
+  "B – Unechte Brüche umwandeln": "Unechte Brüche in gemischte Zahlen umwandeln",
+  "C – Natürliche Zahlen und Zahlenstrahl": [
+   "Brüche, die natürliche Zahlen sind",
+   "Echte Brüche, unechte Brüche, gemischte Zahlen"
+  ],
+  "D – Anwenden und Fehler finden": [
+   "Unechte Brüche in gemischte Zahlen umwandeln",
+   "Typische Fehler"
+  ],
+  "E – Klassenarbeits-Mix": [
+   "Echte Brüche, unechte Brüche, gemischte Zahlen",
+   "Unechte Brüche in gemischte Zahlen umwandeln",
+   "Brüche, die natürliche Zahlen sind"
+  ]
+ },
+ "termin": "2026-12-15",
+ "reihenfolge": 3,
+ "gruppe": "Mathearbeit 15.12.2026",
+ "dauerhaft": false,
+ "probe": false,
+ "karte": {
+  "titel": "Bruch-Sortierer",
+  "motiv": "🗂️",
+  "text": "Echte und unechte Brüche erkennen und unechte Brüche in gemischte Zahlen umwandeln: 17/5 = 3 2/5."
+ }
+}

@@ -1,0 +1,646 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": [
+  "joel",
+  "dario",
+  "lio",
+  "luca"
+ ],
+ "id": "mathe-5a-addieren",
+ "titel": "Mathe Teil 5a: Brüche addieren (gleichnamig und ungleichnamig)",
+ "fach": "Mathe",
+ "klasse": "6",
+ "beschreibung": "Brüche mit gleichem und mit verschiedenem Nenner addieren, das Ergebnis vollständig kürzen und als gemischte Zahl schreiben. Mit Sachaufgaben und typischen Fehlern.",
+ "hinweis": "Brüche tippst du in zwei Felder: erst den Zähler, dann den Nenner. Gemischte Zahlen tippst du in drei Felder: Ganze, Zähler, Nenner. Kürze jedes Ergebnis vollständig. Alle Aufgaben und Namen sind selbst ausgedacht. Rechnet ihr im Heft einen anderen Weg, gilt der Weg aus dem Heft.",
+ "lernblatt": [
+  {
+   "titel": "Gleichnamige Brüche addieren",
+   "text": "Zwei Brüche heißen **gleichnamig**, wenn sie den gleichen **Nenner** haben. Dann sind alle Stücke gleich groß. Du kannst die Stücke einfach zusammenzählen.\n\nBeispiel: 2/8 + 3/8. Das sind 2 Achtel und 3 Achtel. Zusammen sind es 5 Achtel. Also gilt 2/8 + 3/8 = 5/8. Im Bild sind 2 Achtel blau und 3 Achtel orange.\n\nDie Regel: Du addierst nur die **Zähler**. Der Nenner bleibt gleich. Der Nenner sagt nur, wie groß die Stücke sind. Beim Zusammenzählen werden die Stücke nicht kleiner. Es ist wie bei Äpfeln: 2 Äpfel + 3 Äpfel = 5 Äpfel. Genauso gilt: 2 Achtel + 3 Achtel = 5 Achtel.\n\nBei drei Brüchen geht es genauso: 1/9 + 2/9 + 4/9 = 7/9, denn 1 + 2 + 4 = 7.",
+   "merke": "Gleicher Nenner: Du addierst die Zähler, der Nenner bleibt gleich.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 234\" width=\"650\" height=\"234\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"650\" height=\"234\" fill=\"#ffffff\"/><rect x=\"110.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"175.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"240.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"305.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"370.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"435.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"500.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"565.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"66\" y=\"33.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"54.2\" y1=\"38.0\" x2=\"77.8\" y2=\"38.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"66\" y=\"61.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">8</text><rect x=\"110.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"175.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"240.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"305.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"370.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"435.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"500.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"565.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"66\" y=\"103.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"54.2\" y1=\"108.0\" x2=\"77.8\" y2=\"108.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"66\" y=\"131.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">8</text><text x=\"18\" y=\"120.0\" font-size=\"30\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">+</text><rect x=\"110.0\" y=\"160\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"175.0\" y=\"160\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"240.0\" y=\"160\" width=\"65.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"305.0\" y=\"160\" width=\"65.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"370.0\" y=\"160\" width=\"65.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"435.0\" y=\"160\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"500.0\" y=\"160\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"565.0\" y=\"160\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"66\" y=\"173.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><line x1=\"54.2\" y1=\"178.0\" x2=\"77.8\" y2=\"178.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"66\" y=\"201.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">8</text><text x=\"18\" y=\"190.0\" font-size=\"30\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text></svg>",
+   "bildAlt": "Drei gleich lange Streifen in Achteln. Oben 2 Achtel blau, in der Mitte 3 Achtel orange, unten 2 Achtel blau und 3 Achtel orange, zusammen 5/8."
+  },
+  {
+   "titel": "Ergebnis kürzen und umwandeln",
+   "text": "Nach dem Addieren bist du noch nicht ganz fertig. Stelle dir zwei Fragen.\n\n- Kann ich kürzen? Dann kürze **vollständig**.\n- Ist das Ergebnis größer als 1? Dann schreibe es als **gemischte Zahl**.\n\nBeispiel 1: 1/10 + 3/10 = 4/10. Zähler und Nenner kann man durch 2 teilen. Also 4/10 = 2/5.\n\nBeispiel 2: 5/6 + 4/6 = 9/6. Das ist ein **unechter Bruch**: Der Zähler ist größer als der Nenner. Erst kürzen: 9/6 = 3/2 (durch 3). Dann umwandeln: 3 : 2 = 1 Rest 1. Also 3/2 = 1 1/2. Du kannst auch erst umwandeln: 9/6 = 1 3/6 = 1 1/2. Im Bild siehst du: 9 Sechstel füllen ein Ganzes und die Hälfte vom zweiten.\n\nEine gemischte Zahl besteht aus Ganzen und einem Bruch. 2 3/4 liest man ‚zwei drei Viertel‘ und meint 2 + 3/4.\n\nBeispiel 3: 3/7 + 4/7 = 7/7 = 1. Zähler und Nenner sind gleich. Das ist genau ein Ganzes.",
+   "merke": "Am Ende immer vollständig kürzen und ein Ergebnis größer als 1 als gemischte Zahl schreiben.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 746 234\" width=\"746\" height=\"234\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"746\" height=\"234\" fill=\"#ffffff\"/><rect x=\"110.0\" y=\"20\" width=\"50.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"160.0\" y=\"20\" width=\"50.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"210.0\" y=\"20\" width=\"50.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"260.0\" y=\"20\" width=\"50.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"310.0\" y=\"20\" width=\"50.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"20\" width=\"50.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"66\" y=\"33.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><line x1=\"54.2\" y1=\"38.0\" x2=\"77.8\" y2=\"38.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"66\" y=\"61.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">6</text><rect x=\"110.0\" y=\"90\" width=\"50.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"160.0\" y=\"90\" width=\"50.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"210.0\" y=\"90\" width=\"50.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"260.0\" y=\"90\" width=\"50.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"310.0\" y=\"90\" width=\"50.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"90\" width=\"50.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"66\" y=\"103.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"54.2\" y1=\"108.0\" x2=\"77.8\" y2=\"108.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"66\" y=\"131.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"18\" y=\"120.0\" font-size=\"30\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">+</text><rect x=\"110.0\" y=\"160\" width=\"50.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"160.0\" y=\"160\" width=\"50.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"210.0\" y=\"160\" width=\"50.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"260.0\" y=\"160\" width=\"50.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"310.0\" y=\"160\" width=\"50.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"160\" width=\"50.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"426.0\" y=\"160\" width=\"50.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"476.0\" y=\"160\" width=\"50.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"526.0\" y=\"160\" width=\"50.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"576.0\" y=\"160\" width=\"50.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"626.0\" y=\"160\" width=\"50.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"676.0\" y=\"160\" width=\"50.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"66\" y=\"173.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">9</text><line x1=\"54.2\" y1=\"178.0\" x2=\"77.8\" y2=\"178.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"66\" y=\"201.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"18\" y=\"190.0\" font-size=\"30\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text></svg>",
+   "bildAlt": "Streifen in Sechsteln: 5/6 blau, darunter 4/6 orange. Unten zwei Ganze nebeneinander: Das erste ist ganz gefärbt, vom zweiten die Hälfte. Zusammen 9/6 = 1 1/2."
+  },
+  {
+   "titel": "Ungleichnamige Brüche addieren",
+   "text": "Bei **ungleichnamigen** Brüchen sind die Nenner verschieden. Dann sind die Stücke verschieden groß. Ein Drittel und ein Viertel kann man nicht einfach zusammenzählen. Du machst die Brüche zuerst gleichnamig.\n\nSo gehst du vor:\n\n- Suche den **Hauptnenner**. Das ist die kleinste Zahl, in die beide Nenner passen.\n- **Erweitere** beide Brüche auf den Hauptnenner.\n- Addiere die Zähler. Der Nenner bleibt.\n- Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.\n\nBeispiel: 1/3 + 1/4. Die Vielfachen von 4 sind 4, 8, 12. Die 3 passt in 12. Der Hauptnenner ist 12. 1/3 = 4/12 (erweitert mit 4) und 1/4 = 3/12 (erweitert mit 3). Dann 4/12 + 3/12 = 7/12.\n\nPasst ein Nenner in den anderen, ist der größere Nenner schon der Hauptnenner: 3/4 + 5/8 = 6/8 + 5/8 = 11/8 = 1 3/8.\n\nEin gemeinsamer Nenner geht immer: Du multiplizierst die Nenner. Bei 1/4 + 1/10 geht also 4 · 10 = 40. Der Hauptnenner ist aber 20. Mit dem Hauptnenner bleiben die Zahlen kleiner.",
+   "merke": "Verschiedene Nenner: Erst auf den Hauptnenner erweitern, dann die Zähler addieren.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 234\" width=\"650\" height=\"234\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"650\" height=\"234\" fill=\"#ffffff\"/><rect x=\"110.0\" y=\"20\" width=\"173.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"283.3\" y=\"20\" width=\"173.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"456.7\" y=\"20\" width=\"173.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"66\" y=\"33.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"54.2\" y1=\"38.0\" x2=\"77.8\" y2=\"38.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"66\" y=\"61.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"110.0\" y=\"90\" width=\"130.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"240.0\" y=\"90\" width=\"130.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"370.0\" y=\"90\" width=\"130.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"500.0\" y=\"90\" width=\"130.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"66\" y=\"103.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"54.2\" y1=\"108.0\" x2=\"77.8\" y2=\"108.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"66\" y=\"131.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"18\" y=\"120.0\" font-size=\"30\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">+</text><rect x=\"110.0\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"153.3\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"196.7\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"240.0\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"283.3\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"326.7\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"370.0\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"413.3\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"456.7\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"500.0\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"543.3\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"586.7\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"66\" y=\"173.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">7</text><line x1=\"47.4\" y1=\"178.0\" x2=\"84.6\" y2=\"178.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"66\" y=\"201.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">12</text><text x=\"18\" y=\"190.0\" font-size=\"30\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text></svg>",
+   "bildAlt": "Drei gleich lange Streifen. Oben 1/3 blau, in der Mitte 1/4 orange. Unten ein Streifen in Zwölfteln: 4 Zwölftel blau und 3 Zwölftel orange, zusammen 7/12."
+  },
+  {
+   "titel": "Typische Fehler beim Addieren",
+   "text": "Diese Fehler passieren oft. Wenn du sie kennst, kannst du sie vermeiden.\n\n- Nenner addiert: 1/2 + 1/2 = 2/4 ist falsch. Zwei halbe Pizzen sind eine ganze Pizza. Richtig ist 1/2 + 1/2 = 2/2 = 1.\n- Nicht gleichnamig gemacht: 1/3 + 1/6 = 2/6 ist falsch. Erst 1/3 = 2/6, dann 2/6 + 1/6 = 3/6 = 1/2.\n- Nur den Nenner erweitert: 1/3 = 1/6 ist falsch. Zähler und Nenner werden mit derselben Zahl multipliziert.\n- Nicht gekürzt: 3/6 ist richtig gerechnet, aber noch nicht fertig. Vollständig gekürzt ist es 1/2.\n- Unechten Bruch stehen gelassen: 7/4 schreibst du als 1 3/4.\n\nSo prüfst du dein Ergebnis: Die Summe muss größer sein als jeder der beiden Brüche. Bei 1/2 + 1/7 = 2/9 stimmt das nicht, denn 2/9 ist kleiner als 1/2. Also ist ein Fehler drin.\n\nEin schneller Überschlag mit 1/2: Sind beide Brüche größer als 1/2, ist die Summe größer als 1. Sind beide kleiner als 1/2, ist die Summe kleiner als 1.",
+   "merke": "Nenner werden nie addiert: Der Nenner zeigt nur, wie groß die Stücke sind.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 376 246\" width=\"376\" height=\"246\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"376\" height=\"246\" fill=\"#ffffff\"/><text x=\"132\" y=\"69\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"end\">1/2 + 1/2</text><path d=\"M196,60 L196.0,14.0 A46,46 0 0 1 196.0,106.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M196,60 L196.0,106.0 A46,46 0 0 1 196.0,14.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M306,60 L306.0,14.0 A46,46 0 0 1 306.0,106.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M306,60 L306.0,106.0 A46,46 0 0 1 306.0,14.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"132\" y=\"183\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"end\">= 1</text><path d=\"M196,174 L196.0,128.0 A46,46 0 0 1 196.0,220.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M196,174 L196.0,220.0 A46,46 0 0 1 196.0,128.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Oben zwei Pizzen, von jeder ist die Hälfte gefärbt. Unten eine ganze Pizza: Die beiden Hälften ergeben zusammen 1 Ganzes."
+  }
+ ],
+ "aufgaben": [
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gleichnamige Brüche addieren",
+   "frage": "Der Streifen ist ein Ganzes. Blau ist der erste Bruch, orange der zweite. Zähle die Teile. Schreibe die Rechnung auf.",
+   "text": "{{4}}/{{10}} + {{5}}/{{10}} = {{9}}/{{10}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 94\" width=\"650\" height=\"94\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"650\" height=\"94\" fill=\"#ffffff\"/><rect x=\"110.0\" y=\"20\" width=\"52.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"162.0\" y=\"20\" width=\"52.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"214.0\" y=\"20\" width=\"52.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"266.0\" y=\"20\" width=\"52.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"318.0\" y=\"20\" width=\"52.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"370.0\" y=\"20\" width=\"52.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"422.0\" y=\"20\" width=\"52.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"474.0\" y=\"20\" width=\"52.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"526.0\" y=\"20\" width=\"52.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"578.0\" y=\"20\" width=\"52.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Ein Streifen aus gleich großen Teilen. Einige Teile sind blau, einige orange, der Rest ist weiß. Wie viele es sind, siehst du im Bild.",
+   "info": "Der Streifen hat 10 gleich große Teile, also Zehntel. Blau sind 4 Teile (4/10), orange sind 5 Teile (5/10). Zusammen sind es 4 + 5 = 9 Teile: 4/10 + 5/10 = 9/10."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Gleichnamige Brüche addieren",
+   "frage": "Was ergibt 1/9 + 7/9?",
+   "info": "Gleicher Nenner: Du addierst nur die Zähler, 1 + 7 = 8. Der Nenner 9 bleibt. Ergebnis 8/9. 8/18 ist falsch, weil dort auch die Nenner addiert wurden.",
+   "antworten": [
+    "8/9",
+    "8/18",
+    "7/81",
+    "8/81"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gleichnamige Brüche addieren",
+   "frage": "Addiere. Kürze vollständig.",
+   "text": "a) 1/5 + 3/5 = {{4}}/{{5}}\nb) 2/7 + 4/7 = {{6}}/{{7}}\nc) 3/11 + 5/11 = {{8}}/{{11}}",
+   "info": "Zähler addieren, Nenner bleibt: a) 1 + 3 = 4, also 4/5; b) 2 + 4 = 6, also 6/7; c) 3 + 5 = 8, also 8/11. Kürzen kann man hier nicht."
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Gleichnamige Brüche addieren",
+   "frage": "Wie nennt man Brüche mit gleichem Nenner? Schreibe das Fachwort.",
+   "info": "Brüche mit gleichem Nenner heißen gleichnamig, zum Beispiel 3/8 und 5/8. Brüche mit verschiedenen Nennern heißen ungleichnamig.",
+   "richtig": [
+    "gleichnamig",
+    "gleichnamige",
+    "gleichnamige Brüche",
+    "gleich namig",
+    "gleich-namig",
+    "gleichnahmig",
+    "gleichnahmige",
+    "gleichnamick",
+    "gleichnamich",
+    "gleichnamik",
+    "gleichnamieg",
+    "gleichnammig",
+    "glaichnamig",
+    "gleichnamig Brüche"
+   ]
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "A – Gleichnamige Brüche addieren",
+   "frage": "3/7 + 2/7 = 5/14",
+   "info": "Falsch. Der Nenner bleibt gleich: 3/7 + 2/7 = 5/7. Die Nenner werden nie addiert.",
+   "richtig": false
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "A – Gleichnamige Brüche addieren",
+   "frage": "Ordne jeder Aufgabe das Ergebnis zu.",
+   "info": "Zähler addieren, Nenner bleibt: 1/9 + 4/9 = 5/9; 1/7 + 5/7 = 6/7; 2/5 + 2/5 = 4/5; 4/11 + 5/11 = 9/11. 5/18 und 9/22 passen nicht. Dort wurden die Nenner addiert.",
+   "paare": [
+    [
+     "1/9 + 4/9",
+     "5/9"
+    ],
+    [
+     "1/7 + 5/7",
+     "6/7"
+    ],
+    [
+     "2/5 + 2/5",
+     "4/5"
+    ],
+    [
+     "4/11 + 5/11",
+     "9/11"
+    ]
+   ],
+   "extra": [
+    "5/18",
+    "9/22"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gleichnamige Brüche addieren",
+   "frage": "Welche Zahl fehlt? Ergänze.",
+   "text": "a) 1/8 + {{6}}/8 = 7/8\nb) {{4}}/11 + 6/11 = 10/11\nc) 1/6 + 4/{{6}} = 5/6",
+   "tipp": "Vergleiche mit dem Ergebnis rechts vom Gleichheitszeichen. Was fehlt noch?",
+   "info": "a) 7 − 1 = 6; b) 10 − 6 = 4; c) Der Nenner bleibt beim Addieren gleich, also fehlt die 6: 1/6 + 4/6 = 5/6."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Gleichnamige Brüche addieren",
+   "frage": "Welche Rechnung passt zum Bild? Blau ist der erste Bruch, orange der zweite.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"200\" height=\"200\" fill=\"#ffffff\"/><path d=\"M96,94 L96.0,14.0 A80,80 0 0 1 165.3,54.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M96,94 L165.3,54.0 A80,80 0 0 1 165.3,134.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M96,94 L165.3,134.0 A80,80 0 0 1 96.0,174.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M96,94 L96.0,174.0 A80,80 0 0 1 26.7,134.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M96,94 L26.7,134.0 A80,80 0 0 1 26.7,54.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M96,94 L26.7,54.0 A80,80 0 0 1 96.0,14.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Eine Pizza in gleich große Stücke geteilt. Einige Stücke sind blau, einige orange, der Rest ist weiß. Wie viele es sind, siehst du im Bild.",
+   "info": "Die Pizza hat 6 gleich große Stücke, also Sechstel. Blau sind 2 Stücke, orange 3. Die Rechnung ist 2/6 + 3/6 = 5/6. Bei 2/6 + 5/6 wurden alle gefärbten Stücke als zweiter Bruch gezählt.",
+   "antworten": [
+    "2/6 + 3/6",
+    "2/6 + 5/6",
+    "2/6 + 4/6",
+    "3/6 + 3/6"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "A – Gleichnamige Brüche addieren",
+   "frage": "Bei 5/12 + 6/12 bleibt der Nenner 12.",
+   "info": "Richtig. Gleicher Nenner: Der Nenner bleibt. 5/12 + 6/12 = 11/12.",
+   "richtig": true
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ergebnis kürzen und umwandeln",
+   "frage": "Addiere. Kürze dann vollständig.",
+   "text": "a) 1/6 + 3/6 = {{4}}/6 = {{2}}/{{3}}\nb) 3/10 + 5/10 = {{8}}/10 = {{4}}/{{5}}\nc) 7/20 + 5/20 = {{12}}/20 = {{3}}/{{5}}",
+   "tipp": "Suche die größte Zahl, durch die du Zähler und Nenner teilen kannst.",
+   "info": "Erst die Zähler addieren, dann kürzen: a) 4/6 = 2/3 (gekürzt durch 2); b) 8/10 = 4/5 (gekürzt durch 2); c) 12/20 = 3/5 (gekürzt durch 4)."
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "B – Ergebnis kürzen und umwandeln",
+   "frage": "Das sind Ergebnisse von Plus-Aufgaben. Ordne jedem Bruch die gemischte Zahl zu.",
+   "tipp": "Kürze zuerst. Teile dann den Zähler durch den Nenner.",
+   "info": "14/10 = 7/5 (gekürzt durch 2) = 1 2/5 (7 : 5 = 1 Rest 2); 15/9 = 5/3 (gekürzt durch 3) = 1 2/3 (5 : 3 = 1 Rest 2); 14/8 = 7/4 (gekürzt durch 2) = 1 3/4 (7 : 4 = 1 Rest 3); 10/4 = 5/2 (gekürzt durch 2) = 2 1/2 (5 : 2 = 2 Rest 1).",
+   "paare": [
+    [
+     "14/10",
+     "1 2/5"
+    ],
+    [
+     "15/9",
+     "1 2/3"
+    ],
+    [
+     "14/8",
+     "1 3/4"
+    ],
+    [
+     "10/4",
+     "2 1/2"
+    ]
+   ],
+   "extra": [
+    "1 1/4",
+    "2 1/4"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ergebnis kürzen und umwandeln",
+   "frage": "Addiere. Das Ergebnis ist größer als 1. Schreibe es zuerst als unechten Bruch und dann als gemischte Zahl.",
+   "text": "a) 4/5 + 3/5 = {{7}}/5 = {{1}} {{2}}/{{5}}\nb) 5/7 + 6/7 = {{11}}/7 = {{1}} {{4}}/{{7}}\nc) 7/8 + 6/8 = {{13}}/8 = {{1}} {{5}}/{{8}}",
+   "info": "Zähler durch Nenner teilen: Das Ergebnis sind die Ganzen, der Rest ist der neue Zähler. a) 7/5 = 1 2/5 (7 : 5 = 1 Rest 2); b) 11/7 = 1 4/7 (11 : 7 = 1 Rest 4); c) 13/8 = 1 5/8 (13 : 8 = 1 Rest 5)."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ergebnis kürzen und umwandeln",
+   "frage": "Addiere. Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "a) 5/6 + 5/6 = {{1}} {{2}}/{{3}}\nb) 7/12 + 11/12 = {{1}} {{1}}/{{2}}\nc) 9/10 + 3/10 = {{1}} {{1}}/{{5}}",
+   "tipp": "Erst kürzen, dann umwandeln. Andersherum geht es auch.",
+   "info": "a) 5/6 + 5/6 = 10/6 = 5/3 (gekürzt durch 2) = 1 2/3 (5 : 3 = 1 Rest 2); b) 7/12 + 11/12 = 18/12 = 3/2 (gekürzt durch 6) = 1 1/2 (3 : 2 = 1 Rest 1); c) 9/10 + 3/10 = 12/10 = 6/5 (gekürzt durch 2) = 1 1/5 (6 : 5 = 1 Rest 1)."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ergebnis kürzen und umwandeln",
+   "frage": "Addiere. Hier kommt jedes Mal eine natürliche Zahl heraus. Schreibe nur diese Zahl.",
+   "text": "a) 4/9 + 5/9 = {{1}}\nb) 7/6 + 5/6 = {{2}}\nc) 5/4 + 7/4 = {{3}}",
+   "info": "Geht die Division ohne Rest auf, ist das Ergebnis eine natürliche Zahl: a) 4/9 + 5/9 = 9/9 = 1 (9 : 9 = 1); b) 7/6 + 5/6 = 12/6 = 2 (12 : 6 = 2); c) 5/4 + 7/4 = 12/4 = 3 (12 : 4 = 3)."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Ergebnis kürzen und umwandeln",
+   "frage": "Welche Summen ergeben vollständig gekürzt 3/4? Es können mehrere richtig sein.",
+   "info": "5/12 + 4/12 = 9/12 = 3/4 (gekürzt durch 3); 2/8 + 4/8 = 6/8 = 3/4 (gekürzt durch 2); 2/8 + 1/8 = 3/8; 1/6 + 5/6 = 6/6 = 1 (6 : 6 = 1); 2/6 + 2/6 = 4/6 = 2/3 (gekürzt durch 2). Nur die ersten beiden ergeben 3/4.",
+   "antworten": [
+    "5/12 + 4/12",
+    "2/8 + 4/8",
+    "2/8 + 1/8",
+    "1/6 + 5/6",
+    "2/6 + 2/6"
+   ],
+   "richtig": [
+    0,
+    1
+   ]
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "B – Ergebnis kürzen und umwandeln",
+   "frage": "3/14 + 5/14 = 8/14. Dieses Ergebnis ist schon vollständig gekürzt.",
+   "info": "Falsch. Die Rechnung stimmt, aber man kann noch kürzen: 8/14 = 4/7 (gekürzt durch 2).",
+   "richtig": false
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "B – Ergebnis kürzen und umwandeln",
+   "frage": "Lena rechnet 7/18 + 5/18 = 12/18. Durch welche Zahl kann sie in einem Schritt vollständig kürzen?",
+   "tipp": "Suche die größte Zahl, die in den Zähler und in den Nenner passt.",
+   "info": "Die größte Zahl, die 12 und 18 teilt, ist 6. 12 : 6 = 2 und 18 : 6 = 3. Also 12/18 = 2/3.",
+   "richtig": "6"
+  },
+  {
+   "typ": "reihenfolge",
+   "abschnitt": "B – Ergebnis kürzen und umwandeln",
+   "frage": "Bringe die Rechenschritte für 7/10 + 9/10 in die richtige Reihenfolge.",
+   "info": "Erst addieren: 7/10 + 9/10 = 16/10. Dann 16/10 = 8/5 (gekürzt durch 2) = 1 3/5 (8 : 5 = 1 Rest 3).",
+   "schritte": [
+    "Zähler addieren: 7 + 9 = 16",
+    "Nenner 10 bleibt: 16/10",
+    "Kürzen durch 2: 8/5",
+    "Umwandeln: 1 3/5"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ergebnis kürzen und umwandeln",
+   "frage": "Addiere alle drei Brüche. Kürze dann vollständig.",
+   "text": "1/15 + 4/15 + 7/15 = {{12}}/15 = {{4}}/{{5}}",
+   "info": "Zähler addieren: 1 + 4 + 7 = 12. Der Nenner 15 bleibt: 12/15. Dann 12/15 = 4/5 (gekürzt durch 3)."
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "C – Ungleichnamige Brüche addieren",
+   "frage": "Wie heißt der Hauptnenner von 1/6 und 1/9?",
+   "tipp": "Zähle die Vielfachen des größeren Nenners auf. Prüfe bei jeder Zahl, ob der andere Nenner hineinpasst.",
+   "info": "Vielfache von 9: 9, 18, … Die 6 passt nicht in 9, aber in 18 (18 : 6 = 3). Der Hauptnenner ist 18.",
+   "richtig": "18"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Ungleichnamige Brüche addieren",
+   "frage": "Die Streifen sind gleich lang. Der untere Streifen ist in 12 Teile geteilt. Wie viele Zwölftel sind 2/3? Wie viele Zwölftel sind 1/4? Rechne dann. Kürze vollständig.",
+   "text": "2/3 + 1/4 = {{8}}/12 + {{3}}/12 = {{11}}/{{12}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 234\" width=\"650\" height=\"234\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"650\" height=\"234\" fill=\"#ffffff\"/><rect x=\"110.0\" y=\"20\" width=\"173.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"283.3\" y=\"20\" width=\"173.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"456.7\" y=\"20\" width=\"173.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"66\" y=\"33.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"54.2\" y1=\"38.0\" x2=\"77.8\" y2=\"38.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"66\" y=\"61.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"110.0\" y=\"90\" width=\"130.0\" height=\"40\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"240.0\" y=\"90\" width=\"130.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"370.0\" y=\"90\" width=\"130.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"500.0\" y=\"90\" width=\"130.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"66\" y=\"103.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"54.2\" y1=\"108.0\" x2=\"77.8\" y2=\"108.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"66\" y=\"131.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"18\" y=\"120.0\" font-size=\"30\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">+</text><rect x=\"110.0\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"153.3\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"196.7\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"240.0\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"283.3\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"326.7\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"370.0\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"413.3\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"456.7\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"500.0\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"543.3\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"586.7\" y=\"160\" width=\"43.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"66\" y=\"189.0\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">?</text></svg>",
+   "bildAlt": "Drei gleich lange Streifen. Oben 2/3 blau, in der Mitte 1/4 orange. Unten ein leerer Streifen in 12 gleich großen Teilen zum Abzählen.",
+   "tipp": "Schau, bis wohin das Blau reicht. Zähle darunter die Zwölftel ab. Mache es mit dem Orange genauso.",
+   "info": "Hauptnenner 12. 2/3 = 8/12 (erweitert mit 4), 1/4 = 3/12 (erweitert mit 3). 8/12 + 3/12 = 11/12."
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "C – Ungleichnamige Brüche addieren",
+   "frage": "Ordne jedem Bruchpaar den Hauptnenner zu.",
+   "tipp": "Passt ein Nenner in den anderen, ist der größere Nenner der Hauptnenner.",
+   "info": "3/5 und 1/3: Hauptnenner 15; 1/3 und 5/9: Hauptnenner 9; 2/5 und 1/6: Hauptnenner 30; 1/4 und 7/12: Hauptnenner 12; 1/6 und 3/8: Hauptnenner 24. In 16 passen nie beide Nenner.",
+   "paare": [
+    [
+     "3/5 und 1/3",
+     "15"
+    ],
+    [
+     "1/3 und 5/9",
+     "9"
+    ],
+    [
+     "2/5 und 1/6",
+     "30"
+    ],
+    [
+     "1/4 und 7/12",
+     "12"
+    ],
+    [
+     "1/6 und 3/8",
+     "24"
+    ]
+   ],
+   "extra": [
+    "16"
+   ]
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "C – Ungleichnamige Brüche addieren",
+   "frage": "Wie heißt der kleinste gemeinsame Nenner von zwei Brüchen? Schreibe das Fachwort.",
+   "info": "Der kleinste gemeinsame Nenner heißt Hauptnenner. Bei 1/4 und 1/10 ist er 20.",
+   "richtig": [
+    "Hauptnenner",
+    "der Hauptnenner",
+    "Haupt-Nenner",
+    "Haupt Nenner",
+    "Hauptnener",
+    "Hauptnänner",
+    "Hauptnennr",
+    "Hauptnenna",
+    "Haubtnenner",
+    "Haubtnener",
+    "Hauptnehner",
+    "Hauptnennner",
+    "Hautnenner"
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Ungleichnamige Brüche addieren",
+   "frage": "Was ergibt 1/4 + 1/5?",
+   "info": "Hauptnenner 20. 1/4 = 5/20 (erweitert mit 5), 1/5 = 4/20 (erweitert mit 4). 5/20 + 4/20 = 9/20. 2/9 ist falsch: Dort wurden die Nenner addiert. 2/9 ist sogar kleiner als 1/4.",
+   "antworten": [
+    "9/20",
+    "2/9",
+    "2/20",
+    "1/20"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Ungleichnamige Brüche addieren",
+   "frage": "Ein Nenner passt in den anderen. Erweitere nur einen Bruch. Addiere dann. Kürze vollständig.",
+   "text": "a) 1/5 + 1/10 = {{2}}/10 + 1/10 = {{3}}/{{10}}\nb) 2/3 + 1/9 = {{6}}/9 + 1/9 = {{7}}/{{9}}\nc) 7/10 + 1/5 = 7/10 + {{2}}/10 = {{9}}/{{10}}",
+   "info": "a) Hauptnenner 10. 1/5 = 2/10 (erweitert mit 2), 1/10 bleibt. 2/10 + 1/10 = 3/10. b) Hauptnenner 9. 2/3 = 6/9 (erweitert mit 3), 1/9 bleibt. 6/9 + 1/9 = 7/9. c) Hauptnenner 10. 7/10 bleibt, 1/5 = 2/10 (erweitert mit 2). 7/10 + 2/10 = 9/10."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Ungleichnamige Brüche addieren",
+   "frage": "Erweitere beide Brüche auf den Hauptnenner 20. Addiere dann. Kürze vollständig.",
+   "text": "3/4 + 1/10 = {{15}}/20 + {{2}}/20 = {{17}}/{{20}}",
+   "info": "Hauptnenner 20. 3/4 = 15/20 (erweitert mit 5), 1/10 = 2/20 (erweitert mit 2). 15/20 + 2/20 = 17/20."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Ungleichnamige Brüche addieren",
+   "frage": "Der Hauptnenner ist 15. Erweitere und addiere. Kürze vollständig.",
+   "text": "2/3 + 1/5 = {{10}}/15 + {{3}}/15 = {{13}}/{{15}}",
+   "info": "Hauptnenner 15. 2/3 = 10/15 (erweitert mit 5), 1/5 = 3/15 (erweitert mit 3). 10/15 + 3/15 = 13/15."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Ungleichnamige Brüche addieren",
+   "frage": "Erweitere auf den Hauptnenner 24 und addiere. Schreibe das Ergebnis dann als gemischte Zahl.",
+   "text": "7/8 + 1/3 = {{21}}/24 + {{8}}/24 = {{29}}/24 = {{1}} {{5}}/{{24}}",
+   "info": "Hauptnenner 24. 7/8 = 21/24 (erweitert mit 3), 1/3 = 8/24 (erweitert mit 8). 21/24 + 8/24 = 29/24. Dann 29/24 = 1 5/24 (29 : 24 = 1 Rest 5)."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Ungleichnamige Brüche addieren",
+   "frage": "Der Hauptnenner ist 30. Addiere. Kürze vollständig.",
+   "text": "1/6 + 1/10 = {{5}}/30 + {{3}}/30 = {{8}}/30 = {{4}}/{{15}}",
+   "tipp": "Nach dem Addieren sind Zähler und Nenner beide gerade.",
+   "info": "Hauptnenner 30. 1/6 = 5/30 (erweitert mit 5), 1/10 = 3/30 (erweitert mit 3). 5/30 + 3/30 = 8/30. Dann 8/30 = 4/15 (gekürzt durch 2)."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Ungleichnamige Brüche addieren",
+   "frage": "Addiere. Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "a) 2/5 + 3/4 = {{1}} {{3}}/{{20}}\nb) 5/6 + 1/9 = {{17}}/{{18}}\nc) 3/8 + 5/12 = {{19}}/{{24}}",
+   "tipp": "Die Hauptnenner sind a) 20, b) 18 und c) 24.",
+   "info": "a) Hauptnenner 20. 2/5 = 8/20 (erweitert mit 4), 3/4 = 15/20 (erweitert mit 5). 8/20 + 15/20 = 23/20. Dann 23/20 = 1 3/20 (23 : 20 = 1 Rest 3). b) Hauptnenner 18. 5/6 = 15/18 (erweitert mit 3), 1/9 = 2/18 (erweitert mit 2). 15/18 + 2/18 = 17/18. c) Hauptnenner 24. 3/8 = 9/24 (erweitert mit 3), 5/12 = 10/24 (erweitert mit 2). 9/24 + 10/24 = 19/24."
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "D – Sachaufgaben und Fehler finden",
+   "frage": "Tim rechnet: 1/2 + 1/5 = 2/7. Erkläre seinen Fehler. Rechne dann richtig.",
+   "punkte": 3,
+   "muster": "Tim hat die Zähler addiert und auch die Nenner addiert. Die Nenner darf man nicht addieren. Man muss die Brüche zuerst gleichnamig machen. Der Hauptnenner ist 10. 1/2 = 5/10 und 1/5 = 2/10. Dann 5/10 + 2/10 = 7/10. Man sieht auch so, dass 2/7 falsch ist: 2/7 ist kleiner als 1/2.",
+   "kriterien": [
+    "Fehler erkannt: Tim hat die Nenner addiert. Das ist nicht erlaubt.",
+    "Gleichnamig gemacht mit dem Nenner 10: 5/10 + 2/10.",
+    "Richtiges Ergebnis: 7/10."
+   ],
+   "lesen": "Typische Fehler beim Addieren"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Sachaufgaben und Fehler finden",
+   "frage": "Ben rechnet: 1/8 + 2/3 = 3/11. Welcher Fehler ist passiert?",
+   "info": "Ben hat 1 + 2 = 3 und 8 + 3 = 11 gerechnet. Die Nenner darf man nicht addieren. Richtig: Hauptnenner 24. 1/8 = 3/24 (erweitert mit 3), 2/3 = 16/24 (erweitert mit 8). 3/24 + 16/24 = 19/24.",
+   "antworten": [
+    "Er hat die Nenner addiert.",
+    "Er hat falsch gekürzt.",
+    "Er hat falsch erweitert.",
+    "Er hat alles richtig gemacht."
+   ],
+   "richtig": 0,
+   "lesen": "Typische Fehler beim Addieren"
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "D – Sachaufgaben und Fehler finden",
+   "frage": "Zwei Brüche sind größer als 0. Dann ist ihre Summe größer als jeder der beiden.",
+   "info": "Richtig. Du legst ja etwas dazu. Darum kann 1/2 + 1/7 = 2/9 nicht stimmen: 2/9 ist kleiner als 1/2. Richtig ist 1/2 + 1/7 = 9/14.",
+   "richtig": true,
+   "lesen": "Typische Fehler beim Addieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Fehler finden",
+   "frage": "Emma liest ein Buch. Am Montag liest sie 3/10 des Buches. Am Dienstag liest sie 2/5 des Buches. Welchen Anteil hat sie an beiden Tagen zusammen gelesen? Kürze vollständig.",
+   "text": "Emma hat {{7}}/{{10}} des Buches gelesen.",
+   "info": "Zusammen heißt: addieren. 3/10 + 2/5. Hauptnenner 10. 3/10 bleibt, 2/5 = 4/10 (erweitert mit 2). 3/10 + 4/10 = 7/10.",
+   "lesen": "Ungleichnamige Brüche addieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Fehler finden",
+   "frage": "Im Garten von Familie Berg ist 1/4 Rasen. 1/12 ist ein Beet. Welcher Anteil des Gartens ist Rasen und Beet zusammen? Kürze vollständig.",
+   "text": "Zusammen: {{1}}/{{3}} des Gartens",
+   "info": "1/4 + 1/12. Hauptnenner 12. 1/4 = 3/12 (erweitert mit 3), 1/12 bleibt. 3/12 + 1/12 = 4/12. Dann 4/12 = 1/3 (gekürzt durch 4).",
+   "lesen": "Ungleichnamige Brüche addieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Fehler finden",
+   "frage": "Noah trinkt am Vormittag 5/8 l Wasser. Am Nachmittag trinkt er 1/2 l. Wie viel trinkt er zusammen? Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "Noah trinkt {{1}} {{1}}/{{8}} l.",
+   "info": "5/8 l + 1/2 l. Hauptnenner 8. 5/8 bleibt, 1/2 = 4/8 (erweitert mit 4). 5/8 + 4/8 = 9/8. Dann 9/8 = 1 1/8 (9 : 8 = 1 Rest 1). Noah trinkt 1 1/8 l.",
+   "lesen": "Ungleichnamige Brüche addieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Fehler finden",
+   "frage": "In Lenas Klasse kommt 1/6 der Kinder mit dem Bus. 1/4 kommt mit dem Rad. 1/12 kommt zu Fuß. Welcher Anteil der Klasse ist das zusammen? Kürze vollständig.",
+   "text": "Zusammen: {{1}}/{{2}} der Klasse",
+   "tipp": "Der größte Nenner ist schon der Hauptnenner.",
+   "info": "1/6 + 1/4 + 1/12. Hauptnenner 12. 1/6 = 2/12 (erweitert mit 2), 1/4 = 3/12 (erweitert mit 3), 1/12 bleibt. 2/12 + 3/12 + 1/12 = 6/12. Dann 6/12 = 1/2 (gekürzt durch 6).",
+   "lesen": "Ungleichnamige Brüche addieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Fehler finden",
+   "frage": "Welche Zahl fehlt? Mache zuerst gleichnamig.",
+   "text": "a) 1/2 + {{3}}/10 = 4/5\nb) 1/3 + {{5}}/12 = 3/4\nc) {{3}}/5 + 1/10 = 7/10",
+   "tipp": "Schreibe alle Brüche mit dem größten Nenner der Zeile. Wie viele Teile fehlen dann?",
+   "info": "a) 1/2 = 5/10 und 4/5 = 8/10. Es fehlen 8/10 − 5/10 = 3/10; b) 1/3 = 4/12 und 3/4 = 9/12. Es fehlen 9/12 − 4/12 = 5/12; c) 7/10 − 1/10 = 6/10, und 6/10 = 3/5.",
+   "lesen": "Ungleichnamige Brüche addieren"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Sachaufgaben und Fehler finden",
+   "frage": "Welche Summen sind größer als 1? Es können mehrere richtig sein.",
+   "tipp": "Vergleiche jeden Bruch mit 1/2.",
+   "info": "5/8 und 2/3 sind beide größer als 1/2: zusammen mehr als 1. 3/5 und 4/7 sind auch beide größer als 1/2. 2/7, 1/3, 3/8 und 4/9 sind kleiner als 1/2. 3/7 + 1/2 ist auch kleiner als 1, weil 3/7 kleiner als 1/2 ist. Genau: 5/8 + 2/3 = 1 7/24 und 3/5 + 4/7 = 1 6/35.",
+   "antworten": [
+    "5/8 + 2/3",
+    "3/5 + 4/7",
+    "2/7 + 1/3",
+    "3/7 + 1/2",
+    "3/8 + 4/9"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "lesen": "Typische Fehler beim Addieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Berechne. Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "a) 5/13 + 6/13 = {{11}}/{{13}}\nb) 4/15 + 6/15 = {{2}}/{{3}}\nc) 4/9 + 8/9 = {{1}} {{1}}/{{3}}",
+   "info": "Zähler addieren, Nenner bleibt: a) 11/13 (schon fertig); b) 10/15 = 2/3 (gekürzt durch 5); c) 12/9 = 4/3 (gekürzt durch 3) = 1 1/3 (4 : 3 = 1 Rest 1).",
+   "lesen": [
+    "Gleichnamige Brüche addieren",
+    "Ergebnis kürzen und umwandeln"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Berechne. Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "a) 1/5 + 3/10 = {{1}}/{{2}}\nb) 5/8 + 1/6 = {{19}}/{{24}}\nc) 4/5 + 1/2 = {{1}} {{3}}/{{10}}",
+   "tipp": "Mache zuerst gleichnamig. Suche dafür den Hauptnenner.",
+   "info": "a) Hauptnenner 10. 1/5 = 2/10 (erweitert mit 2), 3/10 bleibt. 2/10 + 3/10 = 5/10. Dann 5/10 = 1/2 (gekürzt durch 5). b) Hauptnenner 24. 5/8 = 15/24 (erweitert mit 3), 1/6 = 4/24 (erweitert mit 4). 15/24 + 4/24 = 19/24. c) Hauptnenner 10. 4/5 = 8/10 (erweitert mit 2), 1/2 = 5/10 (erweitert mit 5). 8/10 + 5/10 = 13/10. Dann 13/10 = 1 3/10 (13 : 10 = 1 Rest 3).",
+   "lesen": [
+    "Ungleichnamige Brüche addieren",
+    "Ergebnis kürzen und umwandeln"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Paul isst 2/5 eines Kuchens. Sara isst 1/3 desselben Kuchens. Welchen Anteil essen beide zusammen? Kürze vollständig.",
+   "text": "Beide essen {{11}}/{{15}} des Kuchens.",
+   "info": "2/5 + 1/3. Hauptnenner 15. 2/5 = 6/15 (erweitert mit 3), 1/3 = 5/15 (erweitert mit 5). 6/15 + 5/15 = 11/15.",
+   "lesen": "Ungleichnamige Brüche addieren"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Welche Rechnung ist richtig?",
+   "info": "Hauptnenner 8. 3/4 = 6/8 (erweitert mit 2), 1/8 bleibt. 6/8 + 1/8 = 7/8. Bei 4/12 wurden die Nenner addiert. Bei 4/8 wurde nur der Nenner von 3/4 erweitert (3/8 statt 6/8). Bei 7/16 wurde richtig erweitert, aber dann wurden auch die Nenner addiert.",
+   "antworten": [
+    "3/4 + 1/8 = 7/8",
+    "3/4 + 1/8 = 4/12",
+    "3/4 + 1/8 = 4/8",
+    "3/4 + 1/8 = 7/16"
+   ],
+   "richtig": 0,
+   "lesen": [
+    "Ungleichnamige Brüche addieren",
+    "Typische Fehler beim Addieren"
+   ]
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "2/3 + 1/12 = 3/4",
+   "info": "Richtig. Hauptnenner 12. 2/3 = 8/12 (erweitert mit 4), 1/12 bleibt. 8/12 + 1/12 = 9/12. Dann 9/12 = 3/4 (gekürzt durch 3).",
+   "richtig": true,
+   "lesen": "Ungleichnamige Brüche addieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Finde den Hauptnenner. Rechne dann. Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "Hauptnenner: {{18}}\n5/6 + 4/9 = {{15}}/18 + {{8}}/18 = {{1}} {{5}}/{{18}}",
+   "info": "Hauptnenner 18. 5/6 = 15/18 (erweitert mit 3), 4/9 = 8/18 (erweitert mit 2). 15/18 + 8/18 = 23/18. Dann 23/18 = 1 5/18 (23 : 18 = 1 Rest 5).",
+   "lesen": "Ungleichnamige Brüche addieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Finn übt Klavier. Am Montag übt er 1/2 h, am Dienstag 3/4 h und am Mittwoch 1/4 h. Wie viele Stunden übt er zusammen? Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "Finn übt {{1}} {{1}}/{{2}} h.",
+   "info": "1/2 + 3/4 + 1/4. Hauptnenner 4. 1/2 = 2/4 (erweitert mit 2), 3/4 bleibt, 1/4 bleibt. 2/4 + 3/4 + 1/4 = 6/4. Dann 6/4 = 3/2 (gekürzt durch 2) = 1 1/2 (3 : 2 = 1 Rest 1). Finn übt 1 1/2 Stunden.",
+   "lesen": [
+    "Ungleichnamige Brüche addieren",
+    "Ergebnis kürzen und umwandeln"
+   ]
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Max rechnet: 3/8 + 3/8 = 6/16. Hat Max recht? Begründe.",
+   "punkte": 2,
+   "muster": "Nein. Max hat die Nenner addiert. Bei gleichem Nenner bleibt der Nenner gleich: 3/8 + 3/8 = 6/8 = 3/4. Man sieht den Fehler auch so: 6/16 ist gekürzt 3/8. Dann wäre die Summe so groß wie ein Summand. Das kann nicht sein.",
+   "kriterien": [
+    "Antwort: Nein, Max hat die Nenner addiert.",
+    "Richtig gerechnet: 3/8 + 3/8 = 6/8 = 3/4."
+   ],
+   "lesen": [
+    "Gleichnamige Brüche addieren",
+    "Typische Fehler beim Addieren"
+   ]
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Ordne jeder Aufgabe das Ergebnis zu. Die Ergebnisse sind vollständig gekürzt.",
+   "info": "1/4 + 5/8: Hauptnenner 8. 1/4 = 2/8 (erweitert mit 2), 5/8 bleibt. 2/8 + 5/8 = 7/8. 5/6 + 1/3: Hauptnenner 6. 5/6 bleibt, 1/3 = 2/6 (erweitert mit 2). 5/6 + 2/6 = 7/6. Dann 7/6 = 1 1/6 (7 : 6 = 1 Rest 1). 1/2 + 1/6: Hauptnenner 6. 1/2 = 3/6 (erweitert mit 3), 1/6 bleibt. 3/6 + 1/6 = 4/6. Dann 4/6 = 2/3 (gekürzt durch 2). 3/10 + 7/10: Gleicher Nenner: 3/10 + 7/10 = 10/10. Dann 10/10 = 1 (10 : 10 = 1). 2/8 und 10/20 passen nicht: Dort wurden die Nenner addiert.",
+   "paare": [
+    [
+     "1/4 + 5/8",
+     "7/8"
+    ],
+    [
+     "5/6 + 1/3",
+     "1 1/6"
+    ],
+    [
+     "1/2 + 1/6",
+     "2/3"
+    ],
+    [
+     "3/10 + 7/10",
+     "1"
+    ]
+   ],
+   "extra": [
+    "2/8",
+    "10/20"
+   ],
+   "lesen": [
+    "Gleichnamige Brüche addieren",
+    "Ungleichnamige Brüche addieren",
+    "Ergebnis kürzen und umwandeln"
+   ]
+  }
+ ],
+ "nachlesen": {
+  "A – Gleichnamige Brüche addieren": "Gleichnamige Brüche addieren",
+  "B – Ergebnis kürzen und umwandeln": "Ergebnis kürzen und umwandeln",
+  "C – Ungleichnamige Brüche addieren": "Ungleichnamige Brüche addieren",
+  "D – Sachaufgaben und Fehler finden": [
+   "Ungleichnamige Brüche addieren",
+   "Typische Fehler beim Addieren"
+  ],
+  "E – Klassenarbeits-Mix": [
+   "Gleichnamige Brüche addieren",
+   "Ergebnis kürzen und umwandeln",
+   "Ungleichnamige Brüche addieren",
+   "Typische Fehler beim Addieren"
+  ]
+ },
+ "termin": "2026-12-15",
+ "reihenfolge": 9,
+ "gruppe": "Mathearbeit 15.12.2026",
+ "dauerhaft": false,
+ "probe": false,
+ "karte": {
+  "titel": "Plus-Profi",
+  "motiv": "➕",
+  "text": "Gleichnamig: Zähler addieren, der Nenner bleibt. Ungleichnamig: erst auf den Hauptnenner erweitern."
+ }
+}

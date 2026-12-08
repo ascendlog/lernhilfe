@@ -1,0 +1,532 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": [
+  "joel",
+  "dario",
+  "lio",
+  "luca"
+ ],
+ "id": "mathe-5b-gemischte-zahlen-addieren",
+ "titel": "Mathe Teil 5b: Gemischte Zahlen addieren",
+ "fach": "Mathe",
+ "klasse": "6",
+ "beschreibung": "Gemischte Zahlen addieren: Ganze und Bruchteile getrennt oder über unechte Brüche, mit Übertrag, wenn der Bruchteil größer als 1 wird. Mit Sachaufgaben und Zahlenrätseln.",
+ "hinweis": "Gemischte Zahlen tippst du in drei Felder: erst die Ganzen, dann den Zähler, dann den Nenner. Brüche tippst du in zwei Felder. Kürze jedes Ergebnis vollständig. Alle Aufgaben und Namen sind selbst ausgedacht. Rechnet ihr im Heft einen anderen Weg, gilt der Weg aus dem Heft.",
+ "lernblatt": [
+  {
+   "titel": "Gemischte Zahlen addieren",
+   "text": "Eine **gemischte Zahl** besteht aus Ganzen und einem Bruch. 2 3/4 liest man ‚zwei drei Viertel‘ und meint 2 + 3/4. Die Zahl vorne zählt die **Ganzen**. Der Bruch dahinter heißt **Bruchteil**.\n\nSo addierst du zwei gemischte Zahlen:\n\n- Addiere die Ganzen.\n- Addiere die Bruchteile. Haben sie verschiedene Nenner, mache sie zuerst **gleichnamig**.\n- Kürze den Bruchteil vollständig.\n\nBeispiel 1: 2 1/4 + 1 2/4. Ganze: 2 + 1 = 3. Bruchteile: 1/4 + 2/4 = 3/4. Ergebnis: 3 3/4. Im Bild siehst du die Pizzen.\n\nBeispiel 2: 1 1/2 + 2 1/3. Der Hauptnenner von 2 und 3 ist 6. 1 1/2 = 1 3/6 und 2 1/3 = 2 2/6. Ergebnis: 3 5/6.\n\nEine natürliche Zahl hat keinen Bruchteil: 3 + 2 4/7 = 5 4/7. Ein Bruch hat keine Ganzen: 4 1/8 + 5/8 = 4 6/8 = 4 3/4.",
+   "merke": "Ganze zu Ganzen, Bruchteil zu Bruchteil. Die Bruchteile müssen dafür gleichnamig sein.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 510 314\" width=\"510\" height=\"314\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"510\" height=\"314\" fill=\"#ffffff\"/><text x=\"102\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"end\">2 1/4</text><path d=\"M160,52 L160.0,12.0 A40,40 0 0 1 200.0,52.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,52 L200.0,52.0 A40,40 0 0 1 160.0,92.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,52 L160.0,92.0 A40,40 0 0 1 120.0,52.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,52 L120.0,52.0 A40,40 0 0 1 160.0,12.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,52 L256.0,12.0 A40,40 0 0 1 296.0,52.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,52 L296.0,52.0 A40,40 0 0 1 256.0,92.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,52 L256.0,92.0 A40,40 0 0 1 216.0,52.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,52 L216.0,52.0 A40,40 0 0 1 256.0,12.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M352,52 L352.0,12.0 A40,40 0 0 1 392.0,52.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M352,52 L392.0,52.0 A40,40 0 0 1 352.0,92.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M352,52 L352.0,92.0 A40,40 0 0 1 312.0,52.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M352,52 L312.0,52.0 A40,40 0 0 1 352.0,12.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"102\" y=\"161\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"end\">+ 1 2/4</text><path d=\"M160,152 L160.0,112.0 A40,40 0 0 1 200.0,152.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,152 L200.0,152.0 A40,40 0 0 1 160.0,192.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,152 L160.0,192.0 A40,40 0 0 1 120.0,152.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,152 L120.0,152.0 A40,40 0 0 1 160.0,112.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,152 L256.0,112.0 A40,40 0 0 1 296.0,152.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,152 L296.0,152.0 A40,40 0 0 1 256.0,192.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,152 L256.0,192.0 A40,40 0 0 1 216.0,152.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,152 L216.0,152.0 A40,40 0 0 1 256.0,112.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"102\" y=\"261\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"end\">= 3 3/4</text><path d=\"M160,252 L160.0,212.0 A40,40 0 0 1 200.0,252.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,252 L200.0,252.0 A40,40 0 0 1 160.0,292.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,252 L160.0,292.0 A40,40 0 0 1 120.0,252.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,252 L120.0,252.0 A40,40 0 0 1 160.0,212.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,252 L256.0,212.0 A40,40 0 0 1 296.0,252.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,252 L296.0,252.0 A40,40 0 0 1 256.0,292.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,252 L256.0,292.0 A40,40 0 0 1 216.0,252.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,252 L216.0,252.0 A40,40 0 0 1 256.0,212.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M352,252 L352.0,212.0 A40,40 0 0 1 392.0,252.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M352,252 L392.0,252.0 A40,40 0 0 1 352.0,292.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M352,252 L352.0,292.0 A40,40 0 0 1 312.0,252.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M352,252 L312.0,252.0 A40,40 0 0 1 352.0,212.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M448,252 L448.0,212.0 A40,40 0 0 1 488.0,252.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M448,252 L488.0,252.0 A40,40 0 0 1 448.0,292.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M448,252 L448.0,292.0 A40,40 0 0 1 408.0,252.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M448,252 L408.0,252.0 A40,40 0 0 1 448.0,212.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Pizzen in Vierteln. Oben 2 ganze blaue Pizzen und 1 Viertel. In der Mitte 1 ganze orange Pizza und 2 Viertel. Unten zusammen 3 ganze Pizzen und 3 Viertel."
+  },
+  {
+   "titel": "Wenn der Bruchteil größer als 1 wird",
+   "text": "Manchmal sind die Bruchteile zusammen 1 oder mehr. Dann steckt im Bruchteil noch ein Ganzes. Dieses Ganze gibst du an die Ganzen weiter.\n\nBeispiel: 1 4/5 + 2 2/5. Ganze: 1 + 2 = 3. Bruchteile: 4/5 + 2/5 = 6/5. Zwischenergebnis: 3 6/5. Aber 6/5 ist mehr als ein Ganzes: 6/5 = 5/5 + 1/5 = 1 1/5. Also 3 6/5 = 4 1/5.\n\nEin Ergebnis wie 3 6/5 ist noch nicht fertig. In einer gemischten Zahl muss der Bruchteil immer kleiner als 1 sein.\n\nIst der Bruchteil genau 1, kommt eine natürliche Zahl heraus: 2 3/8 + 1 5/8 = 3 8/8 = 4.\n\nMit verschiedenen Nennern: 1 5/6 + 2 1/2 = 1 5/6 + 2 3/6 = 3 8/6 = 4 2/6. Am Ende kürzen: 4 2/6 = 4 1/3.",
+   "merke": "Ist der Bruchteil 1 oder größer, gibst du ein Ganzes an die Ganzen weiter.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 196\" width=\"640\" height=\"196\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"196\" fill=\"#ffffff\"/><text x=\"33.44\" y=\"61\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"59.31999999999999\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"46.9\" y1=\"52\" x2=\"71.8\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"59.31999999999999\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"95.96\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">+</text><text x=\"125.6\" y=\"61\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"151.48\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"139.0\" y1=\"52\" x2=\"163.9\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"151.48\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"188.11999999999998\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"217.76\" y=\"61\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"243.64\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">6</text><line x1=\"231.2\" y1=\"52\" x2=\"256.1\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"243.64\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"280.28\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"309.91999999999996\" y=\"61\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"335.79999999999995\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"323.4\" y1=\"52\" x2=\"348.2\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"335.79999999999995\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"38.44\" y=\"133\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">6</text><line x1=\"26.0\" y1=\"138\" x2=\"50.9\" y2=\"138\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"38.44\" y=\"163\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"75.08\" y=\"147\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"109.72\" y=\"133\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><line x1=\"97.3\" y1=\"138\" x2=\"122.2\" y2=\"138\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"109.72\" y=\"163\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"146.35999999999999\" y=\"147\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">+</text><text x=\"181.0\" y=\"133\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"168.6\" y1=\"138\" x2=\"193.4\" y2=\"138\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"181.0\" y=\"163\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"217.64\" y=\"147\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"247.28\" y=\"147\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"273.16\" y=\"133\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"260.7\" y1=\"138\" x2=\"285.6\" y2=\"138\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"273.16\" y=\"163\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text></svg>",
+   "bildAlt": "Rechnung: 1 4/5 + 2 2/5 = 3 6/5 = 4 1/5. Darunter: 6/5 = 5/5 + 1/5 = 1 1/5."
+  },
+  {
+   "titel": "Zweiter Weg: über unechte Brüche",
+   "text": "Es gibt noch einen zweiten Weg. Er klappt immer.\n\n- Wandle beide gemischten Zahlen in **unechte Brüche** um.\n- Mache die Brüche gleichnamig, wenn die Nenner verschieden sind.\n- Addiere die Zähler.\n- Wandle das Ergebnis zurück in eine gemischte Zahl und kürze vollständig.\n\nSo wandelst du um: Ganze mal Nenner, dann den Zähler dazu. Der Nenner bleibt. Beispiel: 2 3/4 = (2 · 4 + 3)/4 = 11/4.\n\nBeispiel 1: 1 4/5 + 2 2/5 = 9/5 + 12/5 = 21/5. Zurück: 21 : 5 = 4 Rest 1, also 4 1/5. Das ist dasselbe Ergebnis wie beim ersten Weg.\n\nBeispiel 2: 1 1/2 + 1 2/3 = 3/2 + 5/3 = 9/6 + 10/6 = 19/6 = 3 1/6.\n\nVorteil: Du musst kein Ganzes weitergeben. Nachteil: Bei vielen Ganzen werden die Zahlen groß.",
+   "merke": "Beide Wege führen zum selben Ergebnis. Nimm den Weg, mit dem du sicherer rechnest.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 282\" width=\"640\" height=\"282\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"282\" fill=\"#ffffff\"/><text x=\"33.44\" y=\"61\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"59.31999999999999\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"46.9\" y1=\"52\" x2=\"71.8\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"59.31999999999999\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"95.96\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">+</text><text x=\"125.6\" y=\"61\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"151.48\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"139.0\" y1=\"52\" x2=\"163.9\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"151.48\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"36.2\" y=\"147\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"70.84\" y=\"133\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">9</text><line x1=\"58.4\" y1=\"138\" x2=\"83.3\" y2=\"138\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"70.84\" y=\"163\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"107.48\" y=\"147\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">+</text><text x=\"149.56\" y=\"133\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">12</text><line x1=\"129.7\" y1=\"138\" x2=\"169.4\" y2=\"138\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"149.56\" y=\"163\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"36.2\" y=\"233\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"78.28\" y=\"219\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">21</text><line x1=\"58.4\" y1=\"224\" x2=\"98.2\" y2=\"224\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"78.28\" y=\"249\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"122.36\" y=\"233\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"152.0\" y=\"233\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"177.88\" y=\"219\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"165.4\" y1=\"224\" x2=\"190.3\" y2=\"224\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"177.88\" y=\"249\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text></svg>",
+   "bildAlt": "Rechnung über unechte Brüche: 1 4/5 + 2 2/5 = 9/5 + 12/5 = 21/5 = 4 1/5."
+  },
+  {
+   "titel": "Sachaufgaben und Zahlenrätsel",
+   "text": "In Sachaufgaben stehen oft Mengen mit Einheiten: kg, l, km oder h. Wörter wie zusammen, insgesamt oder dazu zeigen dir: Hier wird addiert. Schreibe am Ende einen Antwortsatz mit Einheit.\n\nBeispiel: Lena kauft 1 1/2 kg Kartoffeln und 3/4 kg Möhren. Wie schwer ist alles zusammen? 1 1/2 + 3/4 = 1 2/4 + 3/4 = 1 5/4 = 2 1/4. Antwort: Alles wiegt 2 1/4 kg.\n\nBei einem **Zahlenrätsel** rechnest du rückwärts. Minus wird durch Plus rückgängig gemacht. Plus wird durch Minus rückgängig gemacht.\n\nBeispiel: Ich denke mir eine Zahl. Ich subtrahiere 3/10. Ich erhalte 1 1/10. Als Rechnung: ? − 3/10 = 1 1/10. Rückgängig: ? = 1 1/10 + 3/10 = 1 4/10 = 1 2/5. Probe: 1 4/10 − 3/10 = 1 1/10. Es stimmt.\n\nFehlt ein Teil einer Summe, rechnest du Ganze und Bruchteile getrennt: 1 2/7 + ? = 4 5/7. Ganze: Von 1 bis 4 fehlen 3. Bruchteil: Von 2/7 bis 5/7 fehlen 3/7. Also ist ? = 3 3/7.",
+   "merke": "Minus machst du mit Plus rückgängig. Mache am Ende die Probe.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 240\" width=\"600\" height=\"240\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"600\" height=\"240\" fill=\"#ffffff\"/><rect x=\"75.0\" y=\"98.0\" width=\"110.0\" height=\"44\" rx=\"6\" fill=\"#e3e3e3\" stroke=\"#999\" stroke-width=\"2\"/><text x=\"130\" y=\"128.64\" font-size=\"24\" font-weight=\"bold\" fill=\"#777\" text-anchor=\"middle\">?</text><rect x=\"405.0\" y=\"98.0\" width=\"130.0\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"470\" y=\"128.64\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1 1/10</text><path d=\"M170,90 Q295.0,44 420,90\" fill=\"none\" stroke=\"#3b6ea5\" stroke-width=\"3\"/><polygon points=\"420,90 407.6,91.9 411.8,80.5\" fill=\"#3b6ea5\"/><text x=\"300.0\" y=\"54\" font-size=\"24\" font-weight=\"bold\" fill=\"#3b6ea5\" text-anchor=\"middle\">− 3/10</text><path d=\"M420,150 Q295.0,196 170,150\" fill=\"none\" stroke=\"#e2701a\" stroke-width=\"3\"/><polygon points=\"170,150 182.4,148.1 178.2,159.5\" fill=\"#e2701a\"/><text x=\"300.0\" y=\"212\" font-size=\"24\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">+ 3/10</text></svg>",
+   "bildAlt": "Zahlenrätsel als Pfeilbild: Von der gesuchten Zahl führt ein Pfeil mit minus 3/10 zu 1 1/10. Ein Pfeil zurück mit plus 3/10 führt wieder zur gesuchten Zahl."
+  }
+ ],
+ "aufgaben": [
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gemischte Zahlen addieren",
+   "frage": "Jeder Kreis ist ein Ganzes. Lies die Zahlen in Reihe A und Reihe B ab. Addiere dann.",
+   "text": "A: {{1}} {{1}}/3\nB: {{2}} {{1}}/3\nA + B: {{3}} {{2}}/3",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 414 214\" width=\"414\" height=\"214\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"414\" height=\"214\" fill=\"#ffffff\"/><text x=\"102\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"end\">A</text><path d=\"M160,52 L160.0,12.0 A40,40 0 0 1 194.6,72.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,52 L194.6,72.0 A40,40 0 0 1 125.4,72.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,52 L125.4,72.0 A40,40 0 0 1 160.0,12.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,52 L256.0,12.0 A40,40 0 0 1 290.6,72.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,52 L290.6,72.0 A40,40 0 0 1 221.4,72.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,52 L221.4,72.0 A40,40 0 0 1 256.0,12.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"102\" y=\"161\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"end\">B</text><path d=\"M160,152 L160.0,112.0 A40,40 0 0 1 194.6,172.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,152 L194.6,172.0 A40,40 0 0 1 125.4,172.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,152 L125.4,172.0 A40,40 0 0 1 160.0,112.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,152 L256.0,112.0 A40,40 0 0 1 290.6,172.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,152 L290.6,172.0 A40,40 0 0 1 221.4,172.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,152 L221.4,172.0 A40,40 0 0 1 256.0,112.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M352,152 L352.0,112.0 A40,40 0 0 1 386.6,172.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M352,152 L386.6,172.0 A40,40 0 0 1 317.4,172.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M352,152 L317.4,172.0 A40,40 0 0 1 352.0,112.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Zwei Reihen mit Kreisen. Reihe A ist blau, Reihe B ist orange. Jede Reihe hat ganze Kreise und einen Kreis, von dem nur ein Teil gefärbt ist. Wie viel es ist, siehst du im Bild.",
+   "info": "Reihe A: 1 ganzer Kreis und 1 Drittel, also 1 1/3. Reihe B: 2 ganze Kreise und 1 Drittel, also 2 1/3. Ganze: 1 + 2 = 3. Bruchteile: 1/3 + 1/3 = 2/3. Zusammen: 3 2/3."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Gemischte Zahlen addieren",
+   "frage": "Was ergibt 3 1/5 + 2 3/5?",
+   "info": "Ganze: 3 + 2 = 5. Bruchteile: 1/5 + 3/5 = 4/5. Zusammen: 5 4/5. Bei 5 4/10 wurden die Nenner addiert. Das darf man nicht.",
+   "antworten": [
+    "5 4/5",
+    "5 4/10",
+    "6 4/5",
+    "5 3/25"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gemischte Zahlen addieren",
+   "frage": "Addiere die Ganzen und die Bruchteile. Kürze vollständig.",
+   "text": "a) 2 1/7 + 3 4/7 = {{5}} {{5}}/{{7}}\nb) 1 1/9 + 4 7/9 = {{5}} {{8}}/{{9}}\nc) 6 2/11 + 1 7/11 = {{7}} {{9}}/{{11}}",
+   "info": "a) Ganze: 2 + 3 = 5. Bruchteile: 1/7 + 4/7 = 5/7. Zusammen: 5 5/7. b) Ganze: 1 + 4 = 5. Bruchteile: 1/9 + 7/9 = 8/9. Zusammen: 5 8/9. c) Ganze: 6 + 1 = 7. Bruchteile: 2/11 + 7/11 = 9/11. Zusammen: 7 9/11."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gemischte Zahlen addieren",
+   "frage": "Addiere. Kürze dann den Bruchteil vollständig.",
+   "text": "a) 1 1/8 + 2 5/8 = {{3}} {{6}}/8 = {{3}} {{3}}/{{4}}\nb) 4 7/10 + 1 1/10 = {{5}} {{8}}/10 = {{5}} {{4}}/{{5}}",
+   "tipp": "Die Ganzen bleiben beim Kürzen gleich. Du kürzt nur den Bruchteil.",
+   "info": "a) Ganze: 1 + 2 = 3. Bruchteile: 1/8 + 5/8 = 6/8. Zusammen: 3 6/8. Bruchteil kürzen durch 2: 3 6/8 = 3 3/4. b) Ganze: 4 + 1 = 5. Bruchteile: 7/10 + 1/10 = 8/10. Zusammen: 5 8/10. Bruchteil kürzen durch 2: 5 8/10 = 5 4/5."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gemischte Zahlen addieren",
+   "frage": "Addiere. Schreibe das Ergebnis als gemischte Zahl.",
+   "text": "a) 4 + 2 3/5 = {{6}} {{3}}/{{5}}\nb) 1 5/6 + 3 = {{4}} {{5}}/{{6}}\nc) 7 + 3/8 = {{7}} {{3}}/{{8}}",
+   "info": "Eine natürliche Zahl hat keinen Bruchteil. Du addierst nur die Ganzen, der Bruchteil bleibt: a) 4 + 2 3/5 = 6 3/5; b) 1 5/6 + 3 = 4 5/6; c) 7 + 3/8 = 7 3/8."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gemischte Zahlen addieren",
+   "frage": "Addiere. Haben die Bruchteile verschiedene Nenner, mache sie zuerst gleichnamig. Kürze vollständig.",
+   "text": "a) 2 1/6 + 4/6 = {{2}} {{5}}/{{6}}\nb) 5 2/9 + 1/3 = {{5}} {{5}}/{{9}}\nc) 3 1/12 + 3/4 = {{3}} {{5}}/{{6}}",
+   "tipp": "Ein Bruch hat keine Ganzen. Die Ganzen der gemischten Zahl bleiben also stehen.",
+   "info": "a) Ganze: 2. Bruchteile: 1/6 + 4/6 = 5/6. Zusammen: 2 5/6. b) Bruchteile gleichnamig machen (Hauptnenner 9): 5 2/9 + 1/3 = 5 2/9 + 3/9. Ganze: 5. Bruchteile: 2/9 + 3/9 = 5/9. Zusammen: 5 5/9. c) Bruchteile gleichnamig machen (Hauptnenner 12): 3 1/12 + 3/4 = 3 1/12 + 9/12. Ganze: 3. Bruchteile: 1/12 + 9/12 = 10/12. Zusammen: 3 10/12. Bruchteil kürzen durch 2: 3 10/12 = 3 5/6."
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "A – Gemischte Zahlen addieren",
+   "frage": "Bei 5 3/10 + 2 4/10 rechnet man 5 + 2 = 7 und 3/10 + 4/10 = 7/10. Das Ergebnis ist 7 7/10.",
+   "info": "Richtig. Ganze zu Ganzen, Bruchteil zu Bruchteil. Ganze: 5 + 2 = 7. Bruchteile: 3/10 + 4/10 = 7/10. Zusammen: 7 7/10.",
+   "richtig": true
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gemischte Zahlen addieren",
+   "frage": "Der Hauptnenner der Bruchteile ist 12. Erweitere die Bruchteile. Addiere dann. Kürze vollständig.",
+   "text": "2 1/4 + 1 1/6 = 2 {{3}}/12 + 1 {{2}}/12 = {{3}} {{5}}/{{12}}",
+   "info": "Bruchteile gleichnamig machen (Hauptnenner 12): 2 1/4 + 1 1/6 = 2 3/12 + 1 2/12. Ganze: 2 + 1 = 3. Bruchteile: 3/12 + 2/12 = 5/12. Zusammen: 3 5/12."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gemischte Zahlen addieren",
+   "frage": "Mache die Bruchteile gleichnamig. Addiere dann. Kürze vollständig.",
+   "text": "a) 1 2/5 + 2 1/10 = {{3}} {{1}}/{{2}}\nb) 3 1/6 + 2 2/3 = {{5}} {{5}}/{{6}}",
+   "tipp": "Bei a) passt 5 in 10, bei b) passt 3 in 6.",
+   "info": "a) Bruchteile gleichnamig machen (Hauptnenner 10): 1 2/5 + 2 1/10 = 1 4/10 + 2 1/10. Ganze: 1 + 2 = 3. Bruchteile: 4/10 + 1/10 = 5/10. Zusammen: 3 5/10. Bruchteil kürzen durch 5: 3 5/10 = 3 1/2. b) Bruchteile gleichnamig machen (Hauptnenner 6): 3 1/6 + 2 2/3 = 3 1/6 + 2 4/6. Ganze: 3 + 2 = 5. Bruchteile: 1/6 + 4/6 = 5/6. Zusammen: 5 5/6."
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "A – Gemischte Zahlen addieren",
+   "frage": "Ordne jeder Aufgabe das Ergebnis zu. Die Ergebnisse sind vollständig gekürzt.",
+   "info": "1 1/5 + 2 2/5: Ganze: 1 + 2 = 3. Bruchteile: 1/5 + 2/5 = 3/5. Zusammen: 3 3/5. 2 1/4 + 1/8: Bruchteile gleichnamig machen (Hauptnenner 8): 2 1/4 + 1/8 = 2 2/8 + 1/8. Ganze: 2. Bruchteile: 2/8 + 1/8 = 3/8. Zusammen: 2 3/8. 3 + 1 1/3: Ganze: 3 + 1 = 4. Bruchteil: 1/3. Zusammen: 4 1/3. 1 1/10 + 1 1/2: Bruchteile gleichnamig machen (Hauptnenner 10): 1 1/10 + 1 1/2 = 1 1/10 + 1 5/10. Ganze: 1 + 1 = 2. Bruchteile: 1/10 + 5/10 = 6/10. Zusammen: 2 6/10. Bruchteil kürzen durch 2: 2 6/10 = 2 3/5. 3 3/10 und 2 2/12 passen nicht: Dort wurden die Nenner addiert.",
+   "paare": [
+    [
+     "1 1/5 + 2 2/5",
+     "3 3/5"
+    ],
+    [
+     "2 1/4 + 1/8",
+     "2 3/8"
+    ],
+    [
+     "3 + 1 1/3",
+     "4 1/3"
+    ],
+    [
+     "1 1/10 + 1 1/2",
+     "2 3/5"
+    ]
+   ],
+   "extra": [
+    "3 3/10",
+    "2 2/12"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Übertrag: Der Bruchteil wird größer als 1",
+   "frage": "Der Bruchteil ist größer als 1. Gib ein Ganzes an die Ganzen weiter. Kürze vollständig.",
+   "text": "a) 2 7/5 = {{3}} {{2}}/{{5}}\nb) 4 9/8 = {{5}} {{1}}/{{8}}\nc) 1 8/6 = {{2}} {{1}}/{{3}}",
+   "info": "Im Bruchteil steckt ein Ganzes: a) 7/5 = 1 2/5, also 2 7/5 = 3 2/5; b) 9/8 = 1 1/8, also 4 9/8 = 5 1/8; c) 8/6 = 1 2/6, also 1 8/6 = 2 2/6 = 2 1/3 (gekürzt durch 2)."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Übertrag: Der Bruchteil wird größer als 1",
+   "frage": "Wie schreibt man 3 7/4 richtig als gemischte Zahl?",
+   "info": "7/4 = 4/4 + 3/4 = 1 3/4. Das Ganze gibst du weiter: 3 7/4 = 4 3/4. Bei 3 3/4 wurde das Ganze vergessen.",
+   "antworten": [
+    "4 3/4",
+    "3 3/4",
+    "5 3/4",
+    "4 1/4"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Übertrag: Der Bruchteil wird größer als 1",
+   "frage": "Das Bild zeigt 1 3/4 + 2 3/4. Jeder Kreis ist ein Ganzes. Zähle zuerst die ganzen Kreise. Zähle dann die Viertel in den Kreisen, die nicht ganz gefärbt sind. Kürze vollständig.",
+   "text": "Ganze Kreise: {{3}}\nEinzelne Viertel zusammen: 3/4 + 3/4 = {{6}}/4\nErgebnis: {{4}} {{1}}/{{2}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 414 214\" width=\"414\" height=\"214\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"414\" height=\"214\" fill=\"#ffffff\"/><text x=\"102\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"end\">1 3/4</text><path d=\"M160,52 L160.0,12.0 A40,40 0 0 1 200.0,52.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,52 L200.0,52.0 A40,40 0 0 1 160.0,92.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,52 L160.0,92.0 A40,40 0 0 1 120.0,52.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,52 L120.0,52.0 A40,40 0 0 1 160.0,12.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,52 L256.0,12.0 A40,40 0 0 1 296.0,52.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,52 L296.0,52.0 A40,40 0 0 1 256.0,92.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,52 L256.0,92.0 A40,40 0 0 1 216.0,52.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,52 L216.0,52.0 A40,40 0 0 1 256.0,12.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"102\" y=\"161\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"end\">+ 2 3/4</text><path d=\"M160,152 L160.0,112.0 A40,40 0 0 1 200.0,152.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,152 L200.0,152.0 A40,40 0 0 1 160.0,192.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,152 L160.0,192.0 A40,40 0 0 1 120.0,152.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160,152 L120.0,152.0 A40,40 0 0 1 160.0,112.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,152 L256.0,112.0 A40,40 0 0 1 296.0,152.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,152 L296.0,152.0 A40,40 0 0 1 256.0,192.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,152 L256.0,192.0 A40,40 0 0 1 216.0,152.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M256,152 L216.0,152.0 A40,40 0 0 1 256.0,112.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M352,152 L352.0,112.0 A40,40 0 0 1 392.0,152.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M352,152 L392.0,152.0 A40,40 0 0 1 352.0,192.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M352,152 L352.0,192.0 A40,40 0 0 1 312.0,152.0 Z\" fill=\"#e2701a\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M352,152 L312.0,152.0 A40,40 0 0 1 352.0,112.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Pizzen in Vierteln. Oben 1 3/4 in Blau: ein ganzer Kreis und ein Kreis mit 3 von 4 Stücken. Unten 2 3/4 in Orange: zwei ganze Kreise und ein Kreis mit 3 von 4 Stücken.",
+   "tipp": "Aus 4 Vierteln kannst du einen ganzen Kreis machen.",
+   "info": "Ganze: 1 + 2 = 3. Bruchteile: 3/4 + 3/4 = 6/4. 6/4 ist größer als 1: 6/4 = 1 2/4. Ein Ganzes weitergeben: 3 6/4 = 4 2/4. Bruchteil kürzen durch 2: 4 2/4 = 4 1/2."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Übertrag: Der Bruchteil wird größer als 1",
+   "frage": "Addiere. Ist der Bruchteil 1 oder größer, gib ein Ganzes weiter. Kürze vollständig. Kommt eine natürliche Zahl heraus, schreibe nur diese Zahl.",
+   "text": "a) 2 4/5 + 1 3/5 = {{3}} {{7}}/5 = {{4}} {{2}}/{{5}}\nb) 3 5/6 + 2 5/6 = {{5}} {{10}}/6 = {{6}} {{2}}/{{3}}\nc) 1 7/9 + 4 2/9 = {{5}} {{9}}/9 = {{6}}",
+   "info": "a) Ganze: 2 + 1 = 3. Bruchteile: 4/5 + 3/5 = 7/5. 7/5 ist größer als 1: 7/5 = 1 2/5. Ein Ganzes weitergeben: 3 7/5 = 4 2/5. b) Ganze: 3 + 2 = 5. Bruchteile: 5/6 + 5/6 = 10/6. 10/6 ist größer als 1: 10/6 = 1 4/6. Ein Ganzes weitergeben: 5 10/6 = 6 4/6. Bruchteil kürzen durch 2: 6 4/6 = 6 2/3. c) Ganze: 1 + 4 = 5. Bruchteile: 7/9 + 2/9 = 9/9. 9/9 = 1. Also 5 9/9 = 6."
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "B – Übertrag: Der Bruchteil wird größer als 1",
+   "frage": "Ben rechnet 2 5/8 + 1 6/8 = 3 11/8. So ist das Ergebnis fertig.",
+   "info": "Falsch. Der Bruchteil 11/8 ist größer als 1. Ganze: 2 + 1 = 3. Bruchteile: 5/8 + 6/8 = 11/8. 11/8 ist größer als 1: 11/8 = 1 3/8. Ein Ganzes weitergeben: 3 11/8 = 4 3/8.",
+   "richtig": false
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Übertrag: Der Bruchteil wird größer als 1",
+   "frage": "Der Hauptnenner der Bruchteile ist 12. Rechne Schritt für Schritt. Ist der Bruchteil 1 oder größer, gib ein Ganzes weiter. Kürze vollständig.",
+   "text": "3 1/3 + 1 3/4 = 3 {{4}}/12 + 1 {{9}}/12 = {{4}} {{13}}/12 = {{5}} {{1}}/{{12}}",
+   "info": "Bruchteile gleichnamig machen (Hauptnenner 12): 3 1/3 + 1 3/4 = 3 4/12 + 1 9/12. Ganze: 3 + 1 = 4. Bruchteile: 4/12 + 9/12 = 13/12. 13/12 ist größer als 1: 13/12 = 1 1/12. Ein Ganzes weitergeben: 4 13/12 = 5 1/12."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Übertrag: Der Bruchteil wird größer als 1",
+   "frage": "Addiere. Ist der Bruchteil 1 oder größer, gib ein Ganzes weiter. Kürze vollständig.",
+   "text": "a) 3 3/4 + 2 3/8 = {{6}} {{1}}/{{8}}\nb) 4 7/8 + 1 1/2 = {{6}} {{3}}/{{8}}\nc) 1 3/5 + 2 7/10 = {{4}} {{3}}/{{10}}",
+   "tipp": "Mache zuerst die Bruchteile gleichnamig. Prüfe dann: Ist der Bruchteil größer als 1?",
+   "info": "a) Bruchteile gleichnamig machen (Hauptnenner 8): 3 3/4 + 2 3/8 = 3 6/8 + 2 3/8. Ganze: 3 + 2 = 5. Bruchteile: 6/8 + 3/8 = 9/8. 9/8 ist größer als 1: 9/8 = 1 1/8. Ein Ganzes weitergeben: 5 9/8 = 6 1/8. b) Bruchteile gleichnamig machen (Hauptnenner 8): 4 7/8 + 1 1/2 = 4 7/8 + 1 4/8. Ganze: 4 + 1 = 5. Bruchteile: 7/8 + 4/8 = 11/8. 11/8 ist größer als 1: 11/8 = 1 3/8. Ein Ganzes weitergeben: 5 11/8 = 6 3/8. c) Bruchteile gleichnamig machen (Hauptnenner 10): 1 3/5 + 2 7/10 = 1 6/10 + 2 7/10. Ganze: 1 + 2 = 3. Bruchteile: 6/10 + 7/10 = 13/10. 13/10 ist größer als 1: 13/10 = 1 3/10. Ein Ganzes weitergeben: 3 13/10 = 4 3/10."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Übertrag: Der Bruchteil wird größer als 1",
+   "frage": "Addiere. Ist der Bruchteil 1 oder größer, gib ein Ganzes weiter. Kürze vollständig.",
+   "text": "a) 3 5/8 + 7/8 = {{4}} {{1}}/{{2}}\nb) 2 2/3 + 5/9 = {{3}} {{2}}/{{9}}",
+   "info": "a) Ganze: 3. Bruchteile: 5/8 + 7/8 = 12/8. 12/8 ist größer als 1: 12/8 = 1 4/8. Ein Ganzes weitergeben: 3 12/8 = 4 4/8. Bruchteil kürzen durch 4: 4 4/8 = 4 1/2. b) Bruchteile gleichnamig machen (Hauptnenner 9): 2 2/3 + 5/9 = 2 6/9 + 5/9. Ganze: 2. Bruchteile: 6/9 + 5/9 = 11/9. 11/9 ist größer als 1: 11/9 = 1 2/9. Ein Ganzes weitergeben: 2 11/9 = 3 2/9."
+  },
+  {
+   "typ": "reihenfolge",
+   "abschnitt": "B – Übertrag: Der Bruchteil wird größer als 1",
+   "frage": "Bringe die Schritte für 1 3/4 + 2 4/5 in die richtige Reihenfolge.",
+   "info": "Bruchteile gleichnamig machen (Hauptnenner 20): 1 3/4 + 2 4/5 = 1 15/20 + 2 16/20. Ganze: 1 + 2 = 3. Bruchteile: 15/20 + 16/20 = 31/20. 31/20 ist größer als 1: 31/20 = 1 11/20. Ein Ganzes weitergeben: 3 31/20 = 4 11/20.",
+   "schritte": [
+    "Hauptnenner der Bruchteile finden: 20",
+    "Bruchteile erweitern: 1 15/20 + 2 16/20",
+    "Ganze und Bruchteile addieren: 3 31/20",
+    "Ein Ganzes weitergeben: 4 11/20"
+   ]
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "B – Übertrag: Der Bruchteil wird größer als 1",
+   "frage": "Rechne 5 7/9 + 2 8/9. Wie viele Ganze hat das Ergebnis?",
+   "tipp": "Prüfe, ob die Bruchteile zusammen 1 oder mehr ergeben.",
+   "info": "Ganze: 5 + 2 = 7. Bruchteile: 7/9 + 8/9 = 15/9. 15/9 ist größer als 1: 15/9 = 1 6/9. Ein Ganzes weitergeben: 7 15/9 = 8 6/9. Bruchteil kürzen durch 3: 8 6/9 = 8 2/3.",
+   "richtig": "8"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Zweiter Weg: über unechte Brüche",
+   "frage": "Schreibe als unechten Bruch. Der Nenner bleibt gleich.",
+   "text": "a) 2 3/5 = {{13}}/5\nb) 1 7/8 = {{15}}/8\nc) 3 1/7 = {{22}}/7",
+   "info": "Ganze mal Nenner, dann den Zähler dazu: a) 2 · 5 + 3 = 13, also 13/5; b) 1 · 8 + 7 = 15, also 15/8; c) 3 · 7 + 1 = 22, also 22/7."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Zweiter Weg: über unechte Brüche",
+   "frage": "Rechne über unechte Brüche. Schreibe das Ergebnis am Ende als gemischte Zahl. Kürze vollständig.",
+   "text": "1 2/5 + 2 1/5 = {{7}}/5 + {{11}}/5 = {{18}}/5 = {{3}} {{3}}/{{5}}",
+   "info": "Umwandeln: 1 2/5 = (1 · 5 + 2)/5 = 7/5, 2 1/5 = (2 · 5 + 1)/5 = 11/5. Addieren: 7/5 + 11/5 = 18/5. Zurück: 18 : 5 = 3 Rest 3, also 3 3/5."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Zweiter Weg: über unechte Brüche",
+   "frage": "Rechne über unechte Brüche. Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "1 1/2 + 1 2/5 = {{3}}/2 + {{7}}/5 = {{15}}/10 + {{14}}/10 = {{2}} {{9}}/{{10}}",
+   "tipp": "Erst umwandeln, dann auf den Nenner 10 erweitern.",
+   "info": "Umwandeln: 1 1/2 = (1 · 2 + 1)/2 = 3/2, 1 2/5 = (1 · 5 + 2)/5 = 7/5. Gleichnamig machen (Hauptnenner 10): 3/2 + 7/5 = 15/10 + 14/10. Addieren: 15/10 + 14/10 = 29/10. Zurück: 29 : 10 = 2 Rest 9, also 2 9/10."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Zweiter Weg: über unechte Brüche",
+   "frage": "Sara rechnet 2 1/4 + 1 3/4 über unechte Brüche. Welche Rechnung ist richtig?",
+   "info": "Umwandeln: 2 1/4 = (2 · 4 + 1)/4 = 9/4, 1 3/4 = (1 · 4 + 3)/4 = 7/4. Addieren: 9/4 + 7/4 = 16/4. 16/4 = 4. Ganze und Zähler werden nicht einfach addiert. Und die Nenner werden nie addiert.",
+   "antworten": [
+    "9/4 + 7/4 = 16/4 = 4",
+    "3/4 + 4/4 = 7/4",
+    "9/4 + 7/4 = 16/8 = 2",
+    "8/4 + 7/4 = 15/4"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "C – Zweiter Weg: über unechte Brüche",
+   "frage": "Man kann gemischte Zahlen auf zwei Wegen addieren: Ganze und Bruchteile getrennt oder über unechte Brüche. Beide Wege geben immer dasselbe Ergebnis.",
+   "info": "Richtig. Beide Wege rechnen dieselbe Summe aus, nur auf eine andere Art. Beispiel 2 1/2 + 1 1/2. Getrennt: Ganze 2 + 1 = 3, Bruchteile 1/2 + 1/2 = 1, zusammen 4. Über unechte Brüche: 5/2 + 3/2 = 8/2 = 4.",
+   "richtig": true
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "C – Zweiter Weg: über unechte Brüche",
+   "frage": "Ordne jeder gemischten Zahl den unechten Bruch zu.",
+   "info": "Ganze mal Nenner plus Zähler: 2 1/3 = (2 · 3 + 1)/3 = 7/3; 1 4/5 = (1 · 5 + 4)/5 = 9/5; 3 3/4 = (3 · 4 + 3)/4 = 15/4; 4 1/2 = (4 · 2 + 1)/2 = 9/2.",
+   "paare": [
+    [
+     "2 1/3",
+     "7/3"
+    ],
+    [
+     "1 4/5",
+     "9/5"
+    ],
+    [
+     "3 3/4",
+     "15/4"
+    ],
+    [
+     "4 1/2",
+     "9/2"
+    ]
+   ],
+   "extra": [
+    "13/4",
+    "7/5"
+   ]
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "C – Zweiter Weg: über unechte Brüche",
+   "frage": "Aufgabe: 12 3/4 + 15 3/4. Warum ist hier der Weg mit Ganzen und Bruchteilen getrennt einfacher? Rechne.",
+   "punkte": 3,
+   "muster": "Die Ganzen sind groß. Darum werden die unechten Brüche groß: 12 3/4 = 51/4 und 15 3/4 = 63/4. Getrennt geht es leicht: 12 + 15 = 27 und 3/4 + 3/4 = 6/4 = 1 1/2. Ergebnis: 27 + 1 1/2 = 28 1/2.",
+   "kriterien": [
+    "Begründung: Die Ganzen sind groß. Darum werden die unechten Brüche groß (51/4 und 63/4).",
+    "Getrennt gerechnet: 12 + 15 = 27 und 3/4 + 3/4 = 1 1/2.",
+    "Richtiges Ergebnis: 28 1/2."
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Zweiter Weg: über unechte Brüche",
+   "frage": "Rechne über unechte Brüche. Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "2 2/3 + 1 5/6 = {{8}}/3 + {{11}}/6 = {{16}}/6 + 11/6 = {{4}} {{1}}/{{2}}",
+   "tipp": "Am Ende kannst du kürzen.",
+   "info": "Umwandeln: 2 2/3 = (2 · 3 + 2)/3 = 8/3, 1 5/6 = (1 · 6 + 5)/6 = 11/6. Gleichnamig machen (Hauptnenner 6): 8/3 + 11/6 = 16/6 + 11/6. Addieren: 16/6 + 11/6 = 27/6. Kürzen durch 3: 27/6 = 9/2. Zurück: 9 : 2 = 4 Rest 1, also 4 1/2."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "Ben kauft 2 1/4 kg Äpfel und 1 3/8 kg Birnen. Wie schwer ist das Obst zusammen? Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "Das Obst wiegt {{3}} {{5}}/{{8}} kg.",
+   "info": "Zusammen heißt: addieren. Bruchteile gleichnamig machen (Hauptnenner 8): 2 1/4 + 1 3/8 = 2 2/8 + 1 3/8. Ganze: 2 + 1 = 3. Bruchteile: 2/8 + 3/8 = 5/8. Zusammen: 3 5/8. Das Obst wiegt 3 5/8 kg."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "In einer Kanne sind 1 3/4 l Saft. Anna gießt 7/8 l dazu. Wie viel Saft ist jetzt in der Kanne? Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "In der Kanne sind {{2}} {{5}}/{{8}} l Saft.",
+   "info": "Dazu heißt: addieren. Bruchteile gleichnamig machen (Hauptnenner 8): 1 3/4 + 7/8 = 1 6/8 + 7/8. Ganze: 1. Bruchteile: 6/8 + 7/8 = 13/8. 13/8 ist größer als 1: 13/8 = 1 5/8. Ein Ganzes weitergeben: 1 13/8 = 2 5/8."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "Jonas lernt am Samstag 1 1/4 h und am Sonntag 1 1/2 h. Wie lange lernt er insgesamt? Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "Jonas lernt {{2}} {{3}}/{{4}} h.",
+   "info": "Insgesamt heißt: addieren. Bruchteile gleichnamig machen (Hauptnenner 4): 1 1/4 + 1 1/2 = 1 1/4 + 1 2/4. Ganze: 1 + 1 = 2. Bruchteile: 1/4 + 2/4 = 3/4. Zusammen: 2 3/4. Jonas lernt 2 3/4 Stunden."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "Ein Wanderweg hat drei Teile: 2 1/2 km, 1 3/4 km und 3 1/4 km. Wie lang ist der ganze Weg? Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "Der Weg ist {{7}} {{1}}/{{2}} km lang.",
+   "tipp": "Addiere zuerst alle Ganzen, dann alle Bruchteile.",
+   "info": "Bruchteile gleichnamig machen (Hauptnenner 4): 2 1/2 + 1 3/4 + 3 1/4 = 2 2/4 + 1 3/4 + 3 1/4. Ganze: 2 + 1 + 3 = 6. Bruchteile: 2/4 + 3/4 + 1/4 = 6/4. 6/4 ist größer als 1: 6/4 = 1 2/4. Ein Ganzes weitergeben: 6 6/4 = 7 2/4. Bruchteil kürzen durch 2: 7 2/4 = 7 1/2."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "Ich denke mir eine Zahl. Ich subtrahiere 3/7. Ich erhalte 1/7. Welche Zahl habe ich gedacht? Kürze vollständig.",
+   "text": "Die Zahl ist {{4}}/{{7}}.",
+   "info": "Als Rechnung: ? − 3/7 = 1/7. Minus machst du mit Plus rückgängig: ? = 1/7 + 3/7 = 4/7. Probe: 4/7 − 3/7 = 1/7."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "Mache die Rechnung rückgängig. Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl. Ist es eine natürliche Zahl, schreibe nur diese Zahl.",
+   "text": "a) ? − 2/11 = 6/11, also ? = {{8}}/{{11}}\nb) ? − 3/4 = 1 1/4, also ? = {{2}}\nc) ? − 3/8 = 2 1/2, also ? = {{2}} {{7}}/{{8}}",
+   "tipp": "Minus machst du mit Plus rückgängig.",
+   "info": "Rechne das Ergebnis plus die abgezogene Zahl: a) ? = 6/11 + 2/11 = 8/11; b) ? = 1 1/4 + 3/4 = 2; c) ? = 2 1/2 + 3/8 = 2 7/8."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "Wie findest du die gesuchte Zahl bei ? − 5/8 = 1 1/8?",
+   "info": "Minus wird durch Plus rückgängig gemacht: ? = 1 1/8 + 5/8. Ganze: 1. Bruchteile: 1/8 + 5/8 = 6/8. Zusammen: 1 6/8. Bruchteil kürzen durch 2: 1 6/8 = 1 3/4. Probe: 1 6/8 − 5/8 = 1 1/8.",
+   "antworten": [
+    "? = 1 1/8 + 5/8",
+    "? = 1 1/8 − 5/8",
+    "? = 5/8 − 1 1/8"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "Welche Zahl fehlt? Rechne Ganze und Bruchteile getrennt.",
+   "text": "a) 2 1/5 + {{1}} {{3}}/5 = 3 4/5\nb) {{3}} 1/6 + 2 4/6 = 5 5/6\nc) 1 3/8 + {{2}} = 3 3/8",
+   "tipp": "Frage dich: Wie viele Ganze fehlen noch? Wie viele Teile fehlen noch?",
+   "info": "a) Ganze: Von 2 bis 3 fehlt 1. Bruchteil: Von 1/5 bis 4/5 fehlen 3/5. Also 1 3/5. b) Bruchteile: 1/6 + 4/6 = 5/6, das passt. Ganze: 3 + 2 = 5. Also 3 1/6. c) Die Bruchteile sind gleich. Von 1 bis 3 fehlen 2 Ganze."
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "Emma braucht für einen Kuchen 1 5/6 Tassen Mehl. Für Kekse braucht sie 2 1/4 Tassen Mehl. Sie hat 4 Tassen Mehl. Das reicht für beides.",
+   "info": "Falsch. Bruchteile gleichnamig machen (Hauptnenner 12): 1 5/6 + 2 1/4 = 1 10/12 + 2 3/12. Ganze: 1 + 2 = 3. Bruchteile: 10/12 + 3/12 = 13/12. 13/12 ist größer als 1: 13/12 = 1 1/12. Ein Ganzes weitergeben: 3 13/12 = 4 1/12. Emma braucht 4 1/12 Tassen. Das ist mehr als 4.",
+   "richtig": false
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "D – Sachaufgaben und Zahlenrätsel",
+   "frage": "Finn soll ? − 2/5 = 1 1/5 lösen. Er rechnet: ? = 1 1/5 − 2/5 = 4/5. Hat Finn recht? Begründe.",
+   "punkte": 2,
+   "muster": "Nein. Minus macht man mit Plus rückgängig. Richtig ist: ? = 1 1/5 + 2/5 = 1 3/5. Probe: 1 3/5 − 2/5 = 1 1/5. Bei Finns Zahl stimmt die Probe nicht: 4/5 − 2/5 = 2/5, nicht 1 1/5.",
+   "kriterien": [
+    "Antwort: Nein. Finn hätte addieren müssen (Minus wird durch Plus rückgängig gemacht).",
+    "Richtiges Ergebnis: 1 3/5, am besten mit Probe."
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Berechne. Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "a) 3 2/7 + 1 3/7 = {{4}} {{5}}/{{7}}\nb) 2 5/12 + 1 11/12 = {{4}} {{1}}/{{3}}\nc) 6 + 2 7/10 = {{8}} {{7}}/{{10}}",
+   "info": "a) Ganze: 3 + 1 = 4. Bruchteile: 2/7 + 3/7 = 5/7. Zusammen: 4 5/7. b) Ganze: 2 + 1 = 3. Bruchteile: 5/12 + 11/12 = 16/12. 16/12 ist größer als 1: 16/12 = 1 4/12. Ein Ganzes weitergeben: 3 16/12 = 4 4/12. Bruchteil kürzen durch 4: 4 4/12 = 4 1/3. c) Ganze: 6 + 2 = 8. Bruchteil: 7/10. Zusammen: 8 7/10.",
+   "lesen": [
+    "Gemischte Zahlen addieren",
+    "Wenn der Bruchteil größer als 1 wird"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Berechne. Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "a) 1 3/4 + 2 1/5 = {{3}} {{19}}/{{20}}\nb) 4 3/8 + 2 5/6 = {{7}} {{5}}/{{24}}\nc) 1 3/10 + 2 1/6 = {{3}} {{7}}/{{15}}",
+   "tipp": "Die Hauptnenner der Bruchteile sind a) 20, b) 24 und c) 30.",
+   "info": "a) Bruchteile gleichnamig machen (Hauptnenner 20): 1 3/4 + 2 1/5 = 1 15/20 + 2 4/20. Ganze: 1 + 2 = 3. Bruchteile: 15/20 + 4/20 = 19/20. Zusammen: 3 19/20. b) Bruchteile gleichnamig machen (Hauptnenner 24): 4 3/8 + 2 5/6 = 4 9/24 + 2 20/24. Ganze: 4 + 2 = 6. Bruchteile: 9/24 + 20/24 = 29/24. 29/24 ist größer als 1: 29/24 = 1 5/24. Ein Ganzes weitergeben: 6 29/24 = 7 5/24. c) Bruchteile gleichnamig machen (Hauptnenner 30): 1 3/10 + 2 1/6 = 1 9/30 + 2 5/30. Ganze: 1 + 2 = 3. Bruchteile: 9/30 + 5/30 = 14/30. Zusammen: 3 14/30. Bruchteil kürzen durch 2: 3 14/30 = 3 7/15.",
+   "lesen": [
+    "Gemischte Zahlen addieren",
+    "Wenn der Bruchteil größer als 1 wird"
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Was ergibt 1 7/8 + 2 1/4?",
+   "info": "Bruchteile gleichnamig machen (Hauptnenner 8): 1 7/8 + 2 1/4 = 1 7/8 + 2 2/8. Ganze: 1 + 2 = 3. Bruchteile: 7/8 + 2/8 = 9/8. 9/8 ist größer als 1: 9/8 = 1 1/8. Ein Ganzes weitergeben: 3 9/8 = 4 1/8. Bei 3 1/8 wurde das Ganze vergessen. Bei 3 8/12 wurden die Nenner addiert.",
+   "antworten": [
+    "4 1/8",
+    "3 1/8",
+    "3 8/12",
+    "4 3/8"
+   ],
+   "richtig": 0,
+   "lesen": "Wenn der Bruchteil größer als 1 wird"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Leonie gießt Blumen. Im Garten braucht sie 2 1/2 l Wasser. Auf dem Balkon braucht sie 1 3/5 l. Wie viel Wasser braucht sie insgesamt? Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "Leonie braucht {{4}} {{1}}/{{10}} l Wasser.",
+   "info": "Bruchteile gleichnamig machen (Hauptnenner 10): 2 1/2 + 1 3/5 = 2 5/10 + 1 6/10. Ganze: 2 + 1 = 3. Bruchteile: 5/10 + 6/10 = 11/10. 11/10 ist größer als 1: 11/10 = 1 1/10. Ein Ganzes weitergeben: 3 11/10 = 4 1/10.",
+   "lesen": "Sachaufgaben und Zahlenrätsel"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Rechne über unechte Brüche. Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "1 1/2 + 2 1/8 = {{3}}/2 + {{17}}/8 = {{12}}/8 + {{17}}/8 = {{3}} {{5}}/{{8}}",
+   "info": "Umwandeln: 1 1/2 = (1 · 2 + 1)/2 = 3/2, 2 1/8 = (2 · 8 + 1)/8 = 17/8. Gleichnamig machen (Hauptnenner 8): 3/2 + 17/8 = 12/8 + 17/8. Addieren: 12/8 + 17/8 = 29/8. Zurück: 29 : 8 = 3 Rest 5, also 3 5/8.",
+   "lesen": "Zweiter Weg: über unechte Brüche"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Ich denke mir eine Zahl. Ich subtrahiere 1 3/5. Ich erhalte 2 3/10. Wie heißt meine Zahl? Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "Meine Zahl ist {{3}} {{9}}/{{10}}.",
+   "info": "? − 1 3/5 = 2 3/10. Rückgängig mit Plus: ? = 2 3/10 + 1 3/5. Bruchteile gleichnamig machen (Hauptnenner 10): 2 3/10 + 1 3/5 = 2 3/10 + 1 6/10. Ganze: 2 + 1 = 3. Bruchteile: 3/10 + 6/10 = 9/10. Zusammen: 3 9/10. Probe: 3 9/10 − 1 6/10 = 2 3/10.",
+   "lesen": "Sachaufgaben und Zahlenrätsel"
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "2 5/7 + 3 4/7 = 6 2/7",
+   "info": "Richtig. Ganze: 2 + 3 = 5. Bruchteile: 5/7 + 4/7 = 9/7. 9/7 ist größer als 1: 9/7 = 1 2/7. Ein Ganzes weitergeben: 5 9/7 = 6 2/7.",
+   "richtig": true,
+   "lesen": "Wenn der Bruchteil größer als 1 wird"
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Sara rechnet: 1 4/5 + 2 2/3 = 3 6/8. Finde den Fehler. Rechne dann richtig.",
+   "punkte": 3,
+   "muster": "Sara hat bei den Bruchteilen die Zähler und die Nenner addiert: 4 + 2 = 6 und 5 + 3 = 8. Das ist falsch. Richtig: Bruchteile gleichnamig machen mit dem Hauptnenner 15. 1 4/5 = 1 12/15 und 2 2/3 = 2 10/15. Dann 3 22/15. Weil 22/15 = 1 7/15 ist, gibt man ein Ganzes weiter: 4 7/15.",
+   "kriterien": [
+    "Fehler erkannt: Sara hat die Nenner addiert.",
+    "Gleichnamig gemacht: 1 12/15 + 2 10/15.",
+    "Übertrag richtig, Ergebnis 4 7/15."
+   ],
+   "lesen": [
+    "Gemischte Zahlen addieren",
+    "Wenn der Bruchteil größer als 1 wird"
+   ]
+  },
+  {
+   "typ": "reihenfolge",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Rechne jede Summe aus. Ordne dann vom kleinsten zum größten Ergebnis.",
+   "tipp": "Schreibe dir jedes Ergebnis auf, bevor du ordnest.",
+   "info": "Die Ergebnisse: 1 1/3 + 1 1/3 = 2 2/3; 2 1/4 + 3/4 = 3; 1 3/5 + 1 3/5 = 3 1/5; 2 3/4 + 3/4 = 3 1/2.",
+   "schritte": [
+    "1 1/3 + 1 1/3",
+    "2 1/4 + 3/4",
+    "1 3/5 + 1 3/5",
+    "2 3/4 + 3/4"
+   ],
+   "lesen": [
+    "Gemischte Zahlen addieren",
+    "Wenn der Bruchteil größer als 1 wird"
+   ]
+  }
+ ],
+ "nachlesen": {
+  "A – Gemischte Zahlen addieren": "Gemischte Zahlen addieren",
+  "B – Übertrag: Der Bruchteil wird größer als 1": "Wenn der Bruchteil größer als 1 wird",
+  "C – Zweiter Weg: über unechte Brüche": "Zweiter Weg: über unechte Brüche",
+  "D – Sachaufgaben und Zahlenrätsel": "Sachaufgaben und Zahlenrätsel",
+  "E – Klassenarbeits-Mix": [
+   "Gemischte Zahlen addieren",
+   "Wenn der Bruchteil größer als 1 wird",
+   "Zweiter Weg: über unechte Brüche",
+   "Sachaufgaben und Zahlenrätsel"
+  ]
+ },
+ "termin": "2026-12-15",
+ "reihenfolge": 10,
+ "gruppe": "Mathearbeit 15.12.2026",
+ "dauerhaft": false,
+ "probe": false,
+ "karte": {
+  "titel": "Gemischte-Zahlen-Held",
+  "motiv": "🧮",
+  "text": "Ganze plus Ganze, Bruch plus Bruch. Wird der Bruch größer als 1, wandert ein Ganzes hinüber."
+ }
+}

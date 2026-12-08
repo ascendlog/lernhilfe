@@ -1,0 +1,633 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": [
+  "joel",
+  "dario",
+  "lio",
+  "luca"
+ ],
+ "id": "mathe-3a-erweitern",
+ "titel": "Mathe Teil 3a: Brüche erweitern",
+ "fach": "Mathe",
+ "klasse": "6",
+ "beschreibung": "Brüche erweitern: mit einer vorgegebenen Zahl, auf einen bestimmten Nenner (auch 10, 100 und 1000) und mit fehlenden Zahlen. Dazu gemischte Zahlen erweitern und typische Fehler finden.",
+ "hinweis": "Brüche tippst du in zwei Felder: erst den Zähler, dann den Nenner. Gemischte Zahlen tippst du in drei Felder: Ganze, Zähler, Nenner. Alle Aufgaben und Namen sind selbst ausgedacht. Rechnet ihr im Heft einen anderen Weg, gilt der Weg aus dem Heft.",
+ "lernblatt": [
+  {
+   "titel": "Erweitern: Zähler und Nenner mal dieselbe Zahl",
+   "text": "Ein Bruch hat einen **Zähler** (oben) und einen **Nenner** (unten). Dazwischen steht der **Bruchstrich**. 3/5 liest man „drei Fünftel“.\n\n**Erweitern** heißt: Du nimmst **Zähler und Nenner mal dieselbe Zahl**. Diese Zahl heißt **Erweiterungszahl**.\n\nBeispiel: Erweitere 3/5 mit 3. Rechne 3 · 3 = 9 und 5 · 3 = 15. Also ist 3/5 = 9/15.\n\nWas passiert dabei? Jedes Fünftel wird in 3 kleinere Stücke geteilt. Aus 5 Stücken werden 15 Stücke. Aus 3 gefärbten Stücken werden 9. Die Stücke sind kleiner, aber es sind mehr. Die gefärbte Fläche bleibt gleich groß. Darum hat der neue Bruch **denselben Wert**.\n\nBrüche mit demselben Wert heißen **gleichwertig**: 3/5 = 6/10 = 9/15. Das zeigt das Bild.\n\nDu darfst mit jeder natürlichen Zahl ab 2 erweitern. Mit 0 geht es nicht, denn der Nenner darf nie 0 sein.",
+   "merke": "Erweitern heißt: Zähler und Nenner mit derselben Zahl malnehmen, dann bleibt der Wert gleich.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 234\" width=\"640\" height=\"234\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"234\" fill=\"#ffffff\"/><rect x=\"100.0\" y=\"20\" width=\"104.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"204.0\" y=\"20\" width=\"104.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"308.0\" y=\"20\" width=\"104.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"412.0\" y=\"20\" width=\"104.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"516.0\" y=\"20\" width=\"104.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"33.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"36.2\" y1=\"38.0\" x2=\"59.8\" y2=\"38.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"48\" y=\"61.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"100.0\" y=\"90\" width=\"52.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"152.0\" y=\"90\" width=\"52.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"204.0\" y=\"90\" width=\"52.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"256.0\" y=\"90\" width=\"52.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"308.0\" y=\"90\" width=\"52.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"90\" width=\"52.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"412.0\" y=\"90\" width=\"52.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"464.0\" y=\"90\" width=\"52.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"516.0\" y=\"90\" width=\"52.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"568.0\" y=\"90\" width=\"52.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"103.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">6</text><line x1=\"29.4\" y1=\"108.0\" x2=\"66.6\" y2=\"108.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"48\" y=\"131.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">10</text><rect x=\"100.0\" y=\"160\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"134.7\" y=\"160\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"169.3\" y=\"160\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"204.0\" y=\"160\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"238.7\" y=\"160\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"273.3\" y=\"160\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"308.0\" y=\"160\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"342.7\" y=\"160\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"377.3\" y=\"160\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"412.0\" y=\"160\" width=\"34.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"446.7\" y=\"160\" width=\"34.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"481.3\" y=\"160\" width=\"34.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"516.0\" y=\"160\" width=\"34.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"550.7\" y=\"160\" width=\"34.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"585.3\" y=\"160\" width=\"34.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"173.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">9</text><line x1=\"29.4\" y1=\"178.0\" x2=\"66.6\" y2=\"178.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"48\" y=\"201.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">15</text></svg>",
+   "bildAlt": "Drei gleich lange Streifen: 3/5, 6/10 und 9/15. Bei allen ist gleich viel gefärbt, nur die Stücke sind verschieden groß."
+  },
+  {
+   "titel": "Fehlende Zahlen beim Erweitern ergänzen",
+   "text": "Manchmal fehlt eine Zahl, zum Beispiel bei 4/7 = ?/35. So gehst du vor:\n\n- Schau, welche Zahlen du schon kennst. Hier sind es die Nenner 7 und 35.\n- Finde die Erweiterungszahl: 35 : 7 = 5.\n- Nimm den Zähler mit derselben Zahl mal: 4 · 5 = 20.\n\nErgebnis: 4/7 = 20/35.\n\nFehlt der Nenner, geht es genauso. Beispiel: 5/6 = 30/?. Jetzt kennst du die beiden Zähler. 30 : 5 = 6. Also ist der Nenner 6 · 6 = 36. Ergebnis: 5/6 = 30/36.\n\nFragt die Aufgabe nach der **Erweiterungszahl**, teilst du den neuen Nenner durch den alten Nenner. Du kannst auch den neuen Zähler durch den alten Zähler teilen. Beides gibt dieselbe Zahl.\n\nProbe: Teile den neuen Zähler und den neuen Nenner durch die Erweiterungszahl. Kommst du beim alten Bruch an, stimmt es.",
+   "merke": "Erst die Erweiterungszahl finden, dann die fehlende Zahl mit ihr ausrechnen.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 232\" width=\"600\" height=\"232\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"600\" height=\"232\" fill=\"#ffffff\"/><text x=\"170\" y=\"103\" font-size=\"34\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"154.5\" y1=\"108\" x2=\"185.5\" y2=\"108\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"170\" y=\"143\" font-size=\"34\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">7</text><text x=\"300.0\" y=\"120\" font-size=\"40\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"430\" y=\"103\" font-size=\"34\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">20</text><line x1=\"403.9\" y1=\"108\" x2=\"456.1\" y2=\"108\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"430\" y=\"143\" font-size=\"34\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">35</text><path d=\"M226,62 Q300.0,26 374,62\" fill=\"none\" stroke=\"#e2701a\" stroke-width=\"3\"/><polygon points=\"374,62 361.5,62.6 366.8,51.7\" fill=\"#e2701a\"/><path d=\"M226,160 Q300.0,196 374,160\" fill=\"none\" stroke=\"#e2701a\" stroke-width=\"3\"/><polygon points=\"374,160 366.8,170.3 361.5,159.4\" fill=\"#e2701a\"/><text x=\"300.0\" y=\"32\" font-size=\"28\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">· 5</text><text x=\"300.0\" y=\"212\" font-size=\"28\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">· 5</text></svg>",
+   "bildAlt": "4/7 wird mit 5 erweitert: Zähler und Nenner mal 5. Ergebnis 20/35."
+  },
+  {
+   "titel": "Auf einen bestimmten Nenner erweitern",
+   "text": "Oft ist der neue Nenner vorgegeben. Dann fragst du: Wie oft passt der alte Nenner in den neuen Nenner?\n\nBeispiel: Erweitere 3/4 auf den Nenner 100. Rechne 100 : 4 = 25. Du erweiterst also mit 25: 3 · 25 = 75. Ergebnis: 3/4 = 75/100.\n\nWichtig sind die **Stufenzahlen** 10, 100 und 1000. Beispiele: 1/2 = 5/10, 7/20 = 35/100 und 3/8 = 375/1000.\n\nDas klappt nicht bei jedem Bruch. Der Nenner muss genau in die Stufenzahl hineinpassen. So prüfst du es: Zerlege den Nenner in eine Malaufgabe mit möglichst kleinen Zahlen. Kommen nur 2 und 5 vor, gibt es eine passende Stufenzahl (40 = 2 · 2 · 2 · 5, passt in 1000). Kommt eine andere Zahl vor, zum Beispiel 3 oder 7, klappt es nie (12 = 2 · 2 · 3). Darum kann man 1/3 nicht auf 10, 100 oder 1000 erweitern. Das gilt für Brüche, die vollständig gekürzt sind.\n\nAuch der neue **Zähler** kann vorgegeben sein. Beispiel: 2/9 = 10/?. Rechne 10 : 2 = 5. Dann ist der Nenner 9 · 5 = 45.",
+   "merke": "Neuer Nenner geteilt durch alten Nenner ergibt die Erweiterungszahl.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 232\" width=\"600\" height=\"232\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"600\" height=\"232\" fill=\"#ffffff\"/><text x=\"170\" y=\"103\" font-size=\"34\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"154.5\" y1=\"108\" x2=\"185.5\" y2=\"108\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"170\" y=\"143\" font-size=\"34\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"300.0\" y=\"120\" font-size=\"40\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"430\" y=\"103\" font-size=\"34\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">75</text><line x1=\"393.4\" y1=\"108\" x2=\"466.6\" y2=\"108\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"430\" y=\"143\" font-size=\"34\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">100</text><path d=\"M226,62 Q300.0,26 374,62\" fill=\"none\" stroke=\"#e2701a\" stroke-width=\"3\"/><polygon points=\"374,62 361.5,62.6 366.8,51.7\" fill=\"#e2701a\"/><path d=\"M226,160 Q300.0,196 374,160\" fill=\"none\" stroke=\"#e2701a\" stroke-width=\"3\"/><polygon points=\"374,160 366.8,170.3 361.5,159.4\" fill=\"#e2701a\"/><text x=\"300.0\" y=\"32\" font-size=\"28\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">· 25</text><text x=\"300.0\" y=\"212\" font-size=\"28\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">· 25</text></svg>",
+   "bildAlt": "3/4 wird mit 25 erweitert: Zähler und Nenner mal 25. Ergebnis 75/100."
+  },
+  {
+   "titel": "Gemischte Zahlen erweitern",
+   "text": "Eine **gemischte Zahl** besteht aus Ganzen und einem Bruch. 2 3/4 liest man „zwei drei Viertel“ und meint 2 + 3/4.\n\nBeim Erweitern einer gemischten Zahl bleiben die **Ganzen gleich**. Nur der **Bruchteil** wird erweitert.\n\nBeispiel: Erweitere 1 2/3 mit 5. Die 1 bleibt stehen. Aus 2/3 wird 10/15. Ergebnis: 1 2/3 = 1 10/15.\n\nWarum bleiben die Ganzen? Ein Ganzes bleibt ein Ganzes, auch wenn du es in kleinere Stücke schneidest. Im Bild ist jedes Ganze erst in 3 und dann in 15 Stücke geteilt. Gefärbt ist beide Male gleich viel.\n\nAuf einen bestimmten Nenner geht es genauso. Beispiel: 3 1/4 auf den Nenner 20. 20 : 4 = 5, also 1 · 5 = 5. Ergebnis: 3 1/4 = 3 5/20.\n\nAchtung: Nimm die Ganzen nicht mal! 1 2/3 mit 5 ist nicht 5 10/15. Das wäre viel zu viel.",
+   "merke": "Bei gemischten Zahlen erweiterst du nur den Bruchteil, die Ganzen bleiben stehen.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 632 194\" width=\"632\" height=\"194\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"632\" height=\"194\" fill=\"#ffffff\"/><path d=\"M78,74 L78.0,14.0 A60,60 0 0 1 130.0,104.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M78,74 L130.0,104.0 A60,60 0 0 1 26.0,104.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M78,74 L26.0,104.0 A60,60 0 0 1 78.0,14.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M214,74 L214.0,14.0 A60,60 0 0 1 266.0,104.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M214,74 L266.0,104.0 A60,60 0 0 1 162.0,104.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M214,74 L162.0,104.0 A60,60 0 0 1 214.0,14.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"146.0\" y=\"178\" font-size=\"26\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1 2/3</text><text x=\"316\" y=\"89\" font-size=\"46\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><path d=\"M418,74 L418.0,14.0 A60,60 0 0 1 442.4,19.2 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M418,74 L442.4,19.2 A60,60 0 0 1 462.6,33.9 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M418,74 L462.6,33.9 A60,60 0 0 1 475.1,55.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M418,74 L475.1,55.5 A60,60 0 0 1 477.7,80.3 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M418,74 L477.7,80.3 A60,60 0 0 1 470.0,104.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M418,74 L470.0,104.0 A60,60 0 0 1 453.3,122.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M418,74 L453.3,122.5 A60,60 0 0 1 430.5,132.7 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M418,74 L430.5,132.7 A60,60 0 0 1 405.5,132.7 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M418,74 L405.5,132.7 A60,60 0 0 1 382.7,122.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M418,74 L382.7,122.5 A60,60 0 0 1 366.0,104.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M418,74 L366.0,104.0 A60,60 0 0 1 358.3,80.3 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M418,74 L358.3,80.3 A60,60 0 0 1 360.9,55.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M418,74 L360.9,55.5 A60,60 0 0 1 373.4,33.9 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M418,74 L373.4,33.9 A60,60 0 0 1 393.6,19.2 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M418,74 L393.6,19.2 A60,60 0 0 1 418.0,14.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M554,74 L554.0,14.0 A60,60 0 0 1 578.4,19.2 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M554,74 L578.4,19.2 A60,60 0 0 1 598.6,33.9 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M554,74 L598.6,33.9 A60,60 0 0 1 611.1,55.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M554,74 L611.1,55.5 A60,60 0 0 1 613.7,80.3 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M554,74 L613.7,80.3 A60,60 0 0 1 606.0,104.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M554,74 L606.0,104.0 A60,60 0 0 1 589.3,122.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M554,74 L589.3,122.5 A60,60 0 0 1 566.5,132.7 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M554,74 L566.5,132.7 A60,60 0 0 1 541.5,132.7 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M554,74 L541.5,132.7 A60,60 0 0 1 518.7,122.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M554,74 L518.7,122.5 A60,60 0 0 1 502.0,104.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M554,74 L502.0,104.0 A60,60 0 0 1 494.3,80.3 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M554,74 L494.3,80.3 A60,60 0 0 1 496.9,55.5 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M554,74 L496.9,55.5 A60,60 0 0 1 509.4,33.9 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M554,74 L509.4,33.9 A60,60 0 0 1 529.6,19.2 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M554,74 L529.6,19.2 A60,60 0 0 1 554.0,14.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"486.0\" y=\"178\" font-size=\"26\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1 10/15</text></svg>",
+   "bildAlt": "Links 1 2/3: ein ganzer Kreis in 3 Stücken und ein Kreis mit 2 von 3 Stücken gefärbt. Rechts 1 10/15: ein ganzer Kreis in 15 Stücken und ein Kreis mit 10 von 15 Stücken gefärbt. Beide Seiten zeigen gleich viel."
+  },
+  {
+   "titel": "Typische Fehler beim Erweitern",
+   "text": "Diese Fehler passieren beim Erweitern oft. Wenn du sie kennst, kannst du sie vermeiden.\n\n- Nur den Nenner malnehmen: 2/7 mit 3 ist nicht 2/21. Richtig ist 6/21.\n- Plus statt mal: 2/7 mit 3 ist nicht 5/10. Erweitern heißt immer malnehmen.\n- Die Ganzen mit malnehmen: 2 1/4 mit 2 ist nicht 4 2/8. Richtig ist 2 2/8.\n- Falsche Erweiterungszahl: Bei 3/8 = ?/40 ist die Erweiterungszahl 40 : 8 = 5. Sie ist nicht 40 − 8 = 32.\n- Denken, der Bruch wird größer: 6/21 sieht größer aus als 2/7. Beide haben aber denselben Wert.\n\nMache am Ende die Probe. Teile den neuen Zähler und den neuen Nenner durch die Erweiterungszahl. Dann musst du wieder beim alten Bruch sein.",
+   "merke": "Erweitern heißt immer: Zähler mal und Nenner mal, beide mit derselben Zahl."
+  }
+ ],
+ "aufgaben": [
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Erweitern verstehen",
+   "frage": "Ergänze die Fachwörter. Ziehe die Wörter in die Lücken.",
+   "text": "Die Zahl über dem Bruchstrich heißt {{Zähler}}.\nDie Zahl unter dem Bruchstrich heißt {{Nenner}}.\nBeim {{Erweitern}} nimmst du beide Zahlen mal dieselbe Zahl.\nDiese Zahl heißt {{Erweiterungszahl}}.\nDer Wert des Bruchs {{bleibt gleich}}.",
+   "info": "Der Zähler steht oben, der Nenner unten. Erweitern heißt: Zähler und Nenner mal dieselbe Zahl. Diese Zahl ist die Erweiterungszahl. Der Bruch sieht anders aus, sein Wert bleibt aber gleich.",
+   "wortbank": [
+    "Zähler",
+    "Nenner",
+    "Erweitern",
+    "Erweiterungszahl",
+    "bleibt gleich",
+    "Kürzen",
+    "Kürzungszahl",
+    "wird größer"
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Erweitern verstehen",
+   "frage": "Du erweiterst 5/7 mit 3. Welcher Bruch entsteht?",
+   "info": "Zähler und Nenner mal 3: 5 · 3 = 15 und 7 · 3 = 21. 8/10 entsteht, wenn man plus 3 rechnet. Bei 5/21 und 15/7 wurde nur eine Zahl malgenommen.",
+   "antworten": [
+    "15/21",
+    "8/10",
+    "5/21",
+    "15/7"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Erweitern verstehen",
+   "frage": "Erweitere mit der angegebenen Zahl.",
+   "text": "a) 2/9 mit 4: 2/9 = {{8}}/{{36}}\nb) 7/10 mit 3: 7/10 = {{21}}/{{30}}\nc) 1/6 mit 5: 1/6 = {{5}}/{{30}}",
+   "info": "Zähler und Nenner mal dieselbe Zahl. a) 2 · 4 = 8 und 9 · 4 = 36. b) 7 · 3 = 21 und 10 · 3 = 30. c) 1 · 5 = 5 und 6 · 5 = 30."
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "A – Erweitern verstehen",
+   "frage": "Beim Erweitern werden die Stücke kleiner. Dafür sind es mehr Stücke.",
+   "info": "Beispiel: 1/2 mit 4 erweitert ist 4/8. Jede Hälfte wird in 4 kleine Stücke geteilt. Statt 1 von 2 Stücken sind jetzt 4 von 8 Stücken gefärbt. Die gefärbte Fläche bleibt gleich groß.",
+   "richtig": true
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "A – Erweitern verstehen",
+   "frage": "Erweitert man 3/8 mit 2, wird der Bruch doppelt so groß.",
+   "info": "3/8 mit 2 erweitert ist 6/16. Die Stücke sind nur halb so groß, dafür sind es doppelt so viele. Der Wert bleibt gleich: 3/8 = 6/16.",
+   "richtig": false
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Erweitern verstehen",
+   "frage": "Beide Streifen sind gleich lang. Oben siehst du 4/5. Der untere Streifen hat 15 gleich große Teile. Lies ab und ergänze.",
+   "text": "4/5 = {{12}}/{{15}}\nErweiterungszahl: {{3}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 164\" width=\"640\" height=\"164\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"164\" fill=\"#ffffff\"/><rect x=\"100.0\" y=\"20\" width=\"104.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"204.0\" y=\"20\" width=\"104.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"308.0\" y=\"20\" width=\"104.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"412.0\" y=\"20\" width=\"104.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"516.0\" y=\"20\" width=\"104.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"33.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"36.2\" y1=\"38.0\" x2=\"59.8\" y2=\"38.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"48\" y=\"61.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"100.0\" y=\"90\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"134.7\" y=\"90\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"169.3\" y=\"90\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"204.0\" y=\"90\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"238.7\" y=\"90\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"273.3\" y=\"90\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"308.0\" y=\"90\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"342.7\" y=\"90\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"377.3\" y=\"90\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"412.0\" y=\"90\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"446.7\" y=\"90\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"481.3\" y=\"90\" width=\"34.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"516.0\" y=\"90\" width=\"34.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"550.7\" y=\"90\" width=\"34.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"585.3\" y=\"90\" width=\"34.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Zwei gleich lange Streifen. Oben: 5 Teile, 4 davon gefärbt. Unten: 15 Teile. Wie viele davon gefärbt sind, siehst du im Bild.",
+   "tipp": "Zähle unten die gefärbten Teile.",
+   "info": "Unten sind 12 von 15 Teilen gefärbt: 12/15. Jedes Fünftel ist in 3 Teile geteilt (15 : 5 = 3). Also wurde mit 3 erweitert: 4 · 3 = 12."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Erweitern verstehen",
+   "frage": "Oben siehst du 3/4. Welche Streifen zeigen denselben Anteil? Kreuze alle richtigen an.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 374\" width=\"640\" height=\"374\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"374\" fill=\"#ffffff\"/><rect x=\"100.0\" y=\"20\" width=\"130.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"230.0\" y=\"20\" width=\"130.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"20\" width=\"130.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"490.0\" y=\"20\" width=\"130.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"33.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"36.2\" y1=\"38.0\" x2=\"59.8\" y2=\"38.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"48\" y=\"61.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><rect x=\"100.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"165.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"230.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"295.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"425.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"490.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"555.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"118.0\" font-size=\"26\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">A</text><rect x=\"100.0\" y=\"160\" width=\"52.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"152.0\" y=\"160\" width=\"52.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"204.0\" y=\"160\" width=\"52.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"256.0\" y=\"160\" width=\"52.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"308.0\" y=\"160\" width=\"52.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"160\" width=\"52.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"412.0\" y=\"160\" width=\"52.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"464.0\" y=\"160\" width=\"52.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"516.0\" y=\"160\" width=\"52.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"568.0\" y=\"160\" width=\"52.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"188.0\" font-size=\"26\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">B</text><rect x=\"100.0\" y=\"230\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"132.5\" y=\"230\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"165.0\" y=\"230\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"197.5\" y=\"230\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"230.0\" y=\"230\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"262.5\" y=\"230\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"295.0\" y=\"230\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"327.5\" y=\"230\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"230\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"392.5\" y=\"230\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"425.0\" y=\"230\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"457.5\" y=\"230\" width=\"32.5\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"490.0\" y=\"230\" width=\"32.5\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"522.5\" y=\"230\" width=\"32.5\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"555.0\" y=\"230\" width=\"32.5\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"587.5\" y=\"230\" width=\"32.5\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"258.0\" font-size=\"26\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">C</text><rect x=\"100.0\" y=\"300\" width=\"86.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"186.7\" y=\"300\" width=\"86.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"273.3\" y=\"300\" width=\"86.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"300\" width=\"86.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"446.7\" y=\"300\" width=\"86.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"533.3\" y=\"300\" width=\"86.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"328.0\" font-size=\"26\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">D</text></svg>",
+   "bildAlt": "Fünf gleich lange Streifen. Oben 3/4. Darunter die Streifen A, B, C und D mit verschieden vielen Teilen. Wie viel gefärbt ist, siehst du im Bild.",
+   "tipp": "Schau, wo die Färbung endet. Endet sie an derselben Stelle wie oben?",
+   "info": "A zeigt 6/8, das ist 3/4 mit 2 erweitert. C zeigt 12/16, das ist 3/4 mit 4 erweitert. B zeigt 8/10 und D zeigt 5/6. Dort ist die gefärbte Fläche länger als oben. Das sind andere Anteile.",
+   "antworten": [
+    "Streifen A",
+    "Streifen B",
+    "Streifen C",
+    "Streifen D"
+   ],
+   "richtig": [
+    0,
+    2
+   ],
+   "mischen": false
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "A – Erweitern verstehen",
+   "frage": "Ordne jedem Bruch den gleichwertigen Bruch zu.",
+   "tipp": "Prüfe: Wurden Zähler und Nenner mit derselben Zahl malgenommen?",
+   "info": "1/5 = 4/20 (mit 4 erweitert); 2/9 = 6/27 (mit 3 erweitert); 3/8 = 15/40 (mit 5 erweitert); 5/12 = 10/24 (mit 2 erweitert); 4/7 = 8/14 (mit 2 erweitert). 5/20 passt zu keinem Bruch. Es hat denselben Wert wie 1/4.",
+   "paare": [
+    [
+     "1/5",
+     "4/20"
+    ],
+    [
+     "2/9",
+     "6/27"
+    ],
+    [
+     "3/8",
+     "15/40"
+    ],
+    [
+     "5/12",
+     "10/24"
+    ],
+    [
+     "4/7",
+     "8/14"
+    ]
+   ],
+   "extra": [
+    "5/20"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Erweitern verstehen",
+   "frage": "Die Pizzen A und B sind gleich groß. Bei beiden ist gleich viel gefärbt. Lies die Brüche ab. Gib dann die Erweiterungszahl an.",
+   "text": "Pizza A: {{2}}/{{3}}\nPizza B: {{6}}/{{9}}\nErweiterungszahl: {{3}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"360\" height=\"200\" fill=\"#ffffff\"/><path d=\"M95,85 L95.0,15.0 A70,70 0 0 1 155.6,120.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L155.6,120.0 A70,70 0 0 1 34.4,120.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L34.4,120.0 A70,70 0 0 1 95.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"95\" y=\"190\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">A</text><path d=\"M265,85 L265.0,15.0 A70,70 0 0 1 310.0,31.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L310.0,31.4 A70,70 0 0 1 333.9,72.8 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L333.9,72.8 A70,70 0 0 1 325.6,120.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L325.6,120.0 A70,70 0 0 1 288.9,150.8 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L288.9,150.8 A70,70 0 0 1 241.1,150.8 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L241.1,150.8 A70,70 0 0 1 204.4,120.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L204.4,120.0 A70,70 0 0 1 196.1,72.8 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L196.1,72.8 A70,70 0 0 1 220.0,31.4 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L220.0,31.4 A70,70 0 0 1 265.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"265\" y=\"190\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">B</text></svg>",
+   "bildAlt": "Zwei gleich große Pizzen A und B. Sie sind in verschieden viele gleich große Stücke geteilt. Einige Stücke sind gefärbt. Wie viele, siehst du im Bild.",
+   "info": "A: 2 von 3 Stücken sind gefärbt, also 2/3. B: 6 von 9 Stücken, also 6/9. Jedes Stück von A ist bei B in 3 Stücke geteilt (9 : 3 = 3). Die Erweiterungszahl ist 3."
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Erweitern verstehen",
+   "frage": "4/9 und 8/18 haben denselben Wert. Wie nennt man solche Brüche?",
+   "info": "Brüche mit demselben Wert heißen gleichwertig. 8/18 ist 4/9 mit 2 erweitert.",
+   "richtig": [
+    "gleichwertig",
+    "gleichwertige",
+    "gleichwertige Brüche",
+    "gleichwertigen",
+    "gleichwertigen Brüche",
+    "gleichwertige Brueche",
+    "gleichwertigen Brueche",
+    "wertgleich",
+    "wertgleiche",
+    "wertgleiche Brüche",
+    "wertgleichen Brüche",
+    "äquivalent",
+    "äquivalente",
+    "äquivalente Brüche",
+    "äquivalenten Brüche",
+    "aequivalent",
+    "aequivalente",
+    "aequivalente Brüche",
+    "gleichwertich",
+    "gleichwärtig",
+    "gleichwerdig",
+    "gleich wertig",
+    "glechwertig",
+    "gleichwertik",
+    "equivalent",
+    "ekwivalent"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Fehlende Zahlen ergänzen",
+   "frage": "Welche Zahl fehlt? Ergänze den Zähler.",
+   "text": "a) 3/5 = {{12}}/20\nb) 6/11 = {{24}}/44\nc) 7/12 = {{35}}/60",
+   "tipp": "Vergleiche zuerst die Nenner. Wie oft passt der alte Nenner in den neuen?",
+   "info": "Erst die Erweiterungszahl, dann der Zähler. a) 20 : 5 = 4, also 3 · 4 = 12. b) 44 : 11 = 4, also 6 · 4 = 24. c) 60 : 12 = 5, also 7 · 5 = 35."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Fehlende Zahlen ergänzen",
+   "frage": "Welche Zahl fehlt? Ergänze den Nenner.",
+   "text": "a) 2/7 = 10/{{35}}\nb) 5/9 = 20/{{36}}\nc) 3/10 = 9/{{30}}",
+   "tipp": "Hier kennst du beide Zähler. Vergleiche sie.",
+   "info": "Die Erweiterungszahl findest du über die Zähler. a) 10 : 2 = 5, also 7 · 5 = 35. b) 20 : 5 = 4, also 9 · 4 = 36. c) 9 : 3 = 3, also 10 · 3 = 30."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Fehlende Zahlen ergänzen",
+   "frage": "5/6 soll den Nenner 42 bekommen. Finde zuerst die Erweiterungszahl. Ergänze dann den Zähler.",
+   "text": "Erweiterungszahl: {{7}}\n5/6 = {{35}}/42",
+   "info": "42 : 6 = 7. Die Erweiterungszahl ist 7. Dann 5 · 7 = 35. Also ist 5/6 = 35/42."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Fehlende Zahlen ergänzen",
+   "frage": "Welche Zahl fehlt? 7/8 = ?/40",
+   "info": "40 : 8 = 5, also 7 · 5 = 35. 39 entsteht, wenn man plus rechnet (40 − 8 = 32 und 7 + 32 = 39). 5 ist nur die Erweiterungszahl. 56 ist 7 · 8.",
+   "antworten": [
+    "35",
+    "39",
+    "5",
+    "56"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "reihenfolge",
+   "abschnitt": "B – Fehlende Zahlen ergänzen",
+   "frage": "Wie löst du 3/7 = ?/28? Bringe die Schritte in die richtige Reihenfolge.",
+   "info": "Erst die Nenner vergleichen. Dann die Erweiterungszahl ausrechnen und den Zähler damit malnehmen. Zum Schluss das Ergebnis aufschreiben und die Probe machen.",
+   "schritte": [
+    "Die Nenner 7 und 28 vergleichen.",
+    "Die Erweiterungszahl ausrechnen: 28 : 7 = 4.",
+    "Den Zähler mal 4 nehmen: 3 · 4 = 12.",
+    "Das Ergebnis aufschreiben: 3/7 = 12/28.",
+    "Die Probe machen: 12 : 4 = 3 und 28 : 4 = 7."
+   ]
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "B – Fehlende Zahlen ergänzen",
+   "frage": "Bei 2/3 = 14/? fehlt der Nenner 21.",
+   "info": "14 : 2 = 7. Die Erweiterungszahl ist 7. Also 3 · 7 = 21. Es stimmt: 2/3 = 14/21.",
+   "richtig": true
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "B – Fehlende Zahlen ergänzen",
+   "frage": "Lea soll 4/5 auf den Nenner 30 erweitern. Sie schreibt 29/30. Das ist richtig.",
+   "info": "Lea hat plus gerechnet: 30 − 5 = 25 und 4 + 25 = 29. Richtig ist: 30 : 5 = 6 und 4 · 6 = 24. Also 4/5 = 24/30.",
+   "richtig": false
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Fehlende Zahlen ergänzen",
+   "frage": "Erweitere immer weiter. Ergänze die fehlenden Zahlen in der Kette.",
+   "text": "2/7 = 4/{{14}} = {{6}}/21 = 8/{{28}} = {{10}}/35",
+   "tipp": "Schau auf die Zahl, die schon dasteht. Mit welcher Zahl wurde erweitert?",
+   "info": "Alle Brüche haben denselben Wert wie 2/7: mit 2 erweitert 4/14, mit 3 erweitert 6/21, mit 4 erweitert 8/28, mit 5 erweitert 10/35."
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "B – Fehlende Zahlen ergänzen",
+   "frage": "Noah hat 3/5 einer Tafel Schokolade. Er bricht jedes Fünftel in 4 gleich große Stückchen. Wie viele Stückchen hat er jetzt?",
+   "tipp": "Das ist Erweitern. Welche Zahl ist die Erweiterungszahl?",
+   "info": "Jedes Fünftel wird zu 4 Stückchen. Das ist Erweitern mit 4: 3/5 = 12/20. Noah hat 3 · 4 = 12 Stückchen. Die ganze Tafel hätte 20 Stückchen.",
+   "richtig": [
+    "12",
+    "12 Stückchen",
+    "12Stückchen"
+   ],
+   "einheit": "Stückchen"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Auf einen bestimmten Nenner erweitern",
+   "frage": "Erweitere auf den Nenner 24.",
+   "text": "a) 1/3 = {{8}}/24\nb) 3/4 = {{18}}/24\nc) 3/8 = {{9}}/24\nd) 7/12 = {{14}}/24",
+   "tipp": "Rechne zuerst 24 : Nenner. So bekommst du die Erweiterungszahl.",
+   "info": "a) 24 : 3 = 8, 1 · 8 = 8. b) 24 : 4 = 6, 3 · 6 = 18. c) 24 : 8 = 3, 3 · 3 = 9. d) 24 : 12 = 2, 7 · 2 = 14."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Auf einen bestimmten Nenner erweitern",
+   "frage": "Erweitere auf den Nenner 100.",
+   "text": "a) 1/4 = {{25}}/100\nb) 3/20 = {{15}}/100\nc) 7/25 = {{28}}/100\nd) 9/50 = {{18}}/100",
+   "info": "a) 100 : 4 = 25, 1 · 25 = 25. b) 100 : 20 = 5, 3 · 5 = 15. c) 100 : 25 = 4, 7 · 4 = 28. d) 100 : 50 = 2, 9 · 2 = 18."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Auf einen bestimmten Nenner erweitern",
+   "frage": "Erweitere auf den angegebenen Nenner.",
+   "text": "a) 4/5 = {{8}}/10\nb) 1/8 = {{125}}/1000\nc) 7/40 = {{175}}/1000",
+   "tipp": "Die Erweiterungszahl ist neuer Nenner geteilt durch alten Nenner.",
+   "info": "a) 10 : 5 = 2, 4 · 2 = 8. b) 1000 : 8 = 125, 1 · 125 = 125. c) 1000 : 40 = 25, 7 · 25 = 175."
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "C – Auf einen bestimmten Nenner erweitern",
+   "frage": "Mit welcher Zahl musst du 11/25 erweitern, damit der Nenner 1000 wird?",
+   "tipp": "Wie oft passt 25 in 100? Und wie oft dann in 1000?",
+   "info": "1000 : 25 = 40. Also ist 11/25 = 440/1000.",
+   "richtig": [
+    "40",
+    "mit 40",
+    "mal 40",
+    "· 40",
+    "·40"
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Auf einen bestimmten Nenner erweitern",
+   "frage": "Welche Brüche kann man auf den Nenner 100 erweitern? Kreuze alle richtigen an.",
+   "tipp": "Prüfe bei jedem Nenner: Geht 100 : Nenner glatt auf?",
+   "info": "1/2 = 50/100. 9/20 = 45/100. 4/25 = 16/100. Bei 2/3, 7/30 und 3/7 geht 100 : Nenner nicht glatt auf. In 3 und in 7 steckt keine 2 und keine 5. 30 = 2 · 3 · 5, darin steckt eine 3.",
+   "antworten": [
+    "1/2",
+    "9/20",
+    "4/25",
+    "2/3",
+    "7/30",
+    "3/7"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "C – Auf einen bestimmten Nenner erweitern",
+   "frage": "Man kann 5/12 auf den Nenner 10, 100 oder 1000 erweitern.",
+   "info": "12 = 2 · 2 · 3. In 12 steckt eine 3. Darum passt 12 in keine Stufenzahl: 100 : 12 und 1000 : 12 gehen nicht glatt auf.",
+   "richtig": false
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "C – Auf einen bestimmten Nenner erweitern",
+   "frage": "Man kann 5/8 auf den Nenner 1000 erweitern.",
+   "info": "1000 : 8 = 125. Also ist 5/8 = 625/1000. 8 = 2 · 2 · 2, im Nenner stecken nur Zweien.",
+   "richtig": true
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "C – Auf einen bestimmten Nenner erweitern",
+   "frage": "Auf welche Stufenzahl kannst du den Bruch erweitern? Ordne jedem Bruch die kleinste passende Stufenzahl zu.",
+   "tipp": "Probiere zuerst 10, dann 100, dann 1000.",
+   "info": "3/5 = 6/10 (mit 2); 3/25 = 12/100 (mit 4); 3/40 = 75/1000 (mit 25); bei 1/6 klappt es nie, denn 6 = 2 · 3.",
+   "paare": [
+    [
+     "3/5",
+     "10"
+    ],
+    [
+     "3/25",
+     "100"
+    ],
+    [
+     "3/40",
+     "1000"
+    ],
+    [
+     "1/6",
+     "geht nicht"
+    ]
+   ]
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "C – Auf einen bestimmten Nenner erweitern",
+   "frage": "Tim sagt: „Ich erweitere 1/3 auf den Nenner 100. Das ergibt 33/100.“ Hat Tim recht? Begründe.",
+   "punkte": 2,
+   "muster": "Nein, Tim hat nicht recht. Beim Erweitern braucht man eine Erweiterungszahl: 100 : 3 müsste glatt aufgehen. Das geht aber nicht, denn 3 · 33 = 99 und 3 · 34 = 102. 33/100 ist nur ungefähr 1/3, ein kleines bisschen weniger. 1/3 kann man auf keine Stufenzahl erweitern.",
+   "kriterien": [
+    "Antwort: Nein, Tim hat nicht recht.",
+    "Begründung: 100 : 3 geht nicht glatt auf (3 · 33 = 99), darum gibt es keine Erweiterungszahl."
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Gemischte Zahlen und Fehler finden",
+   "frage": "Erweitere die gemischte Zahl 2 1/5 mit 3. Tippe Ganze, Zähler und Nenner in die Felder.",
+   "text": "2 1/5 = {{2}} {{3}}/{{15}}",
+   "tipp": "Was passiert mit den Ganzen beim Erweitern?",
+   "info": "Die Ganzen bleiben: 2. Nur der Bruchteil wird erweitert: 1 · 3 = 3 und 5 · 3 = 15. Also ist 2 1/5 = 2 3/15.",
+   "lesen": "Gemischte Zahlen erweitern"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Gemischte Zahlen und Fehler finden",
+   "frage": "Erweitere die gemischten Zahlen mit der angegebenen Zahl.",
+   "text": "a) 1 3/4 mit 6: 1 3/4 = {{1}} {{18}}/{{24}}\nb) 4 2/7 mit 2: 4 2/7 = {{4}} {{4}}/{{14}}",
+   "info": "Die Ganzen bleiben, nur der Bruchteil wird erweitert. a) 1 bleibt, 3/4 = 18/24, also 1 18/24. b) 4 bleibt, 2/7 = 4/14, also 4 4/14.",
+   "lesen": "Gemischte Zahlen erweitern"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Gemischte Zahlen und Fehler finden",
+   "frage": "Ben soll 2 3/5 mit 4 erweitern. Welches Ergebnis ist richtig?",
+   "info": "Die Ganzen bleiben 2. Nur der Bruchteil wird erweitert: 3/5 = 12/20. Also 2 3/5 = 2 12/20. Bei 8 12/20 wurden die Ganzen mit malgenommen. Bei 2 3/20 nur der Nenner. Bei 2 7/9 wurde plus gerechnet.",
+   "antworten": [
+    "2 12/20",
+    "8 12/20",
+    "2 3/20",
+    "2 7/9"
+   ],
+   "richtig": 0,
+   "lesen": "Gemischte Zahlen erweitern"
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "D – Gemischte Zahlen und Fehler finden",
+   "frage": "Paul erweitert 3 2/9 mit 2. Er schreibt: 6 4/18. Erkläre den Fehler. Schreibe das richtige Ergebnis auf.",
+   "punkte": 2,
+   "muster": "Paul hat auch die Ganzen mal 2 genommen. Das ist falsch. Beim Erweitern einer gemischten Zahl bleiben die Ganzen gleich. Nur der Bruchteil wird erweitert: 2/9 = 4/18. Richtig ist 3 4/18.",
+   "kriterien": [
+    "Fehler: Die Ganzen wurden mit 2 malgenommen. Sie müssen gleich bleiben.",
+    "Richtiges Ergebnis: 3 4/18."
+   ],
+   "lesen": "Gemischte Zahlen erweitern"
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "D – Gemischte Zahlen und Fehler finden",
+   "frage": "Erweitert man 1 1/2 mit 3, erhält man 1 3/6.",
+   "info": "Die 1 bleibt stehen. 1/2 mit 3 erweitert ist 3/6. Also 1 1/2 = 1 3/6.",
+   "richtig": true,
+   "lesen": "Gemischte Zahlen erweitern"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Gemischte Zahlen und Fehler finden",
+   "frage": "Sara soll 5/8 mit 3 erweitern. Sie schreibt 5/24. Was hat sie falsch gemacht?",
+   "info": "Beim Erweitern nimmst du Zähler und Nenner mal 3: 5 · 3 = 15 und 8 · 3 = 24. Richtig ist 15/24. 5/24 ist viel kleiner als 5/8.",
+   "antworten": [
+    "Sie hat den Zähler nicht mal 3 genommen.",
+    "Sie hätte durch 3 teilen müssen.",
+    "Sie hätte 3 zum Nenner addieren müssen.",
+    "Sie hat alles richtig gemacht."
+   ],
+   "richtig": 0,
+   "lesen": "Typische Fehler beim Erweitern"
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "D – Gemischte Zahlen und Fehler finden",
+   "frage": "Finn erweitert 4/7 mit 2 und schreibt 6/9. Das ist richtig.",
+   "info": "Finn hat 2 addiert. Erweitern heißt aber malnehmen: 4 · 2 = 8 und 7 · 2 = 14. Richtig ist 8/14.",
+   "richtig": false,
+   "lesen": "Typische Fehler beim Erweitern"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Gemischte Zahlen und Fehler finden",
+   "frage": "Erweitere auf den Nenner 30. Die Ganzen bleiben stehen.",
+   "text": "a) 1 2/5 = {{1}} {{12}}/30\nb) 2 5/6 = {{2}} {{25}}/30",
+   "info": "a) 30 : 5 = 6, 2 · 6 = 12, also 1 12/30. b) 30 : 6 = 5, 5 · 5 = 25, also 2 25/30.",
+   "lesen": "Gemischte Zahlen erweitern"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Gemischte Zahlen und Fehler finden",
+   "frage": "Welche Zahlen sind genauso groß wie 3 2/5? Kreuze alle richtigen an.",
+   "info": "3 4/10: 2/5 mit 2 erweitert, die 3 bleibt. 3 8/20: 2/5 mit 4 erweitert, die 3 bleibt. Bei 6 4/10 wurden die Ganzen mit malgenommen. Bei 3 4/5 wurde nur der Zähler mal 2 genommen, bei 3 2/10 nur der Nenner.",
+   "antworten": [
+    "3 4/10",
+    "3 8/20",
+    "6 4/10",
+    "3 4/5",
+    "3 2/10"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "lesen": "Gemischte Zahlen erweitern"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Gemischte Zahlen und Fehler finden",
+   "frage": "Emma soll 2/9 auf den Nenner 36 erweitern. Sie rechnet 36 − 9 = 27 und 2 · 27 = 54. Dann schreibt sie 54/36. Was stimmt?",
+   "info": "Die Erweiterungszahl bekommst du mit geteilt, nicht mit minus: 36 : 9 = 4. Dann 2 · 4 = 8. Also 2/9 = 8/36.",
+   "antworten": [
+    "Falsch. Die Erweiterungszahl ist 36 : 9 = 4. Richtig ist 8/36.",
+    "Richtig. Emma hat alles richtig gemacht.",
+    "Falsch. Richtig ist 27/36, weil 36 − 9 = 27 ist.",
+    "Man kann 2/9 gar nicht auf den Nenner 36 erweitern."
+   ],
+   "richtig": 0,
+   "lesen": "Typische Fehler beim Erweitern"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Erweitere mit 6.",
+   "text": "a) 2/5 = {{12}}/{{30}}\nb) 1/7 = {{6}}/{{42}}\nc) 5/11 = {{30}}/{{66}}",
+   "info": "a) 2 · 6 = 12, 5 · 6 = 30. b) 1 · 6 = 6, 7 · 6 = 42. c) 5 · 6 = 30, 11 · 6 = 66.",
+   "lesen": "Erweitern: Zähler und Nenner mal dieselbe Zahl"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Ergänze die fehlende Zahl.",
+   "text": "a) 5/7 = {{20}}/28\nb) 9/4 = 27/{{12}}\nc) 8/3 = {{40}}/15",
+   "tipp": "Suche zuerst die Erweiterungszahl.",
+   "info": "a) 28 : 7 = 4, 5 · 4 = 20. b) 27 : 9 = 3, 4 · 3 = 12. c) 15 : 3 = 5, 8 · 5 = 40.",
+   "lesen": "Fehlende Zahlen beim Erweitern ergänzen"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Erweitere auf den Nenner 1000.",
+   "text": "a) 3/5 = {{600}}/1000\nb) 9/40 = {{225}}/1000",
+   "info": "a) 1000 : 5 = 200, 3 · 200 = 600. b) 1000 : 40 = 25, 9 · 25 = 225.",
+   "lesen": "Auf einen bestimmten Nenner erweitern"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Erweitere auf den angegebenen Nenner. Gib auch die Erweiterungszahl an.",
+   "text": "a) 7/9 = {{28}}/36, Erweiterungszahl {{4}}\nb) 3/10 = {{18}}/60, Erweiterungszahl {{6}}",
+   "info": "a) 36 : 9 = 4, 7 · 4 = 28. b) 60 : 10 = 6, 3 · 6 = 18.",
+   "lesen": "Auf einen bestimmten Nenner erweitern"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Welche Brüche sind gleichwertig zu 7/8? Kreuze alle richtigen an.",
+   "info": "7/8 mit 2 erweitert ist 14/16, mit 3 ist es 21/24, mit 4 ist es 28/32. 9/10 entsteht durch plus 2. Bei 7/16 wurde nur der Nenner verdoppelt. Bei 21/32 passen Zähler (mal 3) und Nenner (mal 4) nicht zusammen.",
+   "antworten": [
+    "14/16",
+    "21/24",
+    "28/32",
+    "9/10",
+    "7/16",
+    "21/32"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "lesen": "Erweitern: Zähler und Nenner mal dieselbe Zahl"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Erweitere 5 3/8 mit 3.",
+   "text": "5 3/8 = {{5}} {{9}}/{{24}}",
+   "info": "Die 5 Ganzen bleiben. 3/8 mit 3 erweitert ist 9/24. Also 5 3/8 = 5 9/24.",
+   "lesen": "Gemischte Zahlen erweitern"
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Man kann 3/50 auf den Nenner 1000 erweitern.",
+   "info": "1000 : 50 = 20. Also ist 3/50 = 60/1000. Auf den Nenner 100 geht es übrigens auch: 3/50 = 6/100.",
+   "richtig": true,
+   "lesen": "Auf einen bestimmten Nenner erweitern"
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Ein Bruch wurde erweitert: 4/9 = 36/81. Mit welcher Zahl wurde erweitert?",
+   "info": "81 : 9 = 9 und 36 : 4 = 9. Es wurde mit 9 erweitert.",
+   "richtig": [
+    "9",
+    "mit 9",
+    "mal 9",
+    "· 9",
+    "·9"
+   ],
+   "lesen": "Fehlende Zahlen beim Erweitern ergänzen"
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Erkläre, warum sich der Wert eines Bruchs beim Erweitern nicht ändert. Nutze ein Beispiel.",
+   "punkte": 2,
+   "muster": "Beim Erweitern wird jedes Stück in gleich viele kleinere Stücke geteilt. Beispiel: 1/2 mit 3 erweitern. Jede Hälfte wird in 3 Stücke geteilt. Dann gibt es 6 Stücke, und 3 davon sind gefärbt: 3/6. Die Stücke sind kleiner, aber es sind mehr. Die gefärbte Fläche bleibt gleich groß.",
+   "kriterien": [
+    "Die Stücke werden kleiner, dafür sind es mehr. Die Fläche (der Anteil) bleibt gleich.",
+    "Ein richtiges Beispiel: Zähler und Nenner mit derselben Zahl malgenommen."
+   ],
+   "lesen": "Erweitern: Zähler und Nenner mal dieselbe Zahl"
+  }
+ ],
+ "nachlesen": {
+  "A – Erweitern verstehen": "Erweitern: Zähler und Nenner mal dieselbe Zahl",
+  "B – Fehlende Zahlen ergänzen": "Fehlende Zahlen beim Erweitern ergänzen",
+  "C – Auf einen bestimmten Nenner erweitern": "Auf einen bestimmten Nenner erweitern",
+  "D – Gemischte Zahlen und Fehler finden": [
+   "Gemischte Zahlen erweitern",
+   "Typische Fehler beim Erweitern"
+  ],
+  "E – Klassenarbeits-Mix": [
+   "Erweitern: Zähler und Nenner mal dieselbe Zahl",
+   "Fehlende Zahlen beim Erweitern ergänzen",
+   "Auf einen bestimmten Nenner erweitern",
+   "Gemischte Zahlen erweitern"
+  ]
+ },
+ "termin": "2026-12-15",
+ "reihenfolge": 5,
+ "gruppe": "Mathearbeit 15.12.2026",
+ "dauerhaft": false,
+ "probe": false,
+ "karte": {
+  "titel": "Erweiterungs-Meister",
+  "motiv": "🔍",
+  "text": "Zähler und Nenner mal dieselbe Zahl: Der Bruch bekommt feinere Stücke, der Wert bleibt gleich."
+ }
+}

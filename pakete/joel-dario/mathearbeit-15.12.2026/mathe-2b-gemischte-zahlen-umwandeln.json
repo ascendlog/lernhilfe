@@ -1,0 +1,550 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": [
+  "joel",
+  "dario",
+  "lio",
+  "luca"
+ ],
+ "id": "mathe-2b-gemischte-zahlen-umwandeln",
+ "titel": "Mathe Teil 2b: Gemischte Zahlen umwandeln und kürzen",
+ "fach": "Mathe",
+ "klasse": "6",
+ "beschreibung": "Gemischte Zahlen in unechte Brüche umwandeln und umgekehrt, dabei vollständig kürzen. Dazu: Wie viel fehlt bis zum nächsten Ganzen? Und typische Fehler finden.",
+ "hinweis": "Brüche tippst du in zwei Felder: erst den Zähler, dann den Nenner. Gemischte Zahlen tippst du in drei Felder: Ganze, Zähler, Nenner. Steht „vollständig gekürzt“ in der Aufgabe, kürze so weit wie möglich. Alle Aufgaben und Namen sind selbst ausgedacht. Rechnet ihr im Heft einen anderen Weg, gilt der Weg aus dem Heft.",
+ "lernblatt": [
+  {
+   "titel": "Gemischte Zahlen in unechte Brüche umwandeln",
+   "text": "Eine gemischte Zahl wie 3 2/5 kannst du auch als **unechten Bruch** schreiben. 3 2/5 liest man „drei zwei Fünftel“ und meint 3 + 2/5.\n\n**Weg 1: mit Worten.** Ein Ganzes sind 5 Fünftel. 3 Ganze sind also 15 Fünftel. Dazu kommen 2 Fünftel. Zusammen sind das 17 Fünftel: 3 2/5 = 17/5.\n\n**Weg 2: mit einer Rechnung.**\n\n- Ganze mal Nenner: 3 · 5 = 15\n- plus Zähler: 15 + 2 = 17\n- Der **Nenner** 5 bleibt.\n\nBeide Wege führen zum selben Ergebnis: 3 2/5 = 17/5. Weg 2 ist nur kürzer aufgeschrieben.\n\n**Probe:** 17 : 5 = 3 Rest 2. Du kommst wieder bei 3 2/5 an.",
+   "merke": "Gemischte Zahl in unechten Bruch: Ganze mal Nenner plus Zähler, der Nenner bleibt.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 196\" width=\"640\" height=\"196\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"196\" fill=\"#ffffff\"/><text x=\"33.44\" y=\"61\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"59.31999999999999\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"46.9\" y1=\"52\" x2=\"71.8\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"59.31999999999999\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"95.96\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"138.04\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">15</text><line x1=\"118.2\" y1=\"52\" x2=\"157.9\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"138.04\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"182.11999999999998\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">+</text><text x=\"216.76\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"204.3\" y1=\"52\" x2=\"229.2\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"216.76\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"253.39999999999998\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"295.47999999999996\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">17</text><line x1=\"275.6\" y1=\"52\" x2=\"315.4\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"295.47999999999996\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"33.44\" y=\"147\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"59.31999999999999\" y=\"133\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"46.9\" y1=\"138\" x2=\"71.8\" y2=\"138\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"59.31999999999999\" y=\"163\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"95.96\" y=\"147\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"190.12\" y=\"133\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3 · 5 + 2</text><line x1=\"118.2\" y1=\"138\" x2=\"262.1\" y2=\"138\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"190.12\" y=\"163\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"286.28\" y=\"147\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"328.35999999999996\" y=\"133\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">17</text><line x1=\"308.5\" y1=\"138\" x2=\"348.2\" y2=\"138\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"328.35999999999996\" y=\"163\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text></svg>",
+   "bildAlt": "Zwei Rechenwege untereinander: 3 2/5 = 15/5 + 2/5 = 17/5 und 3 2/5 = (3 · 5 + 2)/5 = 17/5."
+  },
+  {
+   "titel": "Umwandeln und kürzen",
+   "text": "Oft kann man den Bruchteil noch **kürzen**. Bei einer gemischten Zahl kürzt du nur den Bruchteil. Die Ganzen bleiben gleich.\n\nBeispiel: 2 6/8. Der Bruchteil 6/8 lässt sich durch 2 kürzen: 6/8 = 3/4. Also 2 6/8 = 2 3/4. Als unechter Bruch: 2 · 4 + 3 = 11, also 11/4.\n\nDu kannst auch erst umwandeln und dann kürzen: 2 6/8 = 22/8 = 11/4. Das Ergebnis ist dasselbe.\n\n**Unechter Bruch in gemischte Zahl, mit Kürzen.** Beispiel: 30/12\n\n- Weg 1: erst kürzen, dann umwandeln: 30/12 = 5/2 = 2 1/2\n- Weg 2: erst umwandeln, dann kürzen: 30/12 = 2 6/12 = 2 1/2\n\nSteht in der Aufgabe „vollständig gekürzt“, prüfst du am Ende: Haben Zähler und Nenner noch einen gemeinsamen Teiler? Dann kürzt du weiter.",
+   "merke": "Bei gemischten Zahlen kürzt du nur den Bruchteil, die Ganzen bleiben.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 196\" width=\"640\" height=\"196\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"196\" fill=\"#ffffff\"/><text x=\"33.44\" y=\"61\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"59.31999999999999\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">6</text><line x1=\"46.9\" y1=\"52\" x2=\"71.8\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"59.31999999999999\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">8</text><text x=\"95.96\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"125.6\" y=\"61\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"151.48\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"139.0\" y1=\"52\" x2=\"163.9\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"151.48\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"188.11999999999998\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"230.2\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">11</text><line x1=\"210.3\" y1=\"52\" x2=\"250.1\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"230.2\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"45.879999999999995\" y=\"133\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">30</text><line x1=\"26.0\" y1=\"138\" x2=\"65.8\" y2=\"138\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"45.879999999999995\" y=\"163\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">12</text><text x=\"89.96\" y=\"147\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"124.6\" y=\"133\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><line x1=\"112.2\" y1=\"138\" x2=\"137.0\" y2=\"138\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"124.6\" y=\"163\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"161.23999999999998\" y=\"147\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"190.88\" y=\"147\" font-size=\"28\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"216.76\" y=\"133\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"204.3\" y1=\"138\" x2=\"229.2\" y2=\"138\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"216.76\" y=\"163\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text></svg>",
+   "bildAlt": "Zwei Rechnungen untereinander: 2 6/8 = 2 3/4 = 11/4 und 30/12 = 5/2 = 2 1/2."
+  },
+  {
+   "titel": "Wie viel fehlt zum nächsten Ganzen?",
+   "text": "Bei 2 3/8 hast du 2 Ganze und 3 Achtel. Bis zur 3 fehlt noch ein Stück. Wie groß ist es?\n\nEin Ganzes sind 8 Achtel. Du hast 3 Achtel, also fehlen 8 − 3 = 5 Achtel. Bei 2 3/8 fehlen 5/8 bis zur 3.\n\n**Regel:** Der Nenner bleibt. Der fehlende Zähler ist Nenner minus Zähler.\n\n**Bei unechten Brüchen** wandelst du zuerst um: 11/4 = 2 3/4. Bis zur 3 fehlt 1/4. Du kannst auch so rechnen: 3 = 12/4, und von 11/4 bis 12/4 fehlt 1/4.\n\n**Mit Kürzen:** Bei 1 4/6 fehlen 2/6 bis zur 2. Vollständig gekürzt sind das 1/3.\n\nIm Bild siehst du 2 3/8 Pizzen. Die weißen Stücke fehlen noch bis zur dritten ganzen Pizza.",
+   "merke": "Der Nenner bleibt gleich. Den fehlenden Zähler findest du mit Nenner minus Zähler.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 170\" width=\"530\" height=\"170\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"530\" height=\"170\" fill=\"#ffffff\"/><path d=\"M95,85 L95.0,15.0 A70,70 0 0 1 144.5,35.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L144.5,35.5 A70,70 0 0 1 165.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L165.0,85.0 A70,70 0 0 1 144.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L144.5,134.5 A70,70 0 0 1 95.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L95.0,155.0 A70,70 0 0 1 45.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L45.5,134.5 A70,70 0 0 1 25.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L25.0,85.0 A70,70 0 0 1 45.5,35.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L45.5,35.5 A70,70 0 0 1 95.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,15.0 A70,70 0 0 1 314.5,35.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L314.5,35.5 A70,70 0 0 1 335.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L335.0,85.0 A70,70 0 0 1 314.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L314.5,134.5 A70,70 0 0 1 265.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,155.0 A70,70 0 0 1 215.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L215.5,134.5 A70,70 0 0 1 195.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L195.0,85.0 A70,70 0 0 1 215.5,35.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L215.5,35.5 A70,70 0 0 1 265.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,15.0 A70,70 0 0 1 484.5,35.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L484.5,35.5 A70,70 0 0 1 505.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L505.0,85.0 A70,70 0 0 1 484.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L484.5,134.5 A70,70 0 0 1 435.0,155.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,155.0 A70,70 0 0 1 385.5,134.5 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L385.5,134.5 A70,70 0 0 1 365.0,85.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L365.0,85.0 A70,70 0 0 1 385.5,35.5 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L385.5,35.5 A70,70 0 0 1 435.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Drei gleich große Kreise, jeder in 8 gleich große Stücke geteilt. Zwei sind ganz gefärbt. Beim dritten sind 3 von 8 Stücken gefärbt und 5 weiß: 2 3/8, es fehlen 5/8."
+  },
+  {
+   "titel": "Typische Fehler",
+   "text": "Diese Fehler passieren oft. Wenn du sie kennst, passieren sie dir nicht.\n\n- **Ganze mal Zähler statt mal Nenner:** Bei 2 5/7 ist 2 · 5 + 7 = 17 falsch. Richtig: 2 · 7 + 5 = 19, also 19/7.\n- **Nenner verändert:** Der Nenner bleibt beim Umwandeln gleich. 5 1/3 = 16/3, nicht 16/9.\n- **Ganze mitgekürzt:** Bei 6 4/8 alles durch 2 zu teilen (3 2/4) ist falsch. Nur der Bruchteil wird gekürzt: 6 4/8 = 6 1/2.\n- **Nicht vollständig gekürzt:** 36/8 = 4 4/8 ist noch nicht fertig. 4/8 = 1/2, also 4 1/2.\n\nMache immer die **Probe**: Wandle dein Ergebnis zurück. Kommst du bei der Zahl vom Anfang an, stimmt es.",
+   "merke": "Die Ganzen werden mit dem Nenner malgenommen und beim Kürzen nie mitgekürzt."
+  }
+ ],
+ "aufgaben": [
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gemischte Zahlen in unechte Brüche",
+   "frage": "Wandle 4 2/5 in einen unechten Bruch um. Ergänze.",
+   "text": "4 Ganze sind {{20}} Fünftel.\nDazu kommen {{2}} Fünftel.\n4 2/5 = {{22}}/{{5}}",
+   "tipp": "Ein Ganzes sind 5 Fünftel.",
+   "info": "Ein Ganzes sind 5 Fünftel. 4 Ganze sind 4 · 5 = 20 Fünftel. Dazu 2 Fünftel: 20 + 2 = 22. Also 4 2/5 = 22/5."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gemischte Zahlen in unechte Brüche",
+   "frage": "Rechne: Ganze mal Nenner plus Zähler. Der Nenner bleibt.",
+   "text": "2 · 7 + 3 = {{17}}\n2 3/7 = {{17}}/{{7}}",
+   "info": "2 · 7 = 14 und 14 + 3 = 17. Der Nenner 7 bleibt: 2 3/7 = 17/7."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gemischte Zahlen in unechte Brüche",
+   "frage": "Schreibe als unechten Bruch.",
+   "text": "a) 1 3/4 = {{7}}/{{4}}\nb) 3 3/7 = {{24}}/{{7}}\nc) 5 1/6 = {{31}}/{{6}}",
+   "info": "Ganze mal Nenner plus Zähler, der Nenner bleibt. 1 · 4 + 3 = 7, also 1 3/4 = 7/4. 3 · 7 + 3 = 24, also 3 3/7 = 24/7. 5 · 6 + 1 = 31, also 5 1/6 = 31/6."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gemischte Zahlen in unechte Brüche",
+   "frage": "Schreibe als unechten Bruch.",
+   "text": "a) 2 7/10 = {{27}}/{{10}}\nb) 4 5/12 = {{53}}/{{12}}\nc) 1 9/100 = {{109}}/{{100}}",
+   "tipp": "Auch bei großen Nennern gilt: Ganze mal Nenner plus Zähler.",
+   "info": "2 · 10 + 7 = 27, also 2 7/10 = 27/10. 4 · 12 + 5 = 53, also 4 5/12 = 53/12. 1 · 100 + 9 = 109, also 1 9/100 = 109/100."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Gemischte Zahlen in unechte Brüche",
+   "frage": "Welcher unechte Bruch ist gleich 4 1/6?",
+   "info": "4 · 6 + 1 = 25, also 4 1/6 = 25/6. Bei 24/6 fehlt der Zähler 1. 11/6 und 5/6 entstehen, wenn man nur addiert.",
+   "antworten": [
+    "25/6",
+    "11/6",
+    "24/6",
+    "5/6"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "A – Gemischte Zahlen in unechte Brüche",
+   "frage": "Ordne jeder gemischten Zahl den passenden unechten Bruch zu.",
+   "tipp": "Ein Ganzes sind 3 Drittel.",
+   "info": "1 · 3 + 2 = 5, also 1 2/3 = 5/3. 2 · 3 + 1 = 7, also 2 1/3 = 7/3. 2 · 3 + 2 = 8, also 2 2/3 = 8/3. 3 · 3 + 1 = 10, also 3 1/3 = 10/3. 4/3 passt zu keiner Zahl, denn 4/3 = 1 1/3.",
+   "paare": [
+    [
+     "1 2/3",
+     "5/3"
+    ],
+    [
+     "2 1/3",
+     "7/3"
+    ],
+    [
+     "2 2/3",
+     "8/3"
+    ],
+    [
+     "3 1/3",
+     "10/3"
+    ]
+   ],
+   "extra": [
+    "4/3"
+   ]
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "A – Gemischte Zahlen in unechte Brüche",
+   "frage": "Wie viele Sechstel sind 5 Ganze?",
+   "info": "Ein Ganzes sind 6 Sechstel. 5 Ganze sind 5 · 6 = 30 Sechstel.",
+   "richtig": [
+    "30",
+    "30 Sechstel",
+    "30Sechstel"
+   ],
+   "einheit": "Sechstel"
+  },
+  {
+   "typ": "reihenfolge",
+   "abschnitt": "A – Gemischte Zahlen in unechte Brüche",
+   "frage": "So wandelst du 3 4/9 in einen unechten Bruch um. Bringe die Schritte in die richtige Reihenfolge.",
+   "info": "Zuerst schaust du auf den Nenner. Dann rechnest du die Ganzen in Neuntel um (27). Dann zählst du den Zähler dazu (31). Der Nenner bleibt: 31/9.",
+   "schritte": [
+    "Nenner ansehen: 9 Neuntel sind ein Ganzes.",
+    "3 Ganze sind 3 · 9 = 27 Neuntel.",
+    "Dazu 4 Neuntel: 27 + 4 = 31 Neuntel.",
+    "Ergebnis: 3 4/9 = 31/9"
+   ]
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "A – Gemischte Zahlen in unechte Brüche",
+   "frage": "Beim Umwandeln von 2 3/5 in einen unechten Bruch bleibt der Nenner 5.",
+   "info": "Richtig. Der Nenner sagt, in welche Teile das Ganze geteilt ist. Das ändert sich nicht. 2 · 5 + 3 = 13, also 2 3/5 = 13/5.",
+   "richtig": true
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gemischte Zahlen in unechte Brüche",
+   "frage": "Jeder Kreis ist ein Ganzes. Lies den gefärbten Anteil als gemischte Zahl ab. Schreibe ihn dann als unechten Bruch.",
+   "text": "Gemischte Zahl: {{3}} {{3}}/{{5}}\nUnechter Bruch: {{18}}/{{5}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 170\" width=\"700\" height=\"170\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"700\" height=\"170\" fill=\"#ffffff\"/><path d=\"M95,85 L95.0,15.0 A70,70 0 0 1 161.6,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L161.6,63.4 A70,70 0 0 1 136.1,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L136.1,141.6 A70,70 0 0 1 53.9,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L53.9,141.6 A70,70 0 0 1 28.4,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L28.4,63.4 A70,70 0 0 1 95.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,15.0 A70,70 0 0 1 331.6,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L331.6,63.4 A70,70 0 0 1 306.1,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L306.1,141.6 A70,70 0 0 1 223.9,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L223.9,141.6 A70,70 0 0 1 198.4,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L198.4,63.4 A70,70 0 0 1 265.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,15.0 A70,70 0 0 1 501.6,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L501.6,63.4 A70,70 0 0 1 476.1,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L476.1,141.6 A70,70 0 0 1 393.9,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L393.9,141.6 A70,70 0 0 1 368.4,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L368.4,63.4 A70,70 0 0 1 435.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M605,85 L605.0,15.0 A70,70 0 0 1 671.6,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M605,85 L671.6,63.4 A70,70 0 0 1 646.1,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M605,85 L646.1,141.6 A70,70 0 0 1 563.9,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M605,85 L563.9,141.6 A70,70 0 0 1 538.4,63.4 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M605,85 L538.4,63.4 A70,70 0 0 1 605.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Vier gleich große Kreise, jeder in 5 gleich große Stücke geteilt. Wie viele Stücke gefärbt sind, siehst du im Bild.",
+   "info": "3 Kreise sind ganz gefärbt, beim letzten 3 von 5 Stücken: 3 3/5. Alle gefärbten Stücke zusammen: 3 · 5 + 3 = 18, also 18/5."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Umwandeln und kürzen",
+   "frage": "Kürze den Bruchteil vollständig. Die Ganzen bleiben gleich.",
+   "text": "a) 3 4/6 = 3 {{2}}/{{3}}\nb) 5 6/10 = 5 {{3}}/{{5}}\nc) 4 4/16 = 4 {{1}}/{{4}}",
+   "info": "Nur der Bruchteil wird gekürzt. 4/6 durch 2 gekürzt ist 2/3, also 3 4/6 = 3 2/3. 6/10 durch 2 gekürzt ist 3/5, also 5 6/10 = 5 3/5. 4/16 durch 4 gekürzt ist 1/4, also 4 4/16 = 4 1/4."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Umwandeln und kürzen",
+   "frage": "Kürze zuerst den Bruchteil vollständig. Schreibe dann als unechten Bruch.",
+   "text": "2 4/10 = 2 {{2}}/{{5}} = {{12}}/{{5}}",
+   "info": "4/10 durch 2 gekürzt ist 2/5. Also 2 4/10 = 2 2/5. Dann 2 · 5 + 2 = 12, also 2 2/5 = 12/5."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Umwandeln und kürzen",
+   "frage": "Schreibe als unechten Bruch, vollständig gekürzt.",
+   "text": "a) 1 6/9 = {{5}}/{{3}}\nb) 2 9/15 = {{13}}/{{5}}\nc) 3 10/12 = {{23}}/{{6}}",
+   "tipp": "Kürze zuerst den Bruchteil. Dann wandelst du um.",
+   "info": "Erst den Bruchteil kürzen, dann Ganze mal Nenner plus Zähler. 1 6/9 = 1 2/3 = 5/3. 2 9/15 = 2 3/5 = 13/5. 3 10/12 = 3 5/6 = 23/6."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Umwandeln und kürzen",
+   "frage": "Schreibe als gemischte Zahl. Kürze vollständig.",
+   "text": "a) 20/6 = {{3}} {{1}}/{{3}}\nb) 26/8 = {{3}} {{1}}/{{4}}\nc) 45/10 = {{4}} {{1}}/{{2}}",
+   "info": "20 : 6 = 3 Rest 2, also 3 2/6 = 3 1/3. 26 : 8 = 3 Rest 2, also 3 2/8 = 3 1/4. 45 : 10 = 4 Rest 5, also 4 5/10 = 4 1/2."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Umwandeln und kürzen",
+   "frage": "Wandle 44/8 auf zwei Wegen in eine gemischte Zahl um. Kürze vollständig.",
+   "text": "Weg 1: erst vollständig kürzen, dann umwandeln\n44/8 = {{11}}/{{2}} = {{5}} {{1}}/{{2}}\nWeg 2: erst umwandeln, dann vollständig kürzen\n44/8 = {{5}} {{4}}/8 = {{5}} {{1}}/{{2}}",
+   "tipp": "Bei Weg 2 rechnest du zuerst Zähler durch Nenner mit Rest.",
+   "info": "Weg 1: 44/8 durch 4 gekürzt ist 11/2. 11 : 2 = 5 Rest 1, also 5 1/2. Weg 2: 44 : 8 = 5 Rest 4, also 5 4/8. 4/8 durch 4 gekürzt ist 1/2. Beide Wege ergeben 5 1/2."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Umwandeln und kürzen",
+   "frage": "Welche gemischte Zahl ist gleich 34/4? Der Bruchteil ist vollständig gekürzt.",
+   "info": "34 : 4 = 8 Rest 2, also 8 2/4. Gekürzt: 2/4 = 1/2. Ergebnis 8 1/2. 8 1/4 entsteht, wenn man nur den Zähler kürzt. 4 1/2 entsteht, wenn man die Ganzen mitkürzt.",
+   "antworten": [
+    "8 1/2",
+    "8 1/4",
+    "7 1/2",
+    "4 1/2"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "B – Umwandeln und kürzen",
+   "frage": "Beim Kürzen einer gemischten Zahl kürzt man auch die Ganzen.",
+   "info": "Falsch. Nur der Bruchteil wird gekürzt. Die Ganzen bleiben gleich: 2 4/6 = 2 2/3.",
+   "richtig": false
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Umwandeln und kürzen",
+   "frage": "Jeder Kreis ist eine ganze Pizza. Lies den Anteil als gemischte Zahl ab. Kürze dann vollständig. Schreibe zum Schluss als unechten Bruch.",
+   "text": "Abgelesen: {{2}} {{2}}/8\nGekürzt: {{2}} {{1}}/{{4}}\nAls unechter Bruch: {{9}}/{{4}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 170\" width=\"530\" height=\"170\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"530\" height=\"170\" fill=\"#ffffff\"/><path d=\"M95,85 L95.0,15.0 A70,70 0 0 1 144.5,35.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L144.5,35.5 A70,70 0 0 1 165.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L165.0,85.0 A70,70 0 0 1 144.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L144.5,134.5 A70,70 0 0 1 95.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L95.0,155.0 A70,70 0 0 1 45.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L45.5,134.5 A70,70 0 0 1 25.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L25.0,85.0 A70,70 0 0 1 45.5,35.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L45.5,35.5 A70,70 0 0 1 95.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,15.0 A70,70 0 0 1 314.5,35.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L314.5,35.5 A70,70 0 0 1 335.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L335.0,85.0 A70,70 0 0 1 314.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L314.5,134.5 A70,70 0 0 1 265.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,155.0 A70,70 0 0 1 215.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L215.5,134.5 A70,70 0 0 1 195.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L195.0,85.0 A70,70 0 0 1 215.5,35.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L215.5,35.5 A70,70 0 0 1 265.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,15.0 A70,70 0 0 1 484.5,35.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L484.5,35.5 A70,70 0 0 1 505.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L505.0,85.0 A70,70 0 0 1 484.5,134.5 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L484.5,134.5 A70,70 0 0 1 435.0,155.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,155.0 A70,70 0 0 1 385.5,134.5 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L385.5,134.5 A70,70 0 0 1 365.0,85.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L365.0,85.0 A70,70 0 0 1 385.5,35.5 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L385.5,35.5 A70,70 0 0 1 435.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Drei gleich große Kreise, jeder in 8 gleich große Stücke geteilt. Wie viele Stücke gefärbt sind, siehst du im Bild.",
+   "info": "Abgelesen: 2 2/8. Gekürzt durch 2: 2 1/4. Als unechter Bruch: 2 · 4 + 1 = 9, also 9/4."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Umwandeln und kürzen",
+   "frage": "Schreibe als unechten Bruch, vollständig gekürzt.",
+   "text": "a) 5 10/25 = {{27}}/{{5}}\nb) 1 25/100 = {{5}}/{{4}}",
+   "tipp": "Kürze zuerst den Bruchteil. Achte auf die Endziffern 0 und 5.",
+   "info": "10/25 durch 5 gekürzt ist 2/5. 5 · 5 + 2 = 27, also 27/5. 25/100 durch 25 gekürzt ist 1/4. 1 · 4 + 1 = 5, also 5/4."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Wie viel fehlt zum nächsten Ganzen?",
+   "frage": "Jeder Kreis ist eine ganze Pizza. Lies ab, wie viele Pizzen es sind. Wie viel fehlt bis zur nächsten ganzen Pizza?",
+   "text": "Es sind {{2}} {{4}}/{{5}} Pizzen.\nBis zur nächsten ganzen Pizza fehlen {{1}}/5.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 170\" width=\"530\" height=\"170\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"530\" height=\"170\" fill=\"#ffffff\"/><path d=\"M95,85 L95.0,15.0 A70,70 0 0 1 161.6,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L161.6,63.4 A70,70 0 0 1 136.1,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L136.1,141.6 A70,70 0 0 1 53.9,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L53.9,141.6 A70,70 0 0 1 28.4,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L28.4,63.4 A70,70 0 0 1 95.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,15.0 A70,70 0 0 1 331.6,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L331.6,63.4 A70,70 0 0 1 306.1,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L306.1,141.6 A70,70 0 0 1 223.9,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L223.9,141.6 A70,70 0 0 1 198.4,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L198.4,63.4 A70,70 0 0 1 265.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,15.0 A70,70 0 0 1 501.6,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L501.6,63.4 A70,70 0 0 1 476.1,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L476.1,141.6 A70,70 0 0 1 393.9,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L393.9,141.6 A70,70 0 0 1 368.4,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L368.4,63.4 A70,70 0 0 1 435.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Drei gleich große Kreise, jeder in 5 gleich große Stücke geteilt. Wie viele Stücke gefärbt sind, siehst du im Bild.",
+   "info": "2 Pizzen sind ganz, bei der dritten sind 4 von 5 Stücken da: 2 4/5. Es fehlen 5 − 4 = 1 Stück, also 1/5."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Wie viel fehlt zum nächsten Ganzen?",
+   "frage": "Wie viel fehlt bis zum nächsten Ganzen? Der Nenner bleibt.",
+   "text": "a) Von 2 4/7 bis 3 fehlen {{3}}/7.\nb) Von 4 1/6 bis 5 fehlen {{5}}/6.\nc) Von 1 7/10 bis 2 fehlen {{3}}/10.",
+   "info": "Nenner minus Zähler: 7 − 4 = 3, also 3/7. 6 − 1 = 5, also 5/6. 10 − 7 = 3, also 3/10."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Wie viel fehlt zum nächsten Ganzen?",
+   "frage": "Welches ist das nächste Ganze? Wie viel fehlt bis dahin?",
+   "text": "a) 5 4/9: Das nächste Ganze ist {{6}}. Bis dahin fehlen {{5}}/9.\nb) 3 8/15: Das nächste Ganze ist {{4}}. Bis dahin fehlen {{7}}/15.",
+   "info": "Nach 5 4/9 kommt die 6. Es fehlen 9 − 4 = 5, also 5/9. Nach 3 8/15 kommt die 4. Es fehlen 15 − 8 = 7, also 7/15."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Wie viel fehlt zum nächsten Ganzen?",
+   "frage": "Wandle 29/8 zuerst in eine gemischte Zahl um. Wie viel fehlt dann bis zum nächsten Ganzen?",
+   "text": "29/8 = {{3}} {{5}}/{{8}}\nBis zum nächsten Ganzen fehlen {{3}}/8.",
+   "info": "29 : 8 = 3 Rest 5, also 3 5/8. Bis 4 fehlen 8 − 5 = 3, also 3/8. Anders gerechnet: 4 = 32/8, und 32 − 29 = 3."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Wie viel fehlt zum nächsten Ganzen?",
+   "frage": "Wie viel fehlt von 17/6 bis 3?",
+   "tipp": "Schreibe 3 als Bruch mit dem Nenner 6.",
+   "info": "3 = 18/6. Von 17/6 bis 18/6 fehlt 1/6. Oder: 17/6 = 2 5/6, und bis 3 fehlt 1/6. 5/6 ist der Bruchteil, nicht das, was fehlt. 14/6 entsteht, wenn man 3 vom Zähler abzieht.",
+   "antworten": [
+    "1/6",
+    "5/6",
+    "14/6",
+    "1/3"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "C – Wie viel fehlt zum nächsten Ganzen?",
+   "frage": "Bei 3 2/7 fehlen 5/7 bis zur 4.",
+   "info": "Richtig. Ein Ganzes sind 7 Siebtel. 7 − 2 = 5, also fehlen 5/7.",
+   "richtig": true
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Wie viel fehlt zum nächsten Ganzen?",
+   "frage": "Lea hat 1 2/5 Liter Saft. Sie möchte 2 Liter haben. Wie viel fehlt? Kürze vollständig.",
+   "text": "Es fehlen {{3}}/{{5}} Liter.",
+   "info": "Bis 2 Liter fehlen 5 − 2 = 3 Fünftel Liter, also 3/5 Liter."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Wie viel fehlt zum nächsten Ganzen?",
+   "frage": "Tim ist schon 4 6/10 km gelaufen. Wie viel fehlt bis 5 km? Kürze vollständig.",
+   "text": "Es fehlen {{2}}/{{5}} km.",
+   "tipp": "Rechne zuerst Nenner minus Zähler. Dann kürze.",
+   "info": "Es fehlen 10 − 6 = 4 Zehntel, also 4/10 km. Gekürzt durch 2: 2/5 km."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Wie viel fehlt zum nächsten Ganzen?",
+   "frage": "Mia hat schon 1 3/4 Stunden geübt. Sie will 2 Stunden üben. Wie lange muss sie noch üben? Kürze vollständig. Gib auch die Minuten an.",
+   "text": "Sie muss noch {{1}}/{{4}} h üben. Das sind {{15}} min.",
+   "tipp": "Eine Stunde hat 60 Minuten.",
+   "info": "Bis 2 Stunden fehlen 4 − 3 = 1 Viertel, also 1/4 h. Mia muss noch 1/4 h üben. 60 min : 4 = 15 min."
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "C – Wie viel fehlt zum nächsten Ganzen?",
+   "frage": "Formuliere eine Regel: Wie findest du schnell heraus, wie viel bis zum nächsten Ganzen fehlt? Nutze die Wörter Zähler und Nenner.",
+   "punkte": 2,
+   "muster": "Der Nenner bleibt gleich. Den neuen Zähler bekomme ich, wenn ich Nenner minus Zähler rechne. Beispiel: Bei 2 3/8 fehlen 8 − 3 = 5 Achtel bis zur 3, also 5/8.",
+   "kriterien": [
+    "Der Nenner bleibt gleich.",
+    "Neuer Zähler: Nenner minus Zähler (mit passendem Beispiel)."
+   ]
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "D – Hin und zurück, Fehler finden",
+   "frage": "Ordne zu: Welche Zahl hat denselben Wert? Achte auf die Richtung.",
+   "tipp": "Gemischte Zahl: Ganze mal Nenner plus Zähler. Unechter Bruch: Zähler durch Nenner mit Rest.",
+   "info": "1 · 6 + 5 = 11, also 1 5/6 = 11/6. 17 : 6 = 2 Rest 5, also 2 5/6. 3 · 6 + 1 = 19, also 3 1/6 = 19/6. 23 : 6 = 3 Rest 5, also 3 5/6. 13/6 = 2 1/6 passt zu keiner Zahl.",
+   "paare": [
+    [
+     "1 5/6",
+     "11/6"
+    ],
+    [
+     "17/6",
+     "2 5/6"
+    ],
+    [
+     "3 1/6",
+     "19/6"
+    ],
+    [
+     "23/6",
+     "3 5/6"
+    ]
+   ],
+   "extra": [
+    "13/6"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Hin und zurück, Fehler finden",
+   "frage": "Wandle um. Achte auf die Richtung.",
+   "text": "a) 4 2/7 = {{30}}/{{7}}\nb) 39/7 = {{5}} {{4}}/{{7}}",
+   "info": "a) Gemischte Zahl in unechten Bruch: 4 · 7 + 2 = 30, also 4 2/7 = 30/7. b) Unechter Bruch in gemischte Zahl: 39 : 7 = 5 Rest 4, also 5 4/7."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Hin und zurück, Fehler finden",
+   "frage": "Noah rechnet: 4 3/8 → 4 · 3 + 8 = 20, also 20/8. Was hat er falsch gemacht?",
+   "info": "Richtig ist Ganze mal Nenner plus Zähler: 4 · 8 + 3 = 35, also 4 3/8 = 35/8. Probe: 35 : 8 = 4 Rest 3.",
+   "antworten": [
+    "Er hat Ganze mal Zähler gerechnet statt mal Nenner.",
+    "Er hätte den Nenner auch verändern müssen.",
+    "Er hätte alle drei Zahlen addieren müssen.",
+    "Er hat alles richtig gemacht."
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Hin und zurück, Fehler finden",
+   "frage": "Sara kürzt 8 6/10 und schreibt 4 3/5. Was ist falsch?",
+   "info": "Beim Kürzen bleiben die Ganzen gleich. Nur der Bruchteil wird gekürzt: 6/10 = 3/5. Richtig ist 8 6/10 = 8 3/5.",
+   "antworten": [
+    "Sie hat auch die Ganzen durch 2 geteilt.",
+    "Sie hätte durch 3 kürzen müssen.",
+    "Man darf gemischte Zahlen nie kürzen.",
+    "Sie hat alles richtig gemacht."
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "D – Hin und zurück, Fehler finden",
+   "frage": "Die Aufgabe heißt: „Schreibe 40/16 als gemischte Zahl. Kürze vollständig.“ Max schreibt 2 8/16. Damit ist er fertig.",
+   "info": "Falsch. 40 : 16 = 2 Rest 8, das stimmt. Aber 8/16 kann man noch durch 8 kürzen: 1/2. Fertig ist erst 2 1/2.",
+   "richtig": false
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Hin und zurück, Fehler finden",
+   "frage": "Ergänze die fehlende Zahl.",
+   "text": "a) 4 {{3}}/5 = 23/5\nb) {{3}} 2/9 = 29/9\nc) 1 4/{{9}} = 13/9",
+   "tipp": "Denke an die Rechnung Ganze mal Nenner plus Zähler. Was muss herauskommen?",
+   "info": "a) 4 · 5 = 20, bis 23 fehlen 3: 4 3/5. b) 29 − 2 = 27, und 27 : 9 = 3: 3 2/9. c) Der Nenner bleibt beim Umwandeln gleich, also 9. Probe: 1 · 9 + 4 = 13, also 1 4/9 = 13/9."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Hin und zurück, Fehler finden",
+   "frage": "Welche Zahlen haben denselben Wert wie 2 1/2? Kreuze alle richtigen an.",
+   "info": "2 1/2 = 5/2, denn 2 · 2 + 1 = 5. 10/4 ist 5/2 mit 2 erweitert. 2 2/4 ist gekürzt 2 1/2. 7/2 = 3 1/2, 3/2 = 1 1/2 und 2 1/4 ist kleiner als 2 1/2.",
+   "antworten": [
+    "5/2",
+    "10/4",
+    "2 2/4",
+    "7/2",
+    "2 1/4",
+    "3/2"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "D – Hin und zurück, Fehler finden",
+   "frage": "Schreibe 3 6/9 als unechten Bruch, vollständig gekürzt. Zeige zwei verschiedene Wege.",
+   "punkte": 2,
+   "muster": "Weg 1: erst kürzen, dann umwandeln. 6/9 = 2/3, also 3 2/3. 3 · 3 + 2 = 11, also 11/3. Weg 2: erst umwandeln, dann kürzen. 3 · 9 + 6 = 33, also 33/9. Durch 3 gekürzt: 11/3.",
+   "kriterien": [
+    "Weg 1 richtig: erst kürzen (3 2/3), dann umwandeln (11/3)",
+    "Weg 2 richtig: erst umwandeln (33/9), dann kürzen (11/3)"
+   ]
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Hin und zurück, Fehler finden",
+   "frage": "Anna braucht 2 1/4 Becher Mehl. Sie hat nur einen kleinen Messbecher. In ihn passt 1/4 Becher. Wie oft muss sie ihn füllen?",
+   "info": "Sie braucht Viertel: 2 · 4 + 1 = 9, also 2 1/4 = 9/4. Also muss sie den kleinen Becher 9-mal füllen.",
+   "richtig": [
+    "9",
+    "9 mal",
+    "9mal",
+    "9-mal",
+    "9 Mal"
+   ],
+   "einheit": "mal"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Schreibe als unechten Bruch.",
+   "text": "a) 5 3/4 = {{23}}/{{4}}\nb) 7 2/9 = {{65}}/{{9}}\nc) 10 1/3 = {{31}}/{{3}}",
+   "info": "5 · 4 + 3 = 23, also 5 3/4 = 23/4. 7 · 9 + 2 = 65, also 7 2/9 = 65/9. 10 · 3 + 1 = 31, also 10 1/3 = 31/3.",
+   "lesen": "Gemischte Zahlen in unechte Brüche umwandeln"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Schreibe als unechten Bruch, vollständig gekürzt.",
+   "text": "a) 3 6/8 = {{15}}/{{4}}\nb) 2 10/16 = {{21}}/{{8}}",
+   "info": "Erst den Bruchteil kürzen, dann umwandeln. 3 6/8 = 3 3/4 = 15/4. 2 10/16 = 2 5/8 = 21/8.",
+   "lesen": "Umwandeln und kürzen"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Schreibe als gemischte Zahl. Kürze vollständig.",
+   "text": "a) 42/8 = {{5}} {{1}}/{{4}}\nb) 50/15 = {{3}} {{1}}/{{3}}",
+   "info": "42 : 8 = 5 Rest 2, also 5 2/8 = 5 1/4. 50 : 15 = 3 Rest 5, also 3 5/15 = 3 1/3.",
+   "lesen": "Umwandeln und kürzen"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Wie viel fehlt bis zum nächsten Ganzen? Kürze vollständig.",
+   "text": "a) Von 4 7/9 bis 5 fehlen {{2}}/{{9}}.\nb) Von 2 4/12 bis 3 fehlen {{2}}/{{3}}.",
+   "info": "Nenner minus Zähler, der Nenner bleibt. a) 9 − 7 = 2, also 2/9. b) 12 − 4 = 8, also 8/12, gekürzt 2/3.",
+   "lesen": "Wie viel fehlt zum nächsten Ganzen?"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Welcher unechte Bruch gehört zu 6 2/3?",
+   "info": "6 · 3 + 2 = 20, also 6 2/3 = 20/3. 15/3: Ganze mal Zähler gerechnet. 8/3: nur addiert. 18/3: Zähler vergessen.",
+   "antworten": [
+    "20/3",
+    "15/3",
+    "8/3",
+    "18/3"
+   ],
+   "richtig": 0,
+   "lesen": "Gemischte Zahlen in unechte Brüche umwandeln"
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Es gilt: 4 10/15 = 4 2/3.",
+   "info": "Richtig. 10/15 durch 5 gekürzt ist 2/3. Die Ganzen bleiben gleich.",
+   "richtig": true,
+   "lesen": "Umwandeln und kürzen"
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Ben hat 4 2/3 Tafeln Schokolade. Jede Tafel hat 3 gleich große Riegel. Wie viele Riegel hat Ben?",
+   "info": "Ein Riegel ist 1/3 Tafel. 4 · 3 + 2 = 14, also 4 2/3 = 14/3. Ben hat 14 Riegel.",
+   "richtig": [
+    "14",
+    "14 Riegel",
+    "14Riegel"
+   ],
+   "einheit": "Riegel",
+   "lesen": "Gemischte Zahlen in unechte Brüche umwandeln"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Lies A und B am Zahlenstrahl als gemischte Zahl ab. Schreibe sie dann als unechten Bruch mit dem Nenner 6.",
+   "text": "A = {{2}} {{1}}/{{6}} = {{13}}/6\nB = {{1}} {{1}}/{{6}} = {{7}}/6",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 770 180\" width=\"770\" height=\"180\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"770\" height=\"180\" fill=\"#ffffff\"/><line x1=\"26\" y1=\"120\" x2=\"742\" y2=\"120\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"750,120 736,113 736,127\" fill=\"#222\"/><line x1=\"40.0\" y1=\"106\" x2=\"40.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"40.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"77.8\" y1=\"112\" x2=\"77.8\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"115.6\" y1=\"112\" x2=\"115.6\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"153.3\" y1=\"112\" x2=\"153.3\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"191.1\" y1=\"112\" x2=\"191.1\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"228.9\" y1=\"112\" x2=\"228.9\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"266.7\" y1=\"106\" x2=\"266.7\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"266.7\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"304.4\" y1=\"112\" x2=\"304.4\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"342.2\" y1=\"112\" x2=\"342.2\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"380.0\" y1=\"112\" x2=\"380.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"417.8\" y1=\"112\" x2=\"417.8\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"455.6\" y1=\"112\" x2=\"455.6\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"493.3\" y1=\"106\" x2=\"493.3\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"493.3\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"531.1\" y1=\"112\" x2=\"531.1\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"568.9\" y1=\"112\" x2=\"568.9\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"606.7\" y1=\"112\" x2=\"606.7\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"644.4\" y1=\"112\" x2=\"644.4\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"682.2\" y1=\"112\" x2=\"682.2\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"720.0\" y1=\"106\" x2=\"720.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"720.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><circle cx=\"531.1\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"531.1\" y1=\"112\" x2=\"531.1\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"531.1\" y=\"76\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">A</text><circle cx=\"304.4\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"304.4\" y1=\"112\" x2=\"304.4\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"304.4\" y=\"76\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">B</text></svg>",
+   "bildAlt": "Zahlenstrahl von 0 bis 3. Jedes Ganze ist in 6 gleich große Teile geteilt. Die Punkte A und B sind markiert. Wo sie liegen, siehst du im Bild.",
+   "info": "Jeder kleine Abschnitt ist 1/6. A liegt 1 Sechstel nach der 2: 2 1/6 = 13/6, denn 2 · 6 + 1 = 13. B liegt 1 Sechstel nach der 1: 1 1/6 = 7/6, denn 1 · 6 + 1 = 7.",
+   "lesen": "Gemischte Zahlen in unechte Brüche umwandeln"
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Lena sagt: „Bei 5 1/4 fehlen 3/4 bis zur 6.“ Hat sie recht? Begründe.",
+   "punkte": 2,
+   "muster": "Ja, Lena hat recht. Ein Ganzes sind 4 Viertel. Lena hat schon 1 Viertel. Es fehlen 4 − 1 = 3 Viertel, also 3/4 bis zur 6.",
+   "kriterien": [
+    "Antwort: Ja, Lena hat recht.",
+    "Begründung: Nenner minus Zähler, 4 − 1 = 3, der Nenner 4 bleibt."
+   ],
+   "lesen": "Wie viel fehlt zum nächsten Ganzen?"
+  }
+ ],
+ "nachlesen": {
+  "A – Gemischte Zahlen in unechte Brüche": "Gemischte Zahlen in unechte Brüche umwandeln",
+  "B – Umwandeln und kürzen": "Umwandeln und kürzen",
+  "C – Wie viel fehlt zum nächsten Ganzen?": "Wie viel fehlt zum nächsten Ganzen?",
+  "D – Hin und zurück, Fehler finden": [
+   "Gemischte Zahlen in unechte Brüche umwandeln",
+   "Umwandeln und kürzen",
+   "Typische Fehler"
+  ],
+  "E – Klassenarbeits-Mix": [
+   "Gemischte Zahlen in unechte Brüche umwandeln",
+   "Umwandeln und kürzen",
+   "Wie viel fehlt zum nächsten Ganzen?"
+  ]
+ },
+ "termin": "2026-12-15",
+ "reihenfolge": 4,
+ "gruppe": "Mathearbeit 15.12.2026",
+ "dauerhaft": false,
+ "probe": false,
+ "karte": {
+  "titel": "Umwandlungs-Profi",
+  "motiv": "🔄",
+  "text": "Aus 3 2/5 wird 17/5: Ganze mal Nenner plus Zähler. Danach kürzen nicht vergessen."
+ }
+}

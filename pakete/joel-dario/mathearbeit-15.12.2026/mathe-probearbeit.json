@@ -1,0 +1,396 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": [
+  "joel",
+  "dario",
+  "lio",
+  "luca"
+ ],
+ "id": "mathe-probearbeit",
+ "titel": "Mathe Klasse 6: Probearbeit (Brüche)",
+ "fach": "Mathe",
+ "klasse": "6",
+ "beschreibung": "Eigene Probearbeit mit 55 Punkten in sechs Teilen (A Grundbegriffe und Anteile 10, B Teil eines Ganzen 6, C Echte und unechte Brüche, gemischte Zahlen 8, D Erweitern und Kürzen 8, E Brüche vergleichen 7, F Addieren und Subtrahieren 16), 45 Minuten mit Timer, ohne Taschenrechner, Buch und Heft zu. Alle Aufgaben sind neu. Wo Punkte fehlen, geh in das passende Übungspaket zurück.",
+ "hinweis": "Das ist nicht die echte Klassenarbeit, sondern eine eigene Probearbeit unter Prüfungsbedingungen. Aufbau, Punkte und Zeit der echten Arbeit sind nicht bekannt, deshalb sind sie hier selbst festgelegt (Themen wie auf dem Lernzettel). Rechne auf einem Schmierblatt mit und tippe nur die Ergebnisse ein: Brüche in zwei Felder (Zähler, Nenner), gemischte Zahlen in drei Felder. Vergleiche erst am Ende mit den Lösungen. Die Begründung in Teil F bewertest du mit einem Elternteil nach den Kriterien. Welche Note es für welche Punktzahl gibt, bestimmt die Lehrerin oder der Lehrer.",
+ "aufgaben": [
+  {
+   "typ": "zuordnen",
+   "abschnitt": "Teil A – Grundbegriffe und Anteile (10 Punkte)",
+   "frage": "Aufgabe 1: Ordne jedem Fachbegriff die passende Erklärung zu. (3 Punkte)",
+   "info": "Der Nenner steht unten und nennt die Art der Teile (Viertel, Achtel …). Erweitern heißt: Zähler und Nenner mal dieselbe Zahl. Gleichnamig sind Brüche mit gleichem Nenner. Durch dieselbe Zahl dividieren heißt kürzen, über dem Bruchstrich steht der Zähler.",
+   "paare": [
+    [
+     "Nenner",
+     "sagt, in wie viele gleich große Teile das Ganze geteilt ist"
+    ],
+    [
+     "erweitern",
+     "Zähler und Nenner mit derselben Zahl multiplizieren"
+    ],
+    [
+     "gleichnamig",
+     "Die Brüche haben denselben Nenner."
+    ]
+   ],
+   "extra": [
+    "Zähler und Nenner durch dieselbe Zahl dividieren",
+    "steht über dem Bruchstrich"
+   ],
+   "lesen": [
+    {
+     "paket": "mathe-1a-grundbegriffe-anteile",
+     "titel": "Was ist ein Bruch? Zähler, Nenner, Bruchstrich"
+    },
+    {
+     "paket": "mathe-1a-grundbegriffe-anteile",
+     "titel": "Die wichtigsten Fachbegriffe"
+    }
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Teil A – Grundbegriffe und Anteile (10 Punkte)",
+   "frage": "Aufgabe 2: Das Rechteck ist das Ganze. Welcher Anteil ist blau gefärbt? Welcher Anteil fehlt noch zum Ganzen? Gib beide Anteile vollständig gekürzt an. (4 Punkte)",
+   "text": "blau gefärbt: {{2}}/{{5}}\nfehlt zum Ganzen: {{3}}/{{5}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 140\" width=\"220\" height=\"140\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"220\" height=\"140\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"10\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"10\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"10\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"50\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"50\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"90\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"90\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Rechteck aus 3 Reihen mit je 5 gleich großen Kästchen. Einige Kästchen sind blau gefärbt.",
+   "info": "6 von 15 Kästchen sind blau: 6/15 = 2/5 (gekürzt durch 3). Es fehlen 9/15 = 3/5. Probe: 2/5 + 3/5 = 1.",
+   "lesen": [
+    {
+     "paket": "mathe-1a-grundbegriffe-anteile",
+     "titel": "Anteile ablesen"
+    },
+    {
+     "paket": "mathe-1a-grundbegriffe-anteile",
+     "titel": "Was fehlt zum Ganzen?"
+    },
+    {
+     "paket": "mathe-3b-kuerzen",
+     "titel": "Vollständig kürzen"
+    }
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Teil A – Grundbegriffe und Anteile (10 Punkte)",
+   "frage": "Aufgabe 3: Jeder Kreis ist eine ganze Pizza. Blau ist, was noch übrig ist. Wie viele Pizzen sind übrig? Schreibe als gemischte Zahl. (3 Punkte)",
+   "text": "übrig: {{2}} {{3}}/{{5}} Pizzen",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 170\" width=\"530\" height=\"170\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"530\" height=\"170\" fill=\"#ffffff\"/><path d=\"M95,85 L95.0,15.0 A70,70 0 0 1 161.6,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L161.6,63.4 A70,70 0 0 1 136.1,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L136.1,141.6 A70,70 0 0 1 53.9,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L53.9,141.6 A70,70 0 0 1 28.4,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L28.4,63.4 A70,70 0 0 1 95.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,15.0 A70,70 0 0 1 331.6,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L331.6,63.4 A70,70 0 0 1 306.1,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L306.1,141.6 A70,70 0 0 1 223.9,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L223.9,141.6 A70,70 0 0 1 198.4,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L198.4,63.4 A70,70 0 0 1 265.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,15.0 A70,70 0 0 1 501.6,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L501.6,63.4 A70,70 0 0 1 476.1,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L476.1,141.6 A70,70 0 0 1 393.9,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L393.9,141.6 A70,70 0 0 1 368.4,63.4 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L368.4,63.4 A70,70 0 0 1 435.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Drei gleich große Kreise, jeder in 5 gleiche Stücke geteilt. Die ersten beiden Kreise sind ganz blau, beim dritten sind einige Stücke blau.",
+   "info": "Zwei Pizzen sind ganz da, von der dritten 3 von 5 Stücken: zusammen 2 3/5 Pizzen (als unechter Bruch 13/5).",
+   "lesen": [
+    {
+     "paket": "mathe-1a-grundbegriffe-anteile",
+     "titel": "Mehrere Ganze: Anteile größer als 1"
+    },
+    {
+     "paket": "mathe-2a-bruchsorten-umwandeln",
+     "titel": "Echte Brüche, unechte Brüche, gemischte Zahlen"
+    }
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Teil B – Teil eines Ganzen (6 Punkte)",
+   "frage": "Aufgabe 4: Berechne den Teil. Bei b) rechnest du zuerst in Minuten um. (2 Punkte)",
+   "text": "a) 3/5 von 45 € = {{27}} €\nb) 5/6 von 2 h = {{100}} min",
+   "info": "a) 45 € : 5 = 9 €, 9 € · 3 = 27 €. b) 2 h = 120 min. 120 min : 6 = 20 min, 20 min · 5 = 100 min.",
+   "lesen": [
+    {
+     "paket": "mathe-1b-teil-eines-ganzen",
+     "titel": "Teil eines Ganzen berechnen"
+    },
+    {
+     "paket": "mathe-1b-teil-eines-ganzen",
+     "titel": "Erst in eine kleinere Einheit umrechnen"
+    }
+   ]
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "Teil B – Teil eines Ganzen (6 Punkte)",
+   "frage": "Aufgabe 5: In der Klasse 6b sind 30 Kinder. 3/10 der Kinder fahren mit dem Bus zur Schule. Wie viele Kinder fahren nicht mit dem Bus? (2 Punkte)",
+   "info": "30 : 10 = 3, 3 · 3 = 9 Kinder fahren Bus. Nicht mit dem Bus: 30 − 9 = 21. Oder gleich: 7/10 von 30 = 21.",
+   "richtig": [
+    "21",
+    "21 Kinder",
+    "21Kinder"
+   ],
+   "einheit": "Kinder",
+   "punkte": 2,
+   "lesen": {
+    "paket": "mathe-1b-teil-eines-ganzen",
+    "titel": "Textaufgaben: Teil und Rest"
+   }
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Teil B – Teil eines Ganzen (6 Punkte)",
+   "frage": "Aufgabe 6: Welcher Anteil einer Stunde vergeht von 8:35 Uhr bis 9:25 Uhr? Kürze vollständig. (2 Punkte)",
+   "text": "{{5}}/{{6}} Stunde",
+   "info": "Von 8:35 bis 9:00 sind es 25 Minuten, bis 9:25 noch einmal 25 Minuten, zusammen 50 Minuten. Eine Stunde hat 60 Minuten: 50/60 = 5/6 (gekürzt durch 10).",
+   "lesen": {
+    "paket": "mathe-1b-teil-eines-ganzen",
+    "titel": "Anteile einer Stunde"
+   }
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "Teil C – Echte und unechte Brüche, gemischte Zahlen (8 Punkte)",
+   "frage": "Aufgabe 7: Kreuze alle unechten Brüche an. (2 Punkte)",
+   "info": "Bei einem unechten Bruch ist der Zähler größer als der Nenner: 7/4, 9/5 und 13/6. 3/8 und 11/12 sind echte Brüche, 1 1/3 ist eine gemischte Zahl.",
+   "antworten": [
+    "7/4",
+    "9/5",
+    "13/6",
+    "3/8",
+    "11/12",
+    "1 1/3"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "punkte": 2,
+   "lesen": {
+    "paket": "mathe-2a-bruchsorten-umwandeln",
+    "titel": "Echte Brüche, unechte Brüche, gemischte Zahlen"
+   }
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Teil C – Echte und unechte Brüche, gemischte Zahlen (8 Punkte)",
+   "frage": "Aufgabe 8: Schreibe als gemischte Zahl oder als natürliche Zahl. (4 Punkte)",
+   "text": "a) 41/6 = {{6}} {{5}}/{{6}}\nb) 56/8 = {{7}}",
+   "info": "a) 41 : 6 = 6 Rest 5, also 6 5/6. b) 56 : 8 = 7 ohne Rest, also die natürliche Zahl 7.",
+   "lesen": [
+    {
+     "paket": "mathe-2a-bruchsorten-umwandeln",
+     "titel": "Unechte Brüche in gemischte Zahlen umwandeln"
+    },
+    {
+     "paket": "mathe-2a-bruchsorten-umwandeln",
+     "titel": "Brüche, die natürliche Zahlen sind"
+    }
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Teil C – Echte und unechte Brüche, gemischte Zahlen (8 Punkte)",
+   "frage": "Aufgabe 9: Schreibe 4 10/12 als unechten Bruch und kürze vollständig. (2 Punkte)",
+   "text": "4 10/12 = {{29}}/{{6}}",
+   "info": "4 · 12 + 10 = 58, also 58/12. Gekürzt durch 2: 29/6. (Oder zuerst 4 10/12 = 4 5/6 kürzen, dann 4 · 6 + 5 = 29.)",
+   "lesen": [
+    {
+     "paket": "mathe-2b-gemischte-zahlen-umwandeln",
+     "titel": "Gemischte Zahlen in unechte Brüche umwandeln"
+    },
+    {
+     "paket": "mathe-2b-gemischte-zahlen-umwandeln",
+     "titel": "Umwandeln und kürzen"
+    }
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Teil D – Erweitern und Kürzen (8 Punkte)",
+   "frage": "Aufgabe 10: Ergänze die fehlende Zahl. (3 Punkte)",
+   "text": "a) 7/8 = {{49}}/56\nb) 4/9 = 28/{{63}}\nc) 54/72 = {{3}}/4",
+   "tipp": "Finde zuerst heraus, mit welcher Zahl erweitert oder durch welche Zahl gekürzt wurde.",
+   "info": "a) 8 · 7 = 56, also 7 · 7 = 49. b) 4 · 7 = 28, also 9 · 7 = 63. c) 72 : 18 = 4, also 54 : 18 = 3.",
+   "lesen": [
+    {
+     "paket": "mathe-3a-erweitern",
+     "titel": "Fehlende Zahlen beim Erweitern ergänzen"
+    },
+    {
+     "paket": "mathe-3b-kuerzen",
+     "titel": "Kürzen: Zähler und Nenner durch dieselbe Zahl"
+    }
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Teil D – Erweitern und Kürzen (8 Punkte)",
+   "frage": "Aufgabe 11: Kürze vollständig. (4 Punkte)",
+   "text": "a) 36/60 = {{3}}/{{5}}\nb) 45/105 = {{3}}/{{7}}",
+   "info": "a) 36 und 60 haben den größten gemeinsamen Teiler 12: 36/60 = 3/5. b) 45 und 105 sind beide durch 15 teilbar: 45/105 = 3/7. Schrittweise geht es auch (zum Beispiel erst durch 5, dann durch 3).",
+   "lesen": {
+    "paket": "mathe-3b-kuerzen",
+    "titel": "Vollständig kürzen"
+   }
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "Teil D – Erweitern und Kürzen (8 Punkte)",
+   "frage": "Aufgabe 12: Mit welcher Zahl kannst du 48/80 in einem Schritt vollständig kürzen? (1 Punkt)",
+   "info": "48 = 16 · 3 und 80 = 16 · 5. Die größte gemeinsame Zahl ist 16: 48/80 = 3/5.",
+   "richtig": [
+    "16",
+    "mit 16",
+    "durch 16",
+    ": 16",
+    ":16"
+   ],
+   "lesen": {
+    "paket": "mathe-3b-kuerzen",
+    "titel": "Die größte Kürzungszahl finden"
+   }
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Teil E – Brüche vergleichen (7 Punkte)",
+   "frage": "Aufgabe 13: Setze <, > oder = ein. (4 Punkte)",
+   "text": "a) 5/9 {{<}} 7/9\nb) 3/5 {{>}} 3/8\nc) 4/7 {{<}} 3/5\nd) 10/15 {{=}} 6/9",
+   "info": "a) gleicher Nenner: 5 < 7. b) gleicher Zähler: Fünftel sind größer als Achtel. c) Hauptnenner 35: 20/35 < 21/35. d) beide gekürzt 2/3.",
+   "wortbank": [
+    "<",
+    ">",
+    "="
+   ],
+   "lesen": [
+    {
+     "paket": "mathe-4a-vergleichen-gleichnamig",
+     "titel": "Gleicher Nenner: Zähler vergleichen"
+    },
+    {
+     "paket": "mathe-4a-vergleichen-gleichnamig",
+     "titel": "Gleicher Zähler: Nenner vergleichen"
+    },
+    {
+     "paket": "mathe-4b-vergleichen-ungleichnamig",
+     "titel": "Ungleichnamige Brüche vergleichen"
+    }
+   ]
+  },
+  {
+   "typ": "reihenfolge",
+   "abschnitt": "Teil E – Brüche vergleichen (7 Punkte)",
+   "frage": "Aufgabe 14: Ordne die Brüche der Größe nach. Beginne mit dem kleinsten Bruch. (2 Punkte)",
+   "info": "Hauptnenner 36: 2/3 = 24/36, 3/4 = 27/36, 7/9 = 28/36, 5/6 = 30/36. Also 24/36 < 27/36 < 28/36 < 30/36.",
+   "schritte": [
+    "2/3",
+    "3/4",
+    "7/9",
+    "5/6"
+   ],
+   "punkte": 2,
+   "lesen": [
+    {
+     "paket": "mathe-4b-vergleichen-ungleichnamig",
+     "titel": "Gleichnamig machen mit dem Hauptnenner"
+    },
+    {
+     "paket": "mathe-4b-vergleichen-ungleichnamig",
+     "titel": "Mehrere Brüche ordnen"
+    }
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "Teil E – Brüche vergleichen (7 Punkte)",
+   "frage": "Aufgabe 15: Beim Basketball trifft Emma 12-mal bei 20 Würfen. Paul trifft 14-mal bei 25 Würfen. Wer hat die bessere Trefferquote? (1 Punkt)",
+   "info": "Emma: 12/20 = 60/100. Paul: 14/25 = 56/100. 60/100 > 56/100, also hat Emma die bessere Trefferquote. Paul hat mehr Treffer, aber auch mehr Würfe.",
+   "antworten": [
+    "Emma",
+    "Paul",
+    "Beide sind gleich gut."
+   ],
+   "richtig": 0,
+   "lesen": {
+    "paket": "mathe-4b-vergleichen-ungleichnamig",
+    "titel": "Vergleichen in Sachaufgaben"
+   }
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Teil F – Addieren und Subtrahieren (16 Punkte)",
+   "frage": "Aufgabe 16: Berechne. Kürze das Ergebnis vollständig. (4 Punkte)",
+   "text": "a) 7/15 + 2/15 = {{3}}/{{5}}\nb) 11/14 − 3/14 = {{4}}/{{7}}",
+   "info": "a) 7/15 + 2/15 = 9/15 = 3/5 (durch 3 gekürzt). b) 11/14 − 3/14 = 8/14 = 4/7 (durch 2 gekürzt). Der Nenner bleibt beim Rechnen gleich.",
+   "lesen": [
+    {
+     "paket": "mathe-5a-addieren",
+     "titel": "Gleichnamige Brüche addieren"
+    },
+    {
+     "paket": "mathe-6a-subtrahieren",
+     "titel": "Gleichnamige Brüche subtrahieren"
+    }
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Teil F – Addieren und Subtrahieren (16 Punkte)",
+   "frage": "Aufgabe 17: Berechne. Mache zuerst gleichnamig. Kürze das Ergebnis vollständig. (4 Punkte)",
+   "text": "a) 3/4 + 1/6 = {{11}}/{{12}}\nb) 9/10 − 3/4 = {{3}}/{{20}}",
+   "info": "a) Hauptnenner 12: 9/12 + 2/12 = 11/12. b) Hauptnenner 20: 18/20 − 15/20 = 3/20.",
+   "lesen": [
+    {
+     "paket": "mathe-5a-addieren",
+     "titel": "Ungleichnamige Brüche addieren"
+    },
+    {
+     "paket": "mathe-6a-subtrahieren",
+     "titel": "Ungleichnamige Brüche subtrahieren"
+    }
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "Teil F – Addieren und Subtrahieren (16 Punkte)",
+   "frage": "Aufgabe 18: Berechne. Schreibe das Ergebnis als gemischte Zahl mit vollständig gekürztem Bruch. (6 Punkte)",
+   "text": "a) 2 5/6 + 1 3/4 = {{4}} {{7}}/{{12}}\nb) 7 1/6 − 3 3/4 = {{3}} {{5}}/{{12}}",
+   "tipp": "Reicht der Bruchteil nicht? Dann wandle ein Ganzes um.",
+   "info": "a) 2 + 1 = 3 und 10/12 + 9/12 = 19/12 = 1 7/12, zusammen 4 7/12. b) 7 2/12 − 3 9/12: ein Ganzes umwandeln, 6 14/12 − 3 9/12 = 3 5/12.",
+   "lesen": [
+    {
+     "paket": "mathe-5b-gemischte-zahlen-addieren",
+     "titel": "Gemischte Zahlen addieren"
+    },
+    {
+     "paket": "mathe-5b-gemischte-zahlen-addieren",
+     "titel": "Wenn der Bruchteil größer als 1 wird"
+    },
+    {
+     "paket": "mathe-6b-gemischte-zahlen-subtrahieren",
+     "titel": "Wenn der Bruchteil nicht reicht: ein Ganzes umwandeln"
+    }
+   ]
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "Teil F – Addieren und Subtrahieren (16 Punkte)",
+   "frage": "Aufgabe 19: Ben rechnet: 3/5 + 1/4 = 4/9. Erkläre Bens Fehler und rechne richtig. (2 Punkte)",
+   "punkte": 2,
+   "muster": "Ben hat die Zähler addiert und auch die Nenner addiert. Das ist falsch: Die Zähler darf man nur addieren, wenn die Nenner gleich sind. Die Nenner addiert man nie. Richtig: Hauptnenner 20, 3/5 = 12/20 und 1/4 = 5/20, also 12/20 + 5/20 = 17/20.",
+   "kriterien": [
+    "Fehler erkannt: Ben hat die Nenner addiert (oder: nicht gleichnamig gemacht).",
+    "Richtig gerechnet: 12/20 + 5/20 = 17/20."
+   ],
+   "lesen": [
+    {
+     "paket": "mathe-5a-addieren",
+     "titel": "Typische Fehler beim Addieren"
+    },
+    {
+     "paket": "mathe-5a-addieren",
+     "titel": "Ungleichnamige Brüche addieren"
+    }
+   ]
+  }
+ ],
+ "ueben": false,
+ "termin": "2026-12-15",
+ "reihenfolge": 13,
+ "gruppe": "Mathearbeit 15.12.2026",
+ "dauerhaft": false,
+ "dauer": 45,
+ "karte": {
+  "titel": "Probearbeit-Urkunde",
+  "motiv": "🏆",
+  "text": "Die Probearbeit gemeistert: Anteile, Umwandeln, Erweitern und Kürzen, Vergleichen, Plus und Minus."
+ }
+}

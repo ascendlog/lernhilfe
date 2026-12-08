@@ -1,0 +1,735 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": [
+  "joel",
+  "dario",
+  "lio",
+  "luca"
+ ],
+ "id": "mathe-1a-grundbegriffe-anteile",
+ "titel": "Mathe Teil 1a: Grundbegriffe und Anteile ablesen",
+ "fach": "Mathe",
+ "klasse": "6",
+ "beschreibung": "Fachbegriffe rund um Brüche (Zähler, Nenner, Bruchstrich, erweitern, kürzen, gleichnamig, Hauptnenner …) erklären und verwenden. Anteile an Kreisen, Rechtecken, Streifen und Rastern ablesen, angeben, was zum Ganzen fehlt, und mehrere Ganze als gemischte Zahl und als unechten Bruch aufschreiben.",
+ "hinweis": "Brüche tippst du in zwei Felder: erst den Zähler, dann den Nenner. Gemischte Zahlen tippst du in drei Felder. Beim Ablesen gilt: Nenner = Zahl aller gleich großen Teile, Zähler = Zahl der gefärbten Teile. Alle Aufgaben und Namen sind selbst ausgedacht. Rechnet ihr im Heft einen anderen Weg, gilt der Weg aus dem Heft.",
+ "lernblatt": [
+  {
+   "titel": "Was ist ein Bruch? Zähler, Nenner, Bruchstrich",
+   "text": "Ein **Bruch** beschreibt einen Teil von einem Ganzen. Das Ganze kann eine Pizza sein, ein Rechteck oder ein Streifen. Zuerst teilt man das Ganze in **gleich große Teile**. Dann zählt man, wie viele Teile gemeint sind.\n\nEin Bruch hat drei Teile:\n\n- **Zähler**: die Zahl über dem Bruchstrich. Er zählt, wie viele Teile gemeint sind.\n- **Bruchstrich**: der Strich in der Mitte. Er trennt Zähler und Nenner.\n- **Nenner**: die Zahl unter dem Bruchstrich. Er nennt, in wie viele gleich große Teile das Ganze geteilt ist.\n\nBeispiel: Die Pizza im Bild hat 8 gleich große Stücke. 3 Stücke sind blau. Das ist 3/8 der Pizza, man sagt „drei Achtel“. 3 ist der Zähler, 8 ist der Nenner.\n\nDer Nenner gibt den Teilen ihren Namen: Halbe, Drittel, Viertel, Fünftel … Achtel, Zehntel, Zwölftel. Der Nenner ist nie 0.\n\nDen Bruchstrich kann man auch als „geteilt durch“ lesen: 3/4 = 3 : 4. Teilen sich 4 Kinder 3 Pizzen gerecht, bekommt jedes Kind 3/4 Pizza.\n\nIn der App steht ein Bruch so: 3/8. Im Heft schreibst du den Zähler über den Strich und den Nenner darunter.",
+   "merke": "Der Nenner sagt, in wie viele gleich große Teile das Ganze geteilt ist. Der Zähler sagt, wie viele Teile davon gemeint sind.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 225\" width=\"600\" height=\"225\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"600\" height=\"225\" fill=\"#ffffff\"/><path d=\"M110,110 L110.0,25.0 A85,85 0 0 1 170.1,49.9 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M110,110 L170.1,49.9 A85,85 0 0 1 195.0,110.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M110,110 L195.0,110.0 A85,85 0 0 1 170.1,170.1 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M110,110 L170.1,170.1 A85,85 0 0 1 110.0,195.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M110,110 L110.0,195.0 A85,85 0 0 1 49.9,170.1 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M110,110 L49.9,170.1 A85,85 0 0 1 25.0,110.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M110,110 L25.0,110.0 A85,85 0 0 1 49.9,49.9 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M110,110 L49.9,49.9 A85,85 0 0 1 110.0,25.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"320\" y=\"107\" font-size=\"46\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"300.7\" y1=\"112\" x2=\"339.3\" y2=\"112\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"320\" y=\"159\" font-size=\"46\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">8</text><line x1=\"436\" y1=\"78\" x2=\"352\" y2=\"84\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><polygon points=\"352,84 361.8,79.0 362.4,87.6\" fill=\"#e2701a\"/><text x=\"444\" y=\"86\" font-size=\"24\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"start\">Zähler</text><line x1=\"436\" y1=\"110\" x2=\"352\" y2=\"112\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><polygon points=\"352,112 362.0,107.5 362.2,116.0\" fill=\"#e2701a\"/><text x=\"444\" y=\"118\" font-size=\"24\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"start\">Bruchstrich</text><line x1=\"436\" y1=\"146\" x2=\"352\" y2=\"142\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><polygon points=\"352,142 362.3,138.2 361.9,146.8\" fill=\"#e2701a\"/><text x=\"444\" y=\"154\" font-size=\"24\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"start\">Nenner</text></svg>",
+   "bildAlt": "Links eine Pizza aus 8 gleich großen Stücken, 3 Stücke sind blau. Rechts der Bruch 3/8 mit Pfeilen: oben der Zähler 3, in der Mitte der Bruchstrich, unten der Nenner 8."
+  },
+  {
+   "titel": "Die wichtigsten Fachbegriffe",
+   "text": "Diese Wörter brauchst du in der ganzen Arbeit. Du sollst sie erklären und richtig verwenden können.\n\n- **echter Bruch**: Der Zähler ist kleiner als der Nenner. Der Bruch ist kleiner als 1, zum Beispiel 3/4.\n- **unechter Bruch**: Der Zähler ist größer als der Nenner. Der Bruch ist größer als 1, zum Beispiel 7/4.\n- **gemischte Zahl**: eine natürliche Zahl und ein echter Bruch zusammen, zum Beispiel 2 3/4.\n- **erweitern**: Zähler und Nenner mit derselben Zahl malnehmen. Diese Zahl heißt **Erweiterungszahl**. Beispiel: 3/4 = 6/8, die Erweiterungszahl ist 2.\n- **kürzen**: Zähler und Nenner durch dieselbe Zahl teilen. Diese Zahl heißt **Kürzungszahl**. Beispiel: 6/8 = 3/4, die Kürzungszahl ist 2.\n- **vollständig gekürzt**: Zähler und Nenner haben keinen gemeinsamen Teiler außer 1, zum Beispiel 3/4.\n- **gleichnamig**: Die Brüche haben denselben Nenner (2/9 und 5/9). **ungleichnamig**: Die Nenner sind verschieden (2/3 und 3/5).\n- **Hauptnenner**: der kleinste gemeinsame Nenner. Für 1/4 und 1/6 ist es 12.\n\nBeim Erweitern und Kürzen bleibt der Wert gleich. Nur die Teile werden feiner oder gröber, wie im Bild.\n\nBrüche wie 4/4 oder 8/4 sind besondere Brüche: 4/4 stellt die natürliche Zahl 1 dar, 8/4 die natürliche Zahl 2.",
+   "merke": "Erweitern heißt mal, kürzen heißt geteilt, immer bei Zähler und Nenner. Der Wert bleibt gleich.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 164\" width=\"640\" height=\"164\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"164\" fill=\"#ffffff\"/><rect x=\"100.0\" y=\"20\" width=\"130.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"230.0\" y=\"20\" width=\"130.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"20\" width=\"130.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"490.0\" y=\"20\" width=\"130.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"33.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"36.2\" y1=\"38.0\" x2=\"59.8\" y2=\"38.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"48\" y=\"61.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><rect x=\"100.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"165.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"230.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"295.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"425.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"490.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"555.0\" y=\"90\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"103.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">6</text><line x1=\"36.2\" y1=\"108.0\" x2=\"59.8\" y2=\"108.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"48\" y=\"131.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">8</text></svg>",
+   "bildAlt": "Zwei gleich lange Streifen. Oben 3/4, unten 6/8. Bei beiden ist gleich viel blau."
+  },
+  {
+   "titel": "Anteile ablesen",
+   "text": "So liest du einen Anteil an einer Figur ab:\n\n- Prüfe zuerst: Sind alle Teile gleich groß? Nur dann darfst du zählen.\n- Zähle alle Teile. Das ist der **Nenner**.\n- Zähle die gefärbten Teile. Das ist der **Zähler**.\n\nBeispiel: Das Rechteck im Bild hat 3 Reihen mit je 4 Kästchen. Das sind 3 · 4 = 12 Kästchen. 5 Kästchen sind blau. Der blaue **Anteil** ist 5/12. Die anderen 7 Kästchen sind weiß. Der weiße Anteil ist 7/12.\n\nEs ist egal, wo die gefärbten Teile liegen. Sie müssen nicht nebeneinander liegen. Es zählt nur, wie viele es sind.\n\nDu kannst einen Anteil auch selbst markieren. Du sollst 3/4 von 12 Kästchen färben. Teile zuerst: 12 : 4 = 3. Ein Viertel sind 3 Kästchen. Drei Viertel sind 3 · 3 = 9 Kästchen.",
+   "merke": "Nenner = Zahl aller gleich großen Teile, Zähler = Zahl der gefärbten Teile.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 140\" width=\"180\" height=\"140\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"180\" height=\"140\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"10\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"10\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"50\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"50\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"90\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Ein Rechteck aus 3 Reihen mit je 4 Kästchen. 5 Kästchen sind blau, sie liegen verteilt. 7 Kästchen sind weiß."
+  },
+  {
+   "titel": "Was fehlt zum Ganzen?",
+   "text": "Ein Ganzes besteht aus allen seinen Teilen. Bei Achteln sind das 8/8, bei Fünfteln 5/5. Darum gilt: 8/8 = 1 und 5/5 = 1.\n\nIm Bild ist 3/8 des Streifens blau. Bis zum ganzen Streifen fehlen die 5 weißen Teile. Es fehlen also 5/8.\n\nDie Regel: Der **Nenner bleibt gleich**. Der neue Zähler ist **Nenner minus Zähler**.\nBei 3/8 rechnest du 8 − 3 = 5. Es fehlen 5/8.\nProbe: 3/8 und 5/8 sind zusammen 8/8, also ein Ganzes.\n\nWeitere Beispiele:\n\n- Bei 2/5 fehlen 3/5, denn 5 − 2 = 3.\n- Bei 7/10 fehlen 3/10, denn 10 − 7 = 3.\n- Bei 5/12 fehlen 7/12, denn 12 − 5 = 7.\n\nIm Bild siehst du es sofort: Der weiße Teil ist genau das, was zum Ganzen fehlt.",
+   "merke": "Was zum Ganzen fehlt: Nenner minus Zähler rechnen, der Nenner bleibt gleich.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 94\" width=\"640\" height=\"94\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"94\" fill=\"#ffffff\"/><rect x=\"100.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"165.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"230.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"295.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"425.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"490.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"555.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"33.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"36.2\" y1=\"38.0\" x2=\"59.8\" y2=\"38.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"48\" y=\"61.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">8</text></svg>",
+   "bildAlt": "Ein Streifen aus 8 gleich großen Teilen. 3 Teile sind blau, 5 Teile sind weiß. Links steht 3/8."
+  },
+  {
+   "titel": "Mehrere Ganze: Anteile größer als 1",
+   "text": "Manchmal reicht ein Ganzes nicht. Im Bild liegen 3 gleich große Pizzen. Jede ist in 4 Stücke geteilt. Zwei Pizzen sind ganz blau, von der dritten sind 3 Stücke blau.\n\nDas kannst du auf zwei Arten aufschreiben:\n\n- als **gemischte Zahl**: 2 ganze Pizzen und 3/4 Pizza, also 2 3/4 Pizzen.\n- als **unechter Bruch**: Zähle alle Viertel. 2 ganze Pizzen sind 2 · 4 = 8 Viertel. Dazu kommen 3 Viertel. Das sind 11 Viertel, also 11/4.\n\n2 3/4 liest man „zwei drei Viertel“ und meint 2 + 3/4. Beide Schreibweisen bedeuten dasselbe: 2 3/4 = 11/4.\n\nAchte auf den Nenner. Er sagt, in wie viele Stücke **eine** Pizza geteilt ist. Er ist nicht die Zahl aller Stücke auf dem Tisch. 11/12 wäre falsch, denn 11/12 ist weniger als eine Pizza.\n\nBeim Tippen: Die gemischte Zahl 2 3/4 hat drei Felder (2, 3 und 4). 23/4 wäre eine ganz andere Zahl.",
+   "merke": "Bei mehreren Ganzen zählt der Nenner die Teile eines Ganzen. Für den unechten Bruch zählst du alle gefärbten Teile.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 170\" width=\"530\" height=\"170\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"530\" height=\"170\" fill=\"#ffffff\"/><path d=\"M95,85 L95.0,15.0 A70,70 0 0 1 165.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L165.0,85.0 A70,70 0 0 1 95.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L95.0,155.0 A70,70 0 0 1 25.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L25.0,85.0 A70,70 0 0 1 95.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,15.0 A70,70 0 0 1 335.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L335.0,85.0 A70,70 0 0 1 265.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,155.0 A70,70 0 0 1 195.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L195.0,85.0 A70,70 0 0 1 265.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,15.0 A70,70 0 0 1 505.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L505.0,85.0 A70,70 0 0 1 435.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,155.0 A70,70 0 0 1 365.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L365.0,85.0 A70,70 0 0 1 435.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Drei gleich große Pizzen, jede in 4 Stücke geteilt. Die ersten beiden sind ganz blau, von der dritten sind 3 Stücke blau."
+  },
+  {
+   "titel": "Typische Fehler beim Ablesen",
+   "text": "Diese Fehler passieren oft. Wenn du sie kennst, passieren sie dir nicht.\n\n- Die Teile sind nicht gleich groß. Dann darfst du nicht einfach zählen. Im Bild ist der blaue Teil nicht 1/3, sondern die Hälfte.\n- Der Nenner zählt nur die weißen Teile. Falsch! Der Nenner zählt alle Teile. Bei 3 blauen und 5 weißen Teilen ist der blaue Anteil 3/8, nicht 3/5.\n- Zähler und Nenner sind vertauscht. 3 von 8 Teilen sind 3/8, nicht 8/3.\n- Beim Fehlenden wird der Nenner verändert. Bei 3/8 fehlen 5/8, nicht 3/5.\n- Bei mehreren Pizzen ist der Nenner zu groß. Der Nenner zählt nur die Stücke einer Pizza.\n- Die gemischte Zahl wird falsch getippt. 2 3/4 sind drei Felder, nicht 23/4.",
+   "merke": "Erst prüfen, ob alle Teile gleich groß sind. Dann zählen: alle Teile unten, gefärbte Teile oben.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 130\" width=\"520\" height=\"130\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"520\" height=\"130\" fill=\"#ffffff\"/><rect x=\"20.0\" y=\"20\" width=\"120.0\" height=\"90\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"140.0\" y=\"20\" width=\"120.0\" height=\"90\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"260.0\" y=\"20\" width=\"240.0\" height=\"90\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2.5\"/></svg>",
+   "bildAlt": "Ein Rechteck, in 3 Teile geteilt. Die beiden linken Teile sind schmal, der rechte Teil ist so breit wie beide zusammen. Der rechte Teil ist blau."
+  }
+ ],
+ "aufgaben": [
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Fachbegriffe",
+   "frage": "Ergänze die Fachwörter. Setze die Wörter ein.",
+   "text": "Im Bruch 5/9 steht die 5 über dem Strich. Sie ist der {{Zähler}}.\nDie 9 steht unter dem Strich. Sie ist der {{Nenner}}.\nDer Strich in der Mitte heißt {{Bruchstrich}}.",
+   "info": "Oben steht der Zähler 5: Er zählt, wie viele Teile gemeint sind. Unten steht der Nenner 9: Das Ganze ist in 9 gleich große Teile geteilt. Dazwischen steht der Bruchstrich.",
+   "wortbank": [
+    "Zähler",
+    "Nenner",
+    "Bruchstrich",
+    "Hauptnenner",
+    "Ganzes"
+   ],
+   "lesen": "Was ist ein Bruch? Zähler, Nenner, Bruchstrich"
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "A – Fachbegriffe",
+   "frage": "Was bedeutet das Wort? Ordne zu.",
+   "info": "Bei 3/4 von einer Pizza ist 3/4 der Anteil. Der Nenner 4 nennt die Stücke (Viertel), der Zähler 3 zählt, wie viele Stücke gemeint sind. Der Bruchstrich trennt die beiden und bedeutet „geteilt durch“: 3/4 = 3 : 4. Kein Fachwort zählt nur die weißen Teile.",
+   "paare": [
+    [
+     "Zähler",
+     "zählt, wie viele Teile gemeint sind"
+    ],
+    [
+     "Nenner",
+     "nennt, in wie viele gleich große Teile das Ganze geteilt ist"
+    ],
+    [
+     "Bruchstrich",
+     "trennt Zähler und Nenner und bedeutet „geteilt durch“"
+    ],
+    [
+     "Anteil",
+     "der Bruch, der sagt, welcher Teil vom Ganzen gemeint ist"
+    ]
+   ],
+   "extra": [
+    "zählt nur die weißen Teile"
+   ],
+   "lesen": "Was ist ein Bruch? Zähler, Nenner, Bruchstrich"
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "A – Fachbegriffe",
+   "frage": "Welche Erklärung passt zu welchem Fachwort? Ordne zu.",
+   "tipp": "Denke an „gleicher Name“: Der Nenner gibt dem Bruch seinen Namen (Viertel, Achtel …).",
+   "info": "Erweitern: mal, kürzen: geteilt, beides immer bei Zähler und Nenner. Gleichnamig: gleicher Nenner (2/9 und 5/9), ungleichnamig: verschiedene Nenner (1/2 und 1/3). Der Hauptnenner ist der kleinste gemeinsame Nenner. Nur den Nenner zu ändern ist immer falsch, weil sich dann der Wert ändert.",
+   "paare": [
+    [
+     "erweitern",
+     "Zähler und Nenner mit derselben Zahl malnehmen"
+    ],
+    [
+     "kürzen",
+     "Zähler und Nenner durch dieselbe Zahl teilen"
+    ],
+    [
+     "gleichnamig",
+     "Die Brüche haben denselben Nenner."
+    ],
+    [
+     "ungleichnamig",
+     "Die Brüche haben verschiedene Nenner."
+    ],
+    [
+     "Hauptnenner",
+     "der kleinste gemeinsame Nenner"
+    ]
+   ],
+   "extra": [
+    "nur den Nenner mit einer Zahl malnehmen"
+   ],
+   "lesen": "Die wichtigsten Fachbegriffe"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Fachbegriffe",
+   "frage": "Lea rechnet: 4/10 = 2/5. Was hat sie gemacht?",
+   "info": "Aus 4/10 wird 2/5: Zähler und Nenner werden durch 2 geteilt (4 : 2 = 2, 10 : 2 = 5). Teilen heißt kürzen, die 2 ist die Kürzungszahl. Der Wert bleibt gleich.",
+   "antworten": [
+    "Sie hat gekürzt. Die Kürzungszahl ist 2.",
+    "Sie hat erweitert. Die Erweiterungszahl ist 2.",
+    "Sie hat gekürzt. Die Kürzungszahl ist 5.",
+    "Sie hat den Hauptnenner gesucht."
+   ],
+   "richtig": 0,
+   "lesen": "Die wichtigsten Fachbegriffe"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Fachbegriffe",
+   "frage": "Gib die Erweiterungszahl und die Kürzungszahl an.",
+   "text": "a) 5/6 = 20/24. Die Erweiterungszahl ist {{4}}.\nb) 18/24 = 3/4. Die Kürzungszahl ist {{6}}.",
+   "tipp": "Vergleiche die beiden Nenner. Wie oft passt der kleine Nenner in den großen?",
+   "info": "a) 20 : 5 = 4 und 24 : 6 = 4. Zähler und Nenner wurden mal 4 genommen, die Erweiterungszahl ist 4. b) 18 : 3 = 6 und 24 : 4 = 6. Zähler und Nenner wurden durch 6 geteilt, die Kürzungszahl ist 6.",
+   "lesen": "Die wichtigsten Fachbegriffe"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Fachbegriffe",
+   "frage": "Welche Brüche sind gleichnamig mit 4/7? Es können mehrere Antworten richtig sein.",
+   "info": "Gleichnamig heißt: gleicher Nenner. 2/7 und 6/7 haben wie 4/7 den Nenner 7. 4/9 hat nur denselben Zähler. 7/4 ist vertauscht. 8/14 hat zwar denselben Wert wie 4/7, aber einen anderen Nenner.",
+   "antworten": [
+    "2/7",
+    "6/7",
+    "4/9",
+    "7/4",
+    "8/14"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "lesen": "Die wichtigsten Fachbegriffe"
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "A – Fachbegriffe",
+   "frage": "Bei einem echten Bruch ist der Zähler größer als der Nenner.",
+   "info": "Falsch. Bei einem echten Bruch ist der Zähler kleiner als der Nenner, zum Beispiel 3/4. Der Bruch ist dann kleiner als 1. Ist der Zähler größer als der Nenner (7/4), heißt der Bruch unechter Bruch.",
+   "richtig": false,
+   "lesen": "Die wichtigsten Fachbegriffe"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Fachbegriffe",
+   "frage": "Welche Zahl ist der Hauptnenner von 1/2 und 1/3?",
+   "tipp": "Der Hauptnenner muss durch beide Nenner teilbar sein. Und er soll möglichst klein sein.",
+   "info": "Der Hauptnenner ist der kleinste gemeinsame Nenner. Gemeinsame Nenner von 2 und 3 sind 6, 12, 18 … Der kleinste ist 6. 12 geht auch, ist aber nicht der kleinste. 5 ist falsch: Nenner addiert man nicht. 3 ist nicht durch 2 teilbar.",
+   "antworten": [
+    "6",
+    "5",
+    "12",
+    "3"
+   ],
+   "richtig": 0,
+   "lesen": "Die wichtigsten Fachbegriffe"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Fachbegriffe",
+   "frage": "Pizzen werden gerecht verteilt. Wie viel Pizza bekommt jedes Kind? Schreibe als Bruch.",
+   "text": "a) 5 Pizzen für 6 Kinder: {{5}}/{{6}} Pizza\nb) 4 Pizzen für 5 Kinder: {{4}}/{{5}} Pizza",
+   "tipp": "Denke daran, was der Bruchstrich bedeutet.",
+   "info": "Den Bruchstrich kann man als „geteilt durch“ lesen. a) 5 : 6 = 5/6. Jede Pizza wird in 6 Stücke geteilt, jedes Kind bekommt von jeder Pizza 1 Stück, also 5 Sechstel. b) 4 : 5 = 4/5.",
+   "lesen": "Was ist ein Bruch? Zähler, Nenner, Bruchstrich"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Anteile ablesen und markieren",
+   "frage": "Die Pizza ist in gleich große Stücke geteilt. Gib die Anteile als Bruch an.",
+   "text": "a) blau: {{5}}/{{7}}\nb) weiß: {{2}}/{{7}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 170\" width=\"190\" height=\"170\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"190\" height=\"170\" fill=\"#ffffff\"/><path d=\"M95,85 L95.0,15.0 A70,70 0 0 1 149.7,41.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L149.7,41.4 A70,70 0 0 1 163.2,100.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L163.2,100.6 A70,70 0 0 1 125.4,148.1 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L125.4,148.1 A70,70 0 0 1 64.6,148.1 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L64.6,148.1 A70,70 0 0 1 26.8,100.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L26.8,100.6 A70,70 0 0 1 40.3,41.4 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L40.3,41.4 A70,70 0 0 1 95.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Eine runde Pizza, in gleich große Stücke geteilt. Einige Stücke sind blau, die anderen weiß. Wie viele Stücke blau sind, siehst du im Bild.",
+   "info": "Die Pizza hat 7 gleich große Stücke, der Nenner ist 7. 5 Stücke sind blau: 5/7. 2 Stücke sind weiß: 2/7. Zusammen sind es 7/7, also die ganze Pizza."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Anteile ablesen und markieren",
+   "frage": "Welcher Anteil des Rechtecks ist blau? Schreibe als Bruch.",
+   "text": "blau: {{7}}/{{15}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 140\" width=\"220\" height=\"140\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"220\" height=\"140\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"10\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"50\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"50\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"90\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"90\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Ein Rechteck aus Kästchen. Einige Kästchen sind blau, sie liegen verteilt. Wie viele es sind, siehst du im Bild.",
+   "tipp": "Zähle alle Kästchen geschickt: Reihen mal Kästchen pro Reihe.",
+   "info": "Das Rechteck hat 3 Reihen mit je 5 Kästchen, also 3 · 5 = 15 Kästchen. 7 davon sind blau. Der blaue Anteil ist 7/15. Es ist egal, dass die blauen Kästchen verteilt liegen."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Anteile ablesen und markieren",
+   "frage": "Das Sechseck besteht aus gleich großen Dreiecken. Welcher Anteil ist blau, welcher weiß?",
+   "text": "a) blau: {{5}}/{{6}}\nb) weiß: {{1}}/{{6}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 205\" width=\"230\" height=\"205\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"230\" height=\"205\" fill=\"#ffffff\"/><polygon points=\"115.0,102.3 67.5,20.0 162.5,20.0\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2.5\"/><polygon points=\"115.0,102.3 162.5,20.0 210.0,102.3\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2.5\"/><polygon points=\"115.0,102.3 210.0,102.3 162.5,184.5\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2.5\"/><polygon points=\"115.0,102.3 162.5,184.5 67.5,184.5\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2.5\"/><polygon points=\"115.0,102.3 67.5,184.5 20.0,102.3\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2.5\"/><polygon points=\"115.0,102.3 20.0,102.3 67.5,20.0\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2.5\"/></svg>",
+   "bildAlt": "Ein Sechseck aus gleich großen Dreiecken. Einige Dreiecke sind blau. Wie viele es sind, siehst du im Bild.",
+   "info": "Das Sechseck besteht aus 6 gleich großen Dreiecken. 5 sind blau: 5/6. 1 Dreieck ist weiß: 1/6."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Anteile ablesen und markieren",
+   "frage": "Welches Bild zeigt 3/8? Der blaue Teil soll 3/8 der Pizza sein.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 200\" width=\"700\" height=\"200\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"700\" height=\"200\" fill=\"#ffffff\"/><path d=\"M95,85 L95.0,15.0 A70,70 0 0 1 144.5,35.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L144.5,35.5 A70,70 0 0 1 165.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L165.0,85.0 A70,70 0 0 1 144.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L144.5,134.5 A70,70 0 0 1 95.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L95.0,155.0 A70,70 0 0 1 45.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L45.5,134.5 A70,70 0 0 1 25.0,85.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L25.0,85.0 A70,70 0 0 1 45.5,35.5 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L45.5,35.5 A70,70 0 0 1 95.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"95\" y=\"190\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">A</text><path d=\"M265,85 L265.0,15.0 A70,70 0 0 1 302.8,26.1 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L302.8,26.1 A70,70 0 0 1 328.7,55.9 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L328.7,55.9 A70,70 0 0 1 334.3,95.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L334.3,95.0 A70,70 0 0 1 317.9,130.8 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L317.9,130.8 A70,70 0 0 1 284.7,152.2 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L284.7,152.2 A70,70 0 0 1 245.3,152.2 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L245.3,152.2 A70,70 0 0 1 212.1,130.8 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L212.1,130.8 A70,70 0 0 1 195.7,95.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L195.7,95.0 A70,70 0 0 1 201.3,55.9 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L201.3,55.9 A70,70 0 0 1 227.2,26.1 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L227.2,26.1 A70,70 0 0 1 265.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"265\" y=\"190\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">B</text><path d=\"M435,85 L435.0,15.0 A70,70 0 0 1 484.5,35.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L484.5,35.5 A70,70 0 0 1 505.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L505.0,85.0 A70,70 0 0 1 484.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L484.5,134.5 A70,70 0 0 1 435.0,155.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,155.0 A70,70 0 0 1 385.5,134.5 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L385.5,134.5 A70,70 0 0 1 365.0,85.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L365.0,85.0 A70,70 0 0 1 385.5,35.5 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L385.5,35.5 A70,70 0 0 1 435.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"435\" y=\"190\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">C</text><path d=\"M605,85 L605.0,15.0 A70,70 0 0 1 675.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M605,85 L675.0,85.0 A70,70 0 0 1 605.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M605,85 L605.0,155.0 A70,70 0 0 1 535.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M605,85 L535.0,85.0 A70,70 0 0 1 605.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"605\" y=\"190\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">D</text></svg>",
+   "bildAlt": "Vier Pizzen A, B, C und D. Sie sind in verschieden viele gleich große Stücke geteilt. Einige Stücke sind blau.",
+   "info": "3/8 heißt: 8 gleich große Stücke, 3 davon blau. Das ist Bild C. Bei A sind 5 von 8 Stücken blau (5/8), nur der weiße Teil ist 3/8. Bei B sind 3 von 11 Stücken blau (3/11). Bei D sind 3 von 4 Stücken blau (3/4).",
+   "antworten": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "richtig": 2,
+   "mischen": false
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Anteile ablesen und markieren",
+   "frage": "In welchen Bildern ist 2/3 des Rechtecks blau? Es können mehrere Antworten richtig sein.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 666 138\" width=\"666\" height=\"138\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"666\" height=\"138\" fill=\"#ffffff\"/><rect x=\"20\" y=\"20\" width=\"34\" height=\"34\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"54\" y=\"20\" width=\"34\" height=\"34\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"88\" y=\"20\" width=\"34\" height=\"34\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"71.0\" y=\"124\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">A</text><rect x=\"172\" y=\"20\" width=\"34\" height=\"34\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"206\" y=\"20\" width=\"34\" height=\"34\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"240\" y=\"20\" width=\"34\" height=\"34\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"172\" y=\"54\" width=\"34\" height=\"34\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"206\" y=\"54\" width=\"34\" height=\"34\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"240\" y=\"54\" width=\"34\" height=\"34\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"223.0\" y=\"124\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">B</text><rect x=\"324\" y=\"20\" width=\"34\" height=\"34\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"358\" y=\"20\" width=\"34\" height=\"34\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"392\" y=\"20\" width=\"34\" height=\"34\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"426\" y=\"20\" width=\"34\" height=\"34\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"460\" y=\"20\" width=\"34\" height=\"34\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"409.0\" y=\"124\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">C</text><rect x=\"544\" y=\"20\" width=\"34\" height=\"34\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"578\" y=\"20\" width=\"34\" height=\"34\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"612\" y=\"20\" width=\"34\" height=\"34\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"595.0\" y=\"124\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">D</text></svg>",
+   "bildAlt": "Vier Rechtecke A, B, C und D aus gleich großen Kästchen. In jedem sind einige Kästchen blau.",
+   "tipp": "Zähle bei jedem Bild alle Kästchen und die blauen Kästchen.",
+   "info": "A: 2 von 3 Kästchen sind blau, also 2/3. B: 4 von 6 Kästchen sind blau. Jede Spalte ist ein Drittel, 2 von 3 Spalten sind blau. Also ist auch hier 2/3 blau (4/6 = 2/3). C zeigt 2/5. D zeigt 1/3, dort ist nur der weiße Teil 2/3.",
+   "antworten": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "mischen": false
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Anteile ablesen und markieren",
+   "frage": "Das Rechteck hat 24 Kästchen. Wie viele Kästchen musst du färben?",
+   "text": "a) 3/8 des Rechtecks: {{9}} Kästchen\nb) 5/6 des Rechtecks: {{20}} Kästchen\nc) 1/4 des Rechtecks: {{6}} Kästchen",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 180\" width=\"260\" height=\"180\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"260\" height=\"180\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"10\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"10\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"10\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"10\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"210\" y=\"10\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"210\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"210\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"210\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Ein leeres Rechteck aus 4 Reihen mit je 6 Kästchen.",
+   "tipp": "Teile zuerst die 24 Kästchen durch den Nenner. So weißt du, wie viele Kästchen ein Teil sind.",
+   "info": "Erst durch den Nenner teilen, dann mal den Zähler nehmen. a) 24 : 8 = 3, 3 · 3 = 9. b) 24 : 6 = 4, 4 · 5 = 20. c) 24 : 4 = 6, 6 · 1 = 6."
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "B – Anteile ablesen und markieren",
+   "frage": "Das Rechteck hat 3 Teile, 1 Teil ist blau. Also ist 1/3 des Rechtecks blau.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 130\" width=\"520\" height=\"130\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"520\" height=\"130\" fill=\"#ffffff\"/><rect x=\"20.0\" y=\"20\" width=\"240.0\" height=\"90\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"260.0\" y=\"20\" width=\"120.0\" height=\"90\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"380.0\" y=\"20\" width=\"120.0\" height=\"90\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2.5\"/></svg>",
+   "bildAlt": "Ein Rechteck, in 3 Teile geteilt. Ein Teil ist blau. Wie groß die Teile sind, siehst du im Bild.",
+   "info": "Falsch. Die 3 Teile sind nicht gleich groß. Der linke Teil ist so breit wie die beiden anderen zusammen. Teilt man ihn in der Mitte, hat das Rechteck 4 gleich große Teile. Der blaue Teil ist also 1/4 des Rechtecks.",
+   "richtig": false,
+   "lesen": [
+    "Anteile ablesen",
+    "Typische Fehler beim Ablesen"
+   ]
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "B – Anteile ablesen und markieren",
+   "frage": "Der weiße Anteil des Rechtecks ist 11/16.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 180\" width=\"180\" height=\"180\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"180\" height=\"180\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"10\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"10\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"50\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"90\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"130\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"130\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Ein Rechteck aus Kästchen. Einige Kästchen sind blau, die anderen weiß. Wie viele es sind, siehst du im Bild.",
+   "info": "Richtig. Das Rechteck hat 4 · 4 = 16 Kästchen. 5 sind blau, 11 sind weiß. Der weiße Anteil ist 11/16, der blaue 5/16.",
+   "richtig": true
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Anteile ablesen und markieren",
+   "frage": "Welcher Anteil jeder Pizza ist blau? Schreibe als Bruch.",
+   "text": "a) Pizza A: {{7}}/{{10}}\nb) Pizza B: {{5}}/{{12}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"360\" height=\"200\" fill=\"#ffffff\"/><path d=\"M95,85 L95.0,15.0 A70,70 0 0 1 136.1,28.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L136.1,28.4 A70,70 0 0 1 161.6,63.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L161.6,63.4 A70,70 0 0 1 161.6,106.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L161.6,106.6 A70,70 0 0 1 136.1,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L136.1,141.6 A70,70 0 0 1 95.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L95.0,155.0 A70,70 0 0 1 53.9,141.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L53.9,141.6 A70,70 0 0 1 28.4,106.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L28.4,106.6 A70,70 0 0 1 28.4,63.4 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L28.4,63.4 A70,70 0 0 1 53.9,28.4 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L53.9,28.4 A70,70 0 0 1 95.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"95\" y=\"190\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">A</text><path d=\"M265,85 L265.0,15.0 A70,70 0 0 1 300.0,24.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L300.0,24.4 A70,70 0 0 1 325.6,50.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L325.6,50.0 A70,70 0 0 1 335.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L335.0,85.0 A70,70 0 0 1 325.6,120.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L325.6,120.0 A70,70 0 0 1 300.0,145.6 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L300.0,145.6 A70,70 0 0 1 265.0,155.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,155.0 A70,70 0 0 1 230.0,145.6 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L230.0,145.6 A70,70 0 0 1 204.4,120.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L204.4,120.0 A70,70 0 0 1 195.0,85.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L195.0,85.0 A70,70 0 0 1 204.4,50.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L204.4,50.0 A70,70 0 0 1 230.0,24.4 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L230.0,24.4 A70,70 0 0 1 265.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"265\" y=\"190\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">B</text></svg>",
+   "bildAlt": "Zwei Pizzen A und B, jede in gleich große Stücke geteilt. Einige Stücke sind blau. Wie viele Stücke blau sind, siehst du im Bild.",
+   "info": "Pizza A hat 10 Stücke, 7 sind blau: 7/10. Pizza B hat 12 Stücke, 5 sind blau: 5/12."
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "B – Anteile ablesen und markieren",
+   "frage": "Welcher Bruch gehört zu welchem Streifen? Ordne zu. Achte auf den blauen Teil.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 304\" width=\"640\" height=\"304\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"304\" fill=\"#ffffff\"/><rect x=\"100.0\" y=\"20\" width=\"104.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"204.0\" y=\"20\" width=\"104.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"308.0\" y=\"20\" width=\"104.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"412.0\" y=\"20\" width=\"104.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"516.0\" y=\"20\" width=\"104.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"48.0\" font-size=\"26\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">A</text><rect x=\"100.0\" y=\"90\" width=\"74.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"174.3\" y=\"90\" width=\"74.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"248.6\" y=\"90\" width=\"74.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"322.9\" y=\"90\" width=\"74.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"397.1\" y=\"90\" width=\"74.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"471.4\" y=\"90\" width=\"74.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"545.7\" y=\"90\" width=\"74.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"118.0\" font-size=\"26\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">B</text><rect x=\"100.0\" y=\"160\" width=\"86.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"186.7\" y=\"160\" width=\"86.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"273.3\" y=\"160\" width=\"86.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"160\" width=\"86.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"446.7\" y=\"160\" width=\"86.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"533.3\" y=\"160\" width=\"86.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"188.0\" font-size=\"26\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">C</text><rect x=\"100.0\" y=\"230\" width=\"130.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"230.0\" y=\"230\" width=\"130.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"230\" width=\"130.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"490.0\" y=\"230\" width=\"130.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"258.0\" font-size=\"26\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">D</text></svg>",
+   "bildAlt": "Vier gleich lange Streifen A, B, C und D. Jeder ist in gleich große Teile geteilt, einige Teile sind blau.",
+   "info": "A: 5 Teile, 3 blau, also 3/5. B: 7 Teile, 2 blau, also 2/7. C: 6 Teile, 5 blau, also 5/6. D: 4 Teile, 1 blau, also 1/4. 2/5 ist bei A der weiße Teil, 5/3 hat Zähler und Nenner vertauscht.",
+   "paare": [
+    [
+     "Streifen A",
+     "3/5"
+    ],
+    [
+     "Streifen B",
+     "2/7"
+    ],
+    [
+     "Streifen C",
+     "5/6"
+    ],
+    [
+     "Streifen D",
+     "1/4"
+    ]
+   ],
+   "extra": [
+    "2/5",
+    "5/3"
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Was fehlt zum Ganzen?",
+   "frage": "Welcher Anteil fehlt noch, bis der ganze Streifen blau ist?",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 94\" width=\"640\" height=\"94\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"94\" fill=\"#ffffff\"/><rect x=\"100.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"165.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"230.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"295.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"425.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"490.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"555.0\" y=\"20\" width=\"65.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Ein Streifen aus gleich großen Teilen. Einige Teile sind blau, der Rest ist weiß. Wie viele es sind, siehst du im Bild.",
+   "info": "Der Streifen hat 8 gleich große Teile. 7 sind blau, 1 ist weiß. Der Nenner bleibt 8, der Zähler ist 8 − 7 = 1. Es fehlt 1/8. 7/8 ist der blaue Teil, bei 1/7 und 8/7 stimmt der Nenner nicht.",
+   "antworten": [
+    "1/8",
+    "7/8",
+    "1/7",
+    "8/7"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Was fehlt zum Ganzen?",
+   "frage": "Wie viel fehlt zum Ganzen? Schreibe als Bruch. Der Nenner bleibt gleich.",
+   "text": "a) Bei 1/7 fehlt zum Ganzen: {{6}}/{{7}}\nb) Bei 9/10 fehlt zum Ganzen: {{1}}/{{10}}\nc) Bei 11/12 fehlt zum Ganzen: {{1}}/{{12}}",
+   "info": "Rechne Nenner minus Zähler. 7 − 1 = 6, also 6/7. 10 − 9 = 1, also 1/10. 12 − 11 = 1, also 1/12."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Was fehlt zum Ganzen?",
+   "frage": "Von einer Torte sind 3/11 gegessen. Welcher Anteil der Torte ist noch da?",
+   "info": "Die ganze Torte sind 11/11. Gegessen sind 3/11. Noch da sind 11 − 3 = 8 Stücke, also 8/11. Der Nenner bleibt 11. Bei 3/8 wurde 11 − 3 als Nenner genommen. 8/3 ist vertauscht. 3/11 ist der gegessene Teil.",
+   "antworten": [
+    "8/11",
+    "3/8",
+    "8/3",
+    "3/11"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "C – Was fehlt zum Ganzen?",
+   "frage": "Von 2/3 bis zu einem Ganzen fehlt 1/3.",
+   "info": "Richtig. 3 − 2 = 1, also fehlt 1/3. Probe: 2/3 und 1/3 sind zusammen 3/3, also ein Ganzes.",
+   "richtig": true
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "C – Was fehlt zum Ganzen?",
+   "frage": "Tim rechnet 7 − 3 = 4. Dann sagt er: Bei 3/7 fehlen 3/4 zum Ganzen.",
+   "info": "Falsch. Die 4 ist der neue Zähler, nicht der neue Nenner. Der Nenner bleibt 7. Bei 3/7 fehlen 4/7 zum Ganzen.",
+   "richtig": false,
+   "lesen": [
+    "Was fehlt zum Ganzen?",
+    "Typische Fehler beim Ablesen"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Was fehlt zum Ganzen?",
+   "frage": "Das große Dreieck besteht aus gleich großen kleinen Dreiecken. Wie viel fehlt, bis das ganze Dreieck blau ist?",
+   "text": "a) Es fehlen {{5}} kleine Dreiecke.\nb) Das sind {{5}}/{{9}} des großen Dreiecks.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 248\" width=\"280\" height=\"248\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"280\" height=\"248\" fill=\"#ffffff\"/><polygon points=\"140.0,20.0 100.0,89.3 180.0,89.3\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"100.0,89.3 60.0,158.6 140.0,158.6\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"100.0,89.3 180.0,89.3 140.0,158.6\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"180.0,89.3 140.0,158.6 220.0,158.6\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"60.0,158.6 20.0,227.8 100.0,227.8\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"60.0,158.6 140.0,158.6 100.0,227.8\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"140.0,158.6 100.0,227.8 180.0,227.8\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"140.0,158.6 220.0,158.6 180.0,227.8\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"220.0,158.6 180.0,227.8 260.0,227.8\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Ein großes Dreieck aus gleich großen kleinen Dreiecken. Einige kleine Dreiecke sind blau. Wie viele es sind, siehst du im Bild.",
+   "tipp": "Zähle die kleinen Dreiecke Reihe für Reihe.",
+   "info": "Das große Dreieck hat 1 + 3 + 5 = 9 kleine Dreiecke. 4 davon sind blau. Es fehlen 9 − 4 = 5 Dreiecke, das sind 5/9."
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "C – Was fehlt zum Ganzen?",
+   "frage": "Formuliere eine Regel: Wie findest du heraus, welcher Anteil zum Ganzen fehlt? Benutze die Wörter Zähler und Nenner. Gib ein Beispiel.",
+   "punkte": 3,
+   "muster": "Der Nenner bleibt gleich. Den neuen Zähler bekomme ich, wenn ich Nenner minus Zähler rechne. Beispiel: Bei 4/11 fehlen 7/11, denn 11 − 4 = 7.",
+   "kriterien": [
+    "Der Nenner bleibt gleich.",
+    "Neuer Zähler = Nenner minus Zähler.",
+    "Ein passendes Beispiel, zum Beispiel: Bei 4/11 fehlen 7/11."
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Was fehlt zum Ganzen?",
+   "frage": "Welcher Anteil fehlt noch? Schreibe als Bruch.",
+   "text": "a) Ben hat 4/5 seines Puzzles gelegt. Es fehlt noch {{1}}/{{5}}.\nb) Lena hat 8/9 ihres Buches gelesen. Es fehlt noch {{1}}/{{9}}.",
+   "info": "a) Das ganze Puzzle sind 5/5. 5 − 4 = 1, es fehlt 1/5. b) Das ganze Buch sind 9/9. 9 − 8 = 1, es fehlt 1/9."
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "C – Was fehlt zum Ganzen?",
+   "frage": "Was fehlt zum Ganzen? Ordne jedem Bruch den fehlenden Anteil zu.",
+   "info": "Der Nenner bleibt gleich, der Zähler ist Nenner minus Zähler: 4 − 1 = 3, 11 − 5 = 6, 15 − 7 = 8, 20 − 9 = 11. Bei 5/6 und 7/8 wurde Nenner minus Zähler als Nenner genommen, das ist falsch.",
+   "paare": [
+    [
+     "1/4",
+     "3/4"
+    ],
+    [
+     "5/11",
+     "6/11"
+    ],
+    [
+     "7/15",
+     "8/15"
+    ],
+    [
+     "9/20",
+     "11/20"
+    ]
+   ],
+   "extra": [
+    "5/6",
+    "7/8"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Mehrere Ganze",
+   "frage": "Ganze kann man auch als Bruch aufschreiben. Ergänze den Zähler.",
+   "text": "a) 1 = {{7}}/7\nb) 1 = {{10}}/10\nc) 2 = {{10}}/5\nd) 3 = {{12}}/4",
+   "info": "Ein Ganzes hat so viele Teile, wie der Nenner sagt: 1 = 7/7 und 1 = 10/10. Zwei Ganze in Fünfteln sind 2 · 5 = 10 Fünftel: 2 = 10/5. Drei Ganze in Vierteln sind 3 · 4 = 12 Viertel: 3 = 12/4."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Mehrere Ganze",
+   "frage": "Die blauen Stücke sind noch da. Wie viele Pizzen sind das?",
+   "text": "a) als gemischte Zahl: {{2}} {{5}}/{{8}} Pizzen\nb) als unechter Bruch: {{21}}/{{8}} Pizzen",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 170\" width=\"530\" height=\"170\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"530\" height=\"170\" fill=\"#ffffff\"/><path d=\"M95,85 L95.0,15.0 A70,70 0 0 1 144.5,35.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L144.5,35.5 A70,70 0 0 1 165.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L165.0,85.0 A70,70 0 0 1 144.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L144.5,134.5 A70,70 0 0 1 95.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L95.0,155.0 A70,70 0 0 1 45.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L45.5,134.5 A70,70 0 0 1 25.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L25.0,85.0 A70,70 0 0 1 45.5,35.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L45.5,35.5 A70,70 0 0 1 95.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,15.0 A70,70 0 0 1 314.5,35.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L314.5,35.5 A70,70 0 0 1 335.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L335.0,85.0 A70,70 0 0 1 314.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L314.5,134.5 A70,70 0 0 1 265.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,155.0 A70,70 0 0 1 215.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L215.5,134.5 A70,70 0 0 1 195.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L195.0,85.0 A70,70 0 0 1 215.5,35.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L215.5,35.5 A70,70 0 0 1 265.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,15.0 A70,70 0 0 1 484.5,35.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L484.5,35.5 A70,70 0 0 1 505.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L505.0,85.0 A70,70 0 0 1 484.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L484.5,134.5 A70,70 0 0 1 435.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,155.0 A70,70 0 0 1 385.5,134.5 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L385.5,134.5 A70,70 0 0 1 365.0,85.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L365.0,85.0 A70,70 0 0 1 385.5,35.5 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L385.5,35.5 A70,70 0 0 1 435.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Drei gleich große Pizzen, jede in gleich große Stücke geteilt. Blaue Stücke sind noch da. Wie viele es sind, siehst du im Bild.",
+   "info": "Jede Pizza hat 8 Stücke, der Nenner ist 8. 2 Pizzen sind ganz da, von der dritten 5 Stücke: 2 5/8. Als unechter Bruch: 2 · 8 = 16 Achtel, dazu 5 Achtel, das sind 21/8."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Mehrere Ganze",
+   "frage": "Jeder Streifen ist ein Ganzes. Wie viele Ganze sind blau?",
+   "text": "a) als gemischte Zahl: {{3}} {{2}}/{{3}}\nb) als unechter Bruch: {{11}}/{{3}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 304\" width=\"640\" height=\"304\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"304\" fill=\"#ffffff\"/><rect x=\"100.0\" y=\"20\" width=\"173.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"273.3\" y=\"20\" width=\"173.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"446.7\" y=\"20\" width=\"173.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"100.0\" y=\"90\" width=\"173.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"273.3\" y=\"90\" width=\"173.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"446.7\" y=\"90\" width=\"173.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"100.0\" y=\"160\" width=\"173.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"273.3\" y=\"160\" width=\"173.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"446.7\" y=\"160\" width=\"173.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"100.0\" y=\"230\" width=\"173.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"273.3\" y=\"230\" width=\"173.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"446.7\" y=\"230\" width=\"173.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Vier gleich lange Streifen. Jeder Streifen ist ein Ganzes und in gleich große Teile geteilt. Einige Teile sind blau.",
+   "tipp": "Für den unechten Bruch zählst du alle blauen Teile.",
+   "info": "Jeder Streifen hat 3 Teile (Drittel). 3 Streifen sind ganz blau, vom letzten 2 Teile: 3 2/3. Alle blauen Teile: 3 · 3 + 2 = 11, also 11/3."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Mehrere Ganze",
+   "frage": "Welche Schreibweisen passen zu den blauen Stücken? Es können mehrere Antworten richtig sein.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 170\" width=\"700\" height=\"170\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"700\" height=\"170\" fill=\"#ffffff\"/><path d=\"M95,85 L95.0,15.0 A70,70 0 0 1 165.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L165.0,85.0 A70,70 0 0 1 95.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L95.0,155.0 A70,70 0 0 1 25.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L25.0,85.0 A70,70 0 0 1 95.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,15.0 A70,70 0 0 1 335.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L335.0,85.0 A70,70 0 0 1 265.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L265.0,155.0 A70,70 0 0 1 195.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M265,85 L195.0,85.0 A70,70 0 0 1 265.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,15.0 A70,70 0 0 1 505.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L505.0,85.0 A70,70 0 0 1 435.0,155.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L435.0,155.0 A70,70 0 0 1 365.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M435,85 L365.0,85.0 A70,70 0 0 1 435.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M605,85 L605.0,15.0 A70,70 0 0 1 675.0,85.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M605,85 L675.0,85.0 A70,70 0 0 1 605.0,155.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M605,85 L605.0,155.0 A70,70 0 0 1 535.0,85.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M605,85 L535.0,85.0 A70,70 0 0 1 605.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Vier gleich große Pizzen, jede in gleich große Stücke geteilt. Einige Stücke sind blau. Wie viele es sind, siehst du im Bild.",
+   "info": "3 Pizzen sind ganz blau, von der vierten 1 Stück: 3 1/4. In Vierteln: 3 · 4 = 12, dazu 1, also 13/4. 13/16 ist falsch: Der Nenner zählt nur die Stücke einer Pizza. 31/4 ist falsch getippt: 3 1/4 heißt 3 + 1/4. 1/4 ist nur die angebrochene Pizza.",
+   "antworten": [
+    "3 1/4",
+    "13/4",
+    "13/16",
+    "31/4",
+    "1/4"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "lesen": [
+    "Mehrere Ganze: Anteile größer als 1",
+    "Typische Fehler beim Ablesen"
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Mehrere Ganze",
+   "frage": "Welche Brüche sind größer als 1? Es können mehrere Antworten richtig sein.",
+   "info": "Ein Bruch ist größer als 1, wenn der Zähler größer als der Nenner ist. Das sind die unechten Brüche: 5/3, 11/6 und 9/5. Bei 4/7, 5/9 und 6/11 ist der Zähler kleiner, das sind echte Brüche.",
+   "antworten": [
+    "5/3",
+    "11/6",
+    "9/5",
+    "4/7",
+    "5/9",
+    "6/11"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "lesen": [
+    "Mehrere Ganze: Anteile größer als 1",
+    "Die wichtigsten Fachbegriffe"
+   ]
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "D – Mehrere Ganze",
+   "frage": "1 5/6 und 11/6 sind gleich groß.",
+   "info": "Richtig. 1 Ganzes sind 6 Sechstel. Dazu kommen 5 Sechstel. 6 + 5 = 11, also 1 5/6 = 11/6.",
+   "richtig": true
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Mehrere Ganze",
+   "frage": "Jeder Kuchen hat 12 gleich große Stücke. Übrig sind 2 ganze Kuchen und 5 Stücke. Wie viel Kuchen ist übrig?",
+   "text": "a) als gemischte Zahl: {{2}} {{5}}/{{12}} Kuchen\nb) als unechter Bruch: {{29}}/{{12}} Kuchen",
+   "tipp": "Für den unechten Bruch zählst du alle übrigen Stücke.",
+   "info": "2 ganze Kuchen und 5 Zwölftel: 2 5/12. Als unechter Bruch: 2 · 12 = 24 Stücke, dazu 5 Stücke, das sind 29 Stücke, also 29/12."
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "D – Mehrere Ganze",
+   "frage": "Ben hat 2 Pizzen, jede in 4 gleiche Stücke geteilt. Es sind noch 5 Stücke da. Ben sagt: Es ist noch 5/8 Pizza da.",
+   "info": "Falsch. Eine Pizza hat 4 Stücke, der Nenner ist 4. 5 Stücke sind 5/4 Pizza, also 1 1/4 Pizza. 5/8 wäre weniger als eine Pizza. Es ist aber mehr als eine ganze Pizza da.",
+   "richtig": false,
+   "lesen": [
+    "Mehrere Ganze: Anteile größer als 1",
+    "Typische Fehler beim Ablesen"
+   ]
+  },
+  {
+   "typ": "reihenfolge",
+   "abschnitt": "D – Mehrere Ganze",
+   "frage": "Es sind 2 ganze Pizzen und 5 Stücke da. Jede Pizza hat 6 Stücke. Bringe die Schritte zum unechten Bruch in die richtige Reihenfolge.",
+   "info": "Zuerst brauchst du den Nenner: die Stücke einer Pizza (6). Dann rechnest du die ganzen Pizzen in Stücke um (2 · 6 = 12). Danach zählst du die einzelnen Stücke dazu (12 + 5 = 17). Zum Schluss schreibst du 17/6 auf. Das ist dasselbe wie 2 5/6.",
+   "schritte": [
+    "Eine Pizza hat 6 Stücke. Der Nenner ist 6.",
+    "2 ganze Pizzen sind 2 · 6 = 12 Stücke.",
+    "Dazu kommen 5 Stücke: 12 + 5 = 17 Stücke.",
+    "Ergebnis: 17/6 Pizzen"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Die blauen Stücke der Pizza sind schon gegessen. Gib die Anteile als Bruch an.",
+   "text": "a) gegessen: {{2}}/{{9}}\nb) noch da: {{7}}/{{9}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 170\" width=\"190\" height=\"170\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"190\" height=\"170\" fill=\"#ffffff\"/><path d=\"M95,85 L95.0,15.0 A70,70 0 0 1 140.0,31.4 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L140.0,31.4 A70,70 0 0 1 163.9,72.8 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L163.9,72.8 A70,70 0 0 1 155.6,120.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L155.6,120.0 A70,70 0 0 1 118.9,150.8 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L118.9,150.8 A70,70 0 0 1 71.1,150.8 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L71.1,150.8 A70,70 0 0 1 34.4,120.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L34.4,120.0 A70,70 0 0 1 26.1,72.8 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L26.1,72.8 A70,70 0 0 1 50.0,31.4 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M95,85 L50.0,31.4 A70,70 0 0 1 95.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Eine Pizza, in gleich große Stücke geteilt. Einige Stücke sind blau. Wie viele es sind, siehst du im Bild.",
+   "info": "Die Pizza hat 9 gleich große Stücke. 2 sind blau, also gegessen: 2/9. Noch da sind 9 − 2 = 7 Stücke: 7/9.",
+   "lesen": [
+    "Anteile ablesen",
+    "Was fehlt zum Ganzen?"
+   ]
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Erkläre am Bruch 4/7: Was sagt der Nenner, was sagt der Zähler?",
+   "punkte": 2,
+   "muster": "Der Nenner 7 sagt: Das Ganze ist in 7 gleich große Teile geteilt. Der Zähler 4 sagt: 4 von diesen Teilen sind gemeint.",
+   "kriterien": [
+    "Nenner 7: Das Ganze ist in 7 gleich große Teile geteilt.",
+    "Zähler 4: 4 dieser Teile sind gemeint (gefärbt)."
+   ],
+   "lesen": "Was ist ein Bruch? Zähler, Nenner, Bruchstrich"
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Welches Beispiel passt zu welchem Fachwort? Ordne zu.",
+   "info": "5/8: Zähler kleiner als Nenner, also ein echter Bruch. 8/5: Zähler größer als Nenner, also ein unechter Bruch. 2 1/3 ist eine natürliche Zahl mit einem echten Bruch, also eine gemischte Zahl. 2/5 und 4/5 haben denselben Nenner, sie sind gleichnamig. 2/5 und 2/3 haben verschiedene Nenner, sie sind ungleichnamig.",
+   "paare": [
+    [
+     "echter Bruch",
+     "5/8"
+    ],
+    [
+     "unechter Bruch",
+     "8/5"
+    ],
+    [
+     "gemischte Zahl",
+     "2 1/3"
+    ],
+    [
+     "gleichnamige Brüche",
+     "2/5 und 4/5"
+    ]
+   ],
+   "extra": [
+    "2/5 und 2/3"
+   ],
+   "lesen": "Die wichtigsten Fachbegriffe"
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "5 Kästchen sind schon blau. Wie viele Kästchen musst du noch färben, damit 3/4 des Rechtecks blau sind?",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 140\" width=\"180\" height=\"140\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"180\" height=\"140\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"10\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"50\" width=\"40\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"130\" y=\"90\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Ein Rechteck aus 3 Reihen mit je 4 Kästchen. 5 Kästchen sind blau.",
+   "tipp": "Rechne zuerst aus, wie viele Kästchen 3/4 des Rechtecks sind.",
+   "info": "Das Rechteck hat 12 Kästchen. 3/4 davon: 12 : 4 = 3, 3 · 3 = 9 Kästchen. 5 sind schon blau, also fehlen 9 − 5 = 4 Kästchen.",
+   "richtig": [
+    "4",
+    "4 Kästchen",
+    "4Kästchen"
+   ],
+   "einheit": "Kästchen",
+   "lesen": "Anteile ablesen"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Wie viele Pizzen sind blau? Schreibe auf zwei Arten.",
+   "text": "a) als gemischte Zahl: {{3}} {{5}}/{{6}} Pizzen\nb) als unechter Bruch: {{23}}/{{6}} Pizzen",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 636 154\" width=\"636\" height=\"154\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"636\" height=\"154\" fill=\"#ffffff\"/><path d=\"M87,77 L87.0,15.0 A62,62 0 0 1 140.7,46.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M87,77 L140.7,46.0 A62,62 0 0 1 140.7,108.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M87,77 L140.7,108.0 A62,62 0 0 1 87.0,139.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M87,77 L87.0,139.0 A62,62 0 0 1 33.3,108.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M87,77 L33.3,108.0 A62,62 0 0 1 33.3,46.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M87,77 L33.3,46.0 A62,62 0 0 1 87.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M241,77 L241.0,15.0 A62,62 0 0 1 294.7,46.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M241,77 L294.7,46.0 A62,62 0 0 1 294.7,108.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M241,77 L294.7,108.0 A62,62 0 0 1 241.0,139.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M241,77 L241.0,139.0 A62,62 0 0 1 187.3,108.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M241,77 L187.3,108.0 A62,62 0 0 1 187.3,46.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M241,77 L187.3,46.0 A62,62 0 0 1 241.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M395,77 L395.0,15.0 A62,62 0 0 1 448.7,46.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M395,77 L448.7,46.0 A62,62 0 0 1 448.7,108.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M395,77 L448.7,108.0 A62,62 0 0 1 395.0,139.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M395,77 L395.0,139.0 A62,62 0 0 1 341.3,108.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M395,77 L341.3,108.0 A62,62 0 0 1 341.3,46.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M395,77 L341.3,46.0 A62,62 0 0 1 395.0,15.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M549,77 L549.0,15.0 A62,62 0 0 1 602.7,46.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M549,77 L602.7,46.0 A62,62 0 0 1 602.7,108.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M549,77 L602.7,108.0 A62,62 0 0 1 549.0,139.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M549,77 L549.0,139.0 A62,62 0 0 1 495.3,108.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M549,77 L495.3,108.0 A62,62 0 0 1 495.3,46.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M549,77 L495.3,46.0 A62,62 0 0 1 549.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Vier gleich große Pizzen, jede in gleich große Stücke geteilt. Einige Stücke sind blau. Wie viele es sind, siehst du im Bild.",
+   "info": "Jede Pizza hat 6 Stücke. 3 Pizzen sind ganz blau, von der vierten 5 Stücke: 3 5/6. Alle blauen Stücke: 3 · 6 + 5 = 23, also 23/6.",
+   "lesen": "Mehrere Ganze: Anteile größer als 1"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Welche Aussage über 7/3 stimmt?",
+   "info": "Bei 7/3 ist 7 der Zähler (oben) und 3 der Nenner (unten). Der Zähler ist größer als der Nenner. Darum ist 7/3 ein unechter Bruch und größer als ein Ganzes: 7/3 = 2 1/3.",
+   "antworten": [
+    "7/3 ist ein unechter Bruch, weil 7 größer als 3 ist.",
+    "7/3 ist ein echter Bruch, weil 7 größer als 3 ist.",
+    "Bei 7/3 ist 7 der Nenner und 3 der Zähler.",
+    "7/3 ist kleiner als ein Ganzes."
+   ],
+   "richtig": 0,
+   "lesen": "Die wichtigsten Fachbegriffe"
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Von 2/11 bis zu einem Ganzen fehlen 9/11.",
+   "info": "Richtig. Der Nenner bleibt 11, der Zähler ist 11 − 2 = 9. Probe: 2/11 und 9/11 sind zusammen 11/11, also ein Ganzes.",
+   "richtig": true,
+   "lesen": "Was fehlt zum Ganzen?"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Das große Dreieck besteht aus gleich großen kleinen Dreiecken. Gib die Anteile als Bruch an.",
+   "text": "a) blau: {{7}}/{{16}}\nb) Es fehlt zum ganzen Dreieck: {{9}}/{{16}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 328 289\" width=\"328\" height=\"289\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"328\" height=\"289\" fill=\"#ffffff\"/><polygon points=\"164.0,20.0 128.0,82.4 200.0,82.4\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"128.0,82.4 92.0,144.7 164.0,144.7\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"128.0,82.4 200.0,82.4 164.0,144.7\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"200.0,82.4 164.0,144.7 236.0,144.7\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"92.0,144.7 56.0,207.1 128.0,207.1\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"92.0,144.7 164.0,144.7 128.0,207.1\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"164.0,144.7 128.0,207.1 200.0,207.1\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"164.0,144.7 236.0,144.7 200.0,207.1\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"236.0,144.7 200.0,207.1 272.0,207.1\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"56.0,207.1 20.0,269.4 92.0,269.4\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"56.0,207.1 128.0,207.1 92.0,269.4\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"128.0,207.1 92.0,269.4 164.0,269.4\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"128.0,207.1 200.0,207.1 164.0,269.4\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"200.0,207.1 164.0,269.4 236.0,269.4\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"200.0,207.1 272.0,207.1 236.0,269.4\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"272.0,207.1 236.0,269.4 308.0,269.4\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Ein großes Dreieck aus gleich großen kleinen Dreiecken. Einige kleine Dreiecke sind blau. Wie viele es sind, siehst du im Bild.",
+   "tipp": "Zähle Reihe für Reihe. In jeder Reihe sind es 2 Dreiecke mehr als in der Reihe darüber.",
+   "info": "Das große Dreieck hat 1 + 3 + 5 + 7 = 16 kleine Dreiecke. 7 sind blau: 7/16. Es fehlen 16 − 7 = 9 Dreiecke: 9/16.",
+   "lesen": [
+    "Anteile ablesen",
+    "Was fehlt zum Ganzen?"
+   ]
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Wie heißt der kleinste gemeinsame Nenner von zwei Brüchen? Schreibe das Fachwort.",
+   "info": "Der kleinste gemeinsame Nenner heißt Hauptnenner. Beispiel: Für 1/4 und 1/6 ist der Hauptnenner 12.",
+   "richtig": [
+    "Hauptnenner",
+    "Haupt-Nenner",
+    "Haupt Nenner",
+    "Hauptnänner",
+    "Hauptnener",
+    "Haubtnenner",
+    "Hautnenner",
+    "der Hauptnenner",
+    "der Haupt-Nenner",
+    "der Haupt Nenner",
+    "der Hauptnänner",
+    "der Hauptnener",
+    "der Haubtnenner",
+    "der Hautnenner",
+    "ein Hauptnenner",
+    "ein Haupt-Nenner",
+    "ein Haupt Nenner",
+    "ein Hauptnänner",
+    "ein Hauptnener",
+    "ein Haubtnenner",
+    "ein Hautnenner"
+   ],
+   "lesen": "Die wichtigsten Fachbegriffe"
+  }
+ ],
+ "nachlesen": {
+  "A – Fachbegriffe": [
+   "Was ist ein Bruch? Zähler, Nenner, Bruchstrich",
+   "Die wichtigsten Fachbegriffe"
+  ],
+  "B – Anteile ablesen und markieren": "Anteile ablesen",
+  "C – Was fehlt zum Ganzen?": "Was fehlt zum Ganzen?",
+  "D – Mehrere Ganze": "Mehrere Ganze: Anteile größer als 1",
+  "E – Klassenarbeits-Mix": [
+   "Anteile ablesen",
+   "Was fehlt zum Ganzen?",
+   "Mehrere Ganze: Anteile größer als 1"
+  ]
+ },
+ "termin": "2026-12-15",
+ "reihenfolge": 1,
+ "gruppe": "Mathearbeit 15.12.2026",
+ "dauerhaft": false,
+ "probe": false,
+ "karte": {
+  "titel": "Bruch-Entdecker",
+  "motiv": "🍕",
+  "text": "Zähler, Nenner, Bruchstrich: Anteile aus Bildern ablesen und sagen, was zum Ganzen noch fehlt."
+ }
+}

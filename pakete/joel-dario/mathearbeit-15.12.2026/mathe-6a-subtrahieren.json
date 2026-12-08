@@ -1,0 +1,598 @@
+{
+ "typ": "lernpaket",
+ "version": 1,
+ "person": [
+  "joel",
+  "dario",
+  "lio",
+  "luca"
+ ],
+ "id": "mathe-6a-subtrahieren",
+ "titel": "Mathe Teil 6a: Brüche subtrahieren (gleichnamig und ungleichnamig)",
+ "fach": "Mathe",
+ "klasse": "6",
+ "beschreibung": "Brüche subtrahieren: mit gleichem Nenner, mit verschiedenen Nennern über den Hauptnenner und von 1. Dazu die Probe mit Plus, typische Fehler, Sachaufgaben und Rechenketten mit Plus und Minus.",
+ "hinweis": "Brüche tippst du in zwei Felder: erst den Zähler, dann den Nenner. Gemischte Zahlen tippst du in drei Felder. Kürze jedes Ergebnis vollständig. Alle Aufgaben und Namen sind selbst ausgedacht. Rechnet ihr im Heft einen anderen Weg, gilt der Weg aus dem Heft.",
+ "lernblatt": [
+  {
+   "titel": "Gleichnamige Brüche subtrahieren",
+   "text": "Zwei Brüche mit demselben **Nenner** heißen **gleichnamig**. Ihre Stücke sind gleich groß. Beim **Subtrahieren** (minus rechnen) nimmst du Stücke weg.\n\nSo rechnest du: **Zähler minus Zähler**. Der **Nenner bleibt** gleich. Er sagt ja nur, wie groß die Stücke sind.\n\nBeispiel: 7/8 − 3/8. Du hast 7 Achtel. Du nimmst 3 Achtel weg. Es bleiben 4 Achtel. Im Bild sind die weggenommenen Stücke durchgestrichen.\n\nZum Schluss **kürzt du vollständig**. Hier geht es mit der Kürzungszahl 4: 7/8 − 3/8 = 4/8 = 1/2.\n\nUnechte Brüche rechnest du genauso: 13/6 − 5/6 = 8/6 = 4/3 = 1 1/3. Das Ergebnis ist größer als 1. Dann schreibst du es als **gemischte Zahl**. 1 1/3 liest man „eins ein Drittel“ und meint 1 + 1/3.",
+   "merke": "Gleicher Nenner: Zähler minus Zähler, der Nenner bleibt, dann vollständig kürzen.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 140\" width=\"600\" height=\"140\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"600\" height=\"140\" fill=\"#ffffff\"/><rect x=\"20.0\" y=\"16\" width=\"70.0\" height=\"60\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90.0\" y=\"16\" width=\"70.0\" height=\"60\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"160.0\" y=\"16\" width=\"70.0\" height=\"60\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"230.0\" y=\"16\" width=\"70.0\" height=\"60\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"300.0\" y=\"16\" width=\"70.0\" height=\"60\" fill=\"#bcd6ee\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"307.0\" y1=\"23\" x2=\"363.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><line x1=\"363.0\" y1=\"23\" x2=\"307.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><rect x=\"370.0\" y=\"16\" width=\"70.0\" height=\"60\" fill=\"#bcd6ee\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"377.0\" y1=\"23\" x2=\"433.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><line x1=\"433.0\" y1=\"23\" x2=\"377.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><rect x=\"440.0\" y=\"16\" width=\"70.0\" height=\"60\" fill=\"#bcd6ee\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"447.0\" y1=\"23\" x2=\"503.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><line x1=\"503.0\" y1=\"23\" x2=\"447.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><rect x=\"510.0\" y=\"16\" width=\"70.0\" height=\"60\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"20\" y=\"102\" width=\"24\" height=\"24\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"52\" y=\"121\" font-size=\"19\" font-weight=\"normal\" fill=\"#222\" text-anchor=\"start\">bleibt</text><rect x=\"150\" y=\"102\" width=\"24\" height=\"24\" fill=\"#bcd6ee\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"154\" y1=\"106\" x2=\"170\" y2=\"122\" stroke=\"#e2701a\" stroke-width=\"3\"/><line x1=\"170\" y1=\"106\" x2=\"154\" y2=\"122\" stroke=\"#e2701a\" stroke-width=\"3\"/><text x=\"182\" y=\"121\" font-size=\"19\" font-weight=\"normal\" fill=\"#222\" text-anchor=\"start\">wird weggenommen</text><rect x=\"400\" y=\"102\" width=\"24\" height=\"24\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"432\" y=\"121\" font-size=\"19\" font-weight=\"normal\" fill=\"#222\" text-anchor=\"start\">nicht gefärbt</text></svg>",
+   "bildAlt": "Ein Streifen aus 8 gleich großen Teilen. 7 Teile sind gefärbt. 3 davon sind durchgestrichen, sie werden weggenommen. 4 gefärbte Teile bleiben, 1 Teil ist nicht gefärbt."
+  },
+  {
+   "titel": "Ungleichnamige Brüche subtrahieren",
+   "text": "Haben Brüche **verschiedene Nenner**, heißen sie **ungleichnamig**. Ihre Stücke sind verschieden groß. So kannst du nicht direkt abziehen. Du machst die Brüche zuerst gleichnamig.\n\nSo gehst du vor:\n\n- Suche den **Hauptnenner**. Das ist die kleinste Zahl, in die beide Nenner passen.\n- **Erweitere** beide Brüche auf den Hauptnenner.\n- Rechne Zähler minus Zähler. Der Nenner bleibt.\n- Kürze vollständig.\n\nBeispiel: 5/6 − 3/4. Der Hauptnenner ist 12. Also: 5/6 − 3/4 = 10/12 − 9/12 = 1/12.\n\nManchmal passt ein Nenner in den anderen. Dann erweiterst du nur einen Bruch: 7/10 − 1/2 = 7/10 − 5/10 = 2/10 = 1/5.\n\nDas Bild zeigt 1/2 − 1/3. Es gilt 1/2 = 3/6 und 1/3 = 2/6. Der Unterschied ist 1/6.\n\nDu findest den Hauptnenner nicht? Multipliziere die Nenner. Das geht immer, nur werden die Zahlen größer: 5/6 − 3/4 = 20/24 − 18/24 = 2/24 = 1/12.\n\nBei drei Brüchen mit Plus und Minus bringst du alle auf einen Hauptnenner. Dann rechnest du von links nach rechts: 7/8 − 1/2 + 1/4 = 7/8 − 4/8 + 2/8 = 5/8.",
+   "merke": "Verschiedene Nenner: erst auf den Hauptnenner erweitern, dann Zähler minus Zähler.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 304\" width=\"640\" height=\"304\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"304\" fill=\"#ffffff\"/><rect x=\"100.0\" y=\"20\" width=\"260.0\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"20\" width=\"260.0\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"33.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"36.2\" y1=\"38.0\" x2=\"59.8\" y2=\"38.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"48\" y=\"61.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><rect x=\"100.0\" y=\"90\" width=\"86.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"186.7\" y=\"90\" width=\"86.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"273.3\" y=\"90\" width=\"86.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"90\" width=\"86.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"446.7\" y=\"90\" width=\"86.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"533.3\" y=\"90\" width=\"86.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"103.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"36.2\" y1=\"108.0\" x2=\"59.8\" y2=\"108.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"48\" y=\"131.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">6</text><rect x=\"100.0\" y=\"160\" width=\"173.3\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"273.3\" y=\"160\" width=\"173.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"446.7\" y=\"160\" width=\"173.3\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"173.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"36.2\" y1=\"178.0\" x2=\"59.8\" y2=\"178.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"48\" y=\"201.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"100.0\" y=\"230\" width=\"86.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"186.7\" y=\"230\" width=\"86.7\" height=\"40\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"273.3\" y=\"230\" width=\"86.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"230\" width=\"86.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"446.7\" y=\"230\" width=\"86.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"533.3\" y=\"230\" width=\"86.7\" height=\"40\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"48\" y=\"243.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"36.2\" y1=\"248.0\" x2=\"59.8\" y2=\"248.0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"48\" y=\"271.0\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">6</text></svg>",
+   "bildAlt": "Vier gleich lange Streifen: 1/2, 3/6, 1/3 und 2/6. 1/2 ist genauso lang wie 3/6. 1/3 ist genauso lang wie 2/6. Der Unterschied ist ein Sechstel."
+  },
+  {
+   "titel": "Von 1 subtrahieren",
+   "text": "Ein Ganzes kannst du als Bruch schreiben. Zähler und Nenner sind dann gleich: 1 = 2/2 = 3/3 = 8/8 = 12/12.\n\nWillst du einen Bruch von 1 abziehen, schreibst du die 1 mit **demselben Nenner**, den der Bruch hat.\n\nBeispiel: 1 − 3/8 = 8/8 − 3/8 = 5/8. Im Bild ist ein ganzer Streifen in 8 Teile geteilt. 3 Teile werden weggenommen. 5 Teile bleiben.\n\nDaraus folgt eine schnelle **Regel**: Neuer Zähler = Nenner minus Zähler. Der Nenner bleibt. Beispiel: 1 − 5/12 = 12/12 − 5/12 = 7/12.\n\nSo rechnest du auch aus, was **zum Ganzen fehlt**. Mia hat 3/10 eines Puzzles gelegt. Es fehlen noch 1 − 3/10 = 10/10 − 3/10 = 7/10.\n\nAuch hier kürzt du am Ende vollständig: 1 − 2/6 = 6/6 − 2/6 = 4/6 = 2/3.",
+   "merke": "Von 1 subtrahieren: Schreibe die 1 als Bruch mit demselben Nenner, zum Beispiel 1 = 8/8.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 140\" width=\"600\" height=\"140\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"600\" height=\"140\" fill=\"#ffffff\"/><rect x=\"20.0\" y=\"16\" width=\"70.0\" height=\"60\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90.0\" y=\"16\" width=\"70.0\" height=\"60\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"160.0\" y=\"16\" width=\"70.0\" height=\"60\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"230.0\" y=\"16\" width=\"70.0\" height=\"60\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"300.0\" y=\"16\" width=\"70.0\" height=\"60\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"370.0\" y=\"16\" width=\"70.0\" height=\"60\" fill=\"#bcd6ee\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"377.0\" y1=\"23\" x2=\"433.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><line x1=\"433.0\" y1=\"23\" x2=\"377.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><rect x=\"440.0\" y=\"16\" width=\"70.0\" height=\"60\" fill=\"#bcd6ee\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"447.0\" y1=\"23\" x2=\"503.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><line x1=\"503.0\" y1=\"23\" x2=\"447.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><rect x=\"510.0\" y=\"16\" width=\"70.0\" height=\"60\" fill=\"#bcd6ee\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"517.0\" y1=\"23\" x2=\"573.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><line x1=\"573.0\" y1=\"23\" x2=\"517.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><rect x=\"20\" y=\"102\" width=\"24\" height=\"24\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"52\" y=\"121\" font-size=\"19\" font-weight=\"normal\" fill=\"#222\" text-anchor=\"start\">bleibt</text><rect x=\"150\" y=\"102\" width=\"24\" height=\"24\" fill=\"#bcd6ee\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"154\" y1=\"106\" x2=\"170\" y2=\"122\" stroke=\"#e2701a\" stroke-width=\"3\"/><line x1=\"170\" y1=\"106\" x2=\"154\" y2=\"122\" stroke=\"#e2701a\" stroke-width=\"3\"/><text x=\"182\" y=\"121\" font-size=\"19\" font-weight=\"normal\" fill=\"#222\" text-anchor=\"start\">wird weggenommen</text></svg>",
+   "bildAlt": "Ein Streifen aus 8 gleich großen Teilen. Alle 8 Teile sind gefärbt, das ist ein Ganzes. 3 Teile sind durchgestrichen, sie werden weggenommen. 5 Teile bleiben."
+  },
+  {
+   "titel": "Probe und typische Fehler beim Subtrahieren",
+   "text": "Mit der **Probe** prüfst du dein Ergebnis. Minus wird durch Plus rückgängig gemacht. Rechne: Ergebnis plus die abgezogene Zahl. Kommt die erste Zahl heraus, stimmt die Rechnung.\n\nBeispiel: 5/6 − 3/4 = 10/12 − 9/12 = 1/12. Probe: 1/12 + 3/4 = 1/12 + 9/12 = 10/12 = 5/6. Das stimmt.\n\nEin schneller Check: Bei Minus ist das Ergebnis immer kleiner als die erste Zahl.\n\n**Typische Fehler:**\n\n- Nenner minus Nenner: 7/9 − 4/9 = 3/0. Falsch! Der Nenner bleibt: 7/9 − 4/9 = 3/9 = 1/3. Ein Nenner ist nie 0.\n- Nicht gleichnamig gemacht: 4/5 − 1/3 = 3/2. Falsch! Richtig ist 4/5 − 1/3 = 12/15 − 5/15 = 7/15.\n- Nur den Nenner erweitert: 3/4 = 3/8. Falsch! Der Zähler wird mit erweitert: 3/4 = 6/8.\n- Nicht gekürzt: 4/8 stehen gelassen. Kürze vollständig: 4/8 = 1/2.\n- Beim Rätsel falsch herum gerechnet: Bei ? − 1/4 = 1/2 rechnest du 1/2 + 1/4 = 3/4, nicht 1/2 − 1/4.",
+   "merke": "Probe mit Plus: Ergebnis plus abgezogene Zahl muss die erste Zahl ergeben.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 196\" width=\"640\" height=\"196\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"640\" height=\"196\" fill=\"#ffffff\"/><text x=\"38.44\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><line x1=\"26.0\" y1=\"52\" x2=\"50.9\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"38.44\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"75.08\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">−</text><text x=\"109.72\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"97.3\" y1=\"52\" x2=\"122.2\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"109.72\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"146.35999999999999\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"188.44\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">10</text><line x1=\"168.6\" y1=\"52\" x2=\"208.3\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"188.44\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">12</text><text x=\"232.51999999999998\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">−</text><text x=\"274.6\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">9</text><line x1=\"254.7\" y1=\"52\" x2=\"294.5\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"274.6\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">12</text><text x=\"318.68\" y=\"61\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"360.76\" y=\"47\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"340.9\" y1=\"52\" x2=\"380.6\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"360.76\" y=\"77\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">12</text><text x=\"72.19999999999999\" y=\"147\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">Probe:</text><text x=\"150.27999999999997\" y=\"133\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"130.4\" y1=\"138\" x2=\"170.2\" y2=\"138\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"150.27999999999997\" y=\"163\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">12</text><text x=\"194.35999999999996\" y=\"147\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">+</text><text x=\"236.43999999999997\" y=\"133\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">9</text><line x1=\"216.6\" y1=\"138\" x2=\"256.3\" y2=\"138\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"236.43999999999997\" y=\"163\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">12</text><text x=\"280.52\" y=\"147\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"322.59999999999997\" y=\"133\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">10</text><line x1=\"302.7\" y1=\"138\" x2=\"342.5\" y2=\"138\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"322.59999999999997\" y=\"163\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">12</text><text x=\"366.67999999999995\" y=\"147\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"401.31999999999994\" y=\"133\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5</text><line x1=\"388.9\" y1=\"138\" x2=\"413.8\" y2=\"138\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"401.31999999999994\" y=\"163\" font-size=\"24\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">6</text></svg>",
+   "bildAlt": "Rechnung: 5/6 − 3/4 = 10/12 − 9/12 = 1/12. Darunter die Probe: 1/12 + 9/12 = 10/12 = 5/6."
+  }
+ ],
+ "aufgaben": [
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gleichnamige Brüche subtrahieren",
+   "frage": "Das Bild zeigt eine Minus-Aufgabe. Am Anfang hast du alle blauen Teile, auch die durchgestrichenen. Die durchgestrichenen Teile werden weggenommen. Schreibe die Aufgabe auf. Kürze das Ergebnis am Ende vollständig.",
+   "text": "{{9}}/10 − {{4}}/10 = {{5}}/10 = {{1}}/{{2}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 140\" width=\"600\" height=\"140\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"600\" height=\"140\" fill=\"#ffffff\"/><rect x=\"20.0\" y=\"16\" width=\"56.0\" height=\"60\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"76.0\" y=\"16\" width=\"56.0\" height=\"60\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"132.0\" y=\"16\" width=\"56.0\" height=\"60\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"188.0\" y=\"16\" width=\"56.0\" height=\"60\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"244.0\" y=\"16\" width=\"56.0\" height=\"60\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"300.0\" y=\"16\" width=\"56.0\" height=\"60\" fill=\"#bcd6ee\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"307.0\" y1=\"23\" x2=\"349.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><line x1=\"349.0\" y1=\"23\" x2=\"307.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><rect x=\"356.0\" y=\"16\" width=\"56.0\" height=\"60\" fill=\"#bcd6ee\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"363.0\" y1=\"23\" x2=\"405.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><line x1=\"405.0\" y1=\"23\" x2=\"363.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><rect x=\"412.0\" y=\"16\" width=\"56.0\" height=\"60\" fill=\"#bcd6ee\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"419.0\" y1=\"23\" x2=\"461.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><line x1=\"461.0\" y1=\"23\" x2=\"419.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><rect x=\"468.0\" y=\"16\" width=\"56.0\" height=\"60\" fill=\"#bcd6ee\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"475.0\" y1=\"23\" x2=\"517.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><line x1=\"517.0\" y1=\"23\" x2=\"475.0\" y2=\"69\" stroke=\"#e2701a\" stroke-width=\"4\"/><rect x=\"524.0\" y=\"16\" width=\"56.0\" height=\"60\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"20\" y=\"102\" width=\"24\" height=\"24\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"52\" y=\"121\" font-size=\"19\" font-weight=\"normal\" fill=\"#222\" text-anchor=\"start\">bleibt</text><rect x=\"150\" y=\"102\" width=\"24\" height=\"24\" fill=\"#bcd6ee\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"154\" y1=\"106\" x2=\"170\" y2=\"122\" stroke=\"#e2701a\" stroke-width=\"3\"/><line x1=\"170\" y1=\"106\" x2=\"154\" y2=\"122\" stroke=\"#e2701a\" stroke-width=\"3\"/><text x=\"182\" y=\"121\" font-size=\"19\" font-weight=\"normal\" fill=\"#222\" text-anchor=\"start\">wird weggenommen</text><rect x=\"400\" y=\"102\" width=\"24\" height=\"24\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"432\" y=\"121\" font-size=\"19\" font-weight=\"normal\" fill=\"#222\" text-anchor=\"start\">nicht gefärbt</text></svg>",
+   "bildAlt": "Ein Streifen aus 10 gleich großen Teilen. Einige Teile sind gefärbt. Einige gefärbte Teile sind durchgestrichen. Wie viele, siehst du im Bild.",
+   "info": "Gefärbt sind 9 von 10 Teilen, also 9/10. Davon werden 4 weggenommen. Es bleiben 5 Teile. Rechnung: 9/10 − 4/10 = 5/10 = 1/2. Kürzungszahl 5."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gleichnamige Brüche subtrahieren",
+   "frage": "Rechne. Die Nenner sind gleich. Kürze vollständig.",
+   "text": "a) 6/11 − 1/11 = {{5}}/{{11}}\nb) 8/9 − 4/9 = {{4}}/{{9}}\nc) 12/13 − 7/13 = {{5}}/{{13}}",
+   "info": "Zähler minus Zähler, der Nenner bleibt. 6/11 − 1/11 = 5/11; 8/9 − 4/9 = 4/9; 12/13 − 7/13 = 5/13. Hier kann man nicht weiter kürzen."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Gleichnamige Brüche subtrahieren",
+   "frage": "Wie subtrahierst du zwei Brüche mit gleichem Nenner?",
+   "info": "Der Nenner sagt nur, wie groß die Stücke sind. Beim Wegnehmen ändert sich die Stückgröße nicht. Beispiel: 7/11 − 3/11 = 4/11. Wer die Nenner subtrahiert, bekommt den Nenner 0, und das gibt es nicht.",
+   "antworten": [
+    "Zähler minus Zähler. Der Nenner bleibt gleich.",
+    "Zähler minus Zähler und Nenner minus Nenner.",
+    "Nenner minus Nenner. Der Zähler bleibt gleich.",
+    "Zähler minus Zähler. Dann die Nenner addieren."
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gleichnamige Brüche subtrahieren",
+   "frage": "Rechne. Schreibe zuerst das ungekürzte Ergebnis. Kürze dann vollständig.",
+   "text": "a) 7/9 − 1/9 = {{6}}/9 = {{2}}/{{3}}\nb) 13/16 − 3/16 = {{10}}/16 = {{5}}/{{8}}\nc) 11/12 − 5/12 = {{6}}/12 = {{1}}/{{2}}",
+   "tipp": "Suche die größte Zahl, durch die Zähler und Nenner beide teilbar sind.",
+   "info": "7/9 − 1/9 = 6/9 = 2/3 (Kürzungszahl 3); 13/16 − 3/16 = 10/16 = 5/8 (Kürzungszahl 2); 11/12 − 5/12 = 6/12 = 1/2 (Kürzungszahl 6)."
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "A – Gleichnamige Brüche subtrahieren",
+   "frage": "Diese Rechnung ist richtig: 11/18 − 5/18 = 6/18 = 1/3.",
+   "info": "Zähler minus Zähler: 11 − 5 = 6, der Nenner 18 bleibt. 6/18 kürzt man durch 6 zu 1/3. Also stimmt 11/18 − 5/18 = 6/18 = 1/3.",
+   "richtig": true
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "A – Gleichnamige Brüche subtrahieren",
+   "frage": "Rechne und kürze vollständig. Ordne jeder Aufgabe ihr Ergebnis zu.",
+   "info": "7/12 − 1/12 = 6/12 = 1/2; 8/15 − 3/15 = 5/15 = 1/3; 9/16 − 5/16 = 4/16 = 1/4; 13/20 − 9/20 = 4/20 = 1/5. 1/6 passt zu keiner Aufgabe.",
+   "paare": [
+    [
+     "7/12 − 1/12",
+     "1/2"
+    ],
+    [
+     "8/15 − 3/15",
+     "1/3"
+    ],
+    [
+     "9/16 − 5/16",
+     "1/4"
+    ],
+    [
+     "13/20 − 9/20",
+     "1/5"
+    ]
+   ],
+   "extra": [
+    "1/6"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gleichnamige Brüche subtrahieren",
+   "frage": "Rechne. Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl. Kommt eine natürliche Zahl heraus, schreibe nur die Zahl.",
+   "text": "a) 13/5 − 3/5 = {{2}}\nb) 15/8 − 5/8 = {{1}} {{1}}/{{4}}\nc) 17/10 − 9/10 = {{4}}/{{5}}",
+   "tipp": "Unechte Brüche rechnest du genauso: Zähler minus Zähler. Danach kürzen und umwandeln.",
+   "info": "13/5 − 3/5 = 10/5 = 2; 15/8 − 5/8 = 10/8 = 5/4 = 1 1/4; 17/10 − 9/10 = 8/10 = 4/5. 10/5 ist die natürliche Zahl 2. 5/4 ist 1 Ganzes und 1 Viertel, also 1 1/4."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "A – Gleichnamige Brüche subtrahieren",
+   "frage": "Lies am Zahlenstrahl ab, wo A und B liegen. Berechne dann den Abstand von A bis B. Kürze den Abstand vollständig.",
+   "text": "A liegt bei {{1}}/8.\nB liegt bei {{7}}/8.\nAbstand von A bis B: {{3}}/{{4}}",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 770 180\" width=\"770\" height=\"180\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"770\" height=\"180\" fill=\"#ffffff\"/><line x1=\"26\" y1=\"120\" x2=\"742\" y2=\"120\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"750,120 736,113 736,127\" fill=\"#222\"/><line x1=\"40.0\" y1=\"106\" x2=\"40.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"40.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"125.0\" y1=\"112\" x2=\"125.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"210.0\" y1=\"112\" x2=\"210.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"295.0\" y1=\"112\" x2=\"295.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"380.0\" y1=\"112\" x2=\"380.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"465.0\" y1=\"112\" x2=\"465.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"550.0\" y1=\"112\" x2=\"550.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"635.0\" y1=\"112\" x2=\"635.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"720.0\" y1=\"106\" x2=\"720.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"720.0\" y=\"160\" font-size=\"22\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">1</text><circle cx=\"125.0\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"125.0\" y1=\"112\" x2=\"125.0\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"125.0\" y=\"76\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">A</text><circle cx=\"635.0\" cy=\"120\" r=\"7\" fill=\"#e2701a\"/><line x1=\"635.0\" y1=\"112\" x2=\"635.0\" y2=\"86\" stroke=\"#e2701a\" stroke-width=\"2.5\"/><text x=\"635.0\" y=\"76\" font-size=\"22\" font-weight=\"bold\" fill=\"#e2701a\" text-anchor=\"middle\">B</text></svg>",
+   "bildAlt": "Zahlenstrahl von 0 bis 1. Die Strecke von 0 bis 1 ist in 8 gleich große Abschnitte geteilt. Zwei Punkte A und B sind markiert. Wo sie liegen, siehst du im Bild.",
+   "tipp": "Jeder kleine Abschnitt ist 1/8. Zähle die Abschnitte von 0 aus.",
+   "info": "Von 0 bis 1 sind 8 Abschnitte, jeder ist 1/8. A liegt 1 Abschnitt rechts von der 0, also bei 1/8. B liegt 7 Abschnitte rechts von der 0, also bei 7/8. Abstand: 7/8 − 1/8 = 6/8 = 3/4."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "A – Gleichnamige Brüche subtrahieren",
+   "frage": "Bei welchen Aufgaben ist das Ergebnis 1/2? Mehrere sind richtig.",
+   "tipp": "Rechne jede Aufgabe aus und kürze vollständig.",
+   "info": "11/16 − 3/16 = 8/16 = 1/2; 7/10 − 2/10 = 5/10 = 1/2; 13/18 − 4/18 = 9/18 = 1/2; 5/9 − 1/9 = 4/9; 6/7 − 3/7 = 3/7; 11/12 − 4/12 = 7/12.",
+   "antworten": [
+    "11/16 − 3/16",
+    "7/10 − 2/10",
+    "13/18 − 4/18",
+    "5/9 − 1/9",
+    "6/7 − 3/7",
+    "11/12 − 4/12"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ungleichnamige Brüche subtrahieren",
+   "frage": "Finde den Hauptnenner. Das ist der kleinste gemeinsame Nenner.",
+   "text": "a) 1/4 und 5/6: {{12}}\nb) 1/6 und 3/8: {{24}}\nc) 3/5 und 7/10: {{10}}",
+   "tipp": "Zähle die Vielfachen des größeren Nenners auf. Welches passt auch zum anderen Nenner?",
+   "info": "a) Vielfache von 6: 6, 12. Die 4 passt erst in 12. b) Vielfache von 8: 8, 16, 24. Die 6 passt erst in 24. c) Die 5 passt schon in 10. Der Hauptnenner ist 10."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ungleichnamige Brüche subtrahieren",
+   "frage": "Der Hauptnenner ist 12. Erweitere beide Brüche. Rechne dann. Kürze vollständig.",
+   "text": "2/3 − 1/4 = {{8}}/12 − {{3}}/12 = {{5}}/{{12}}",
+   "info": "2/3 mit 4 erweitert ist 8/12. 1/4 mit 3 erweitert ist 3/12. 2/3 − 1/4 = 8/12 − 3/12 = 5/12."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ungleichnamige Brüche subtrahieren",
+   "frage": "Hier passt ein Nenner in den anderen. Erweitere den Bruch mit dem kleineren Nenner. Rechne dann. Kürze vollständig.",
+   "text": "a) 9/10 − 1/5 = 9/10 − {{2}}/10 = {{7}}/{{10}}\nb) 7/9 − 1/3 = 7/9 − {{3}}/9 = {{4}}/{{9}}\nc) 5/12 − 1/4 = 5/12 − {{3}}/12 = {{1}}/{{6}}",
+   "info": "9/10 − 1/5 = 9/10 − 2/10 = 7/10; 7/9 − 1/3 = 7/9 − 3/9 = 4/9; 5/12 − 1/4 = 5/12 − 3/12 = 2/12 = 1/6."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ungleichnamige Brüche subtrahieren",
+   "frage": "Erweitere beide Brüche auf den Hauptnenner. Er steht schon da. Rechne dann. Kürze vollständig.",
+   "text": "a) 1/2 − 2/7 = {{7}}/14 − {{4}}/14 = {{3}}/{{14}}\nb) 4/5 − 3/4 = {{16}}/20 − {{15}}/20 = {{1}}/{{20}}\nc) 2/3 − 2/5 = {{10}}/15 − {{6}}/15 = {{4}}/{{15}}",
+   "info": "Die Nenner haben keinen gemeinsamen Teiler außer 1. Darum ist der Hauptnenner das Produkt der Nenner. 1/2 − 2/7 = 7/14 − 4/14 = 3/14; 4/5 − 3/4 = 16/20 − 15/20 = 1/20; 2/3 − 2/5 = 10/15 − 6/15 = 4/15."
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "B – Ungleichnamige Brüche subtrahieren",
+   "frage": "Rechne 7/8 − 1/4. Welches Ergebnis ist richtig?",
+   "info": "Hauptnenner 8: 7/8 − 1/4 = 7/8 − 2/8 = 5/8. 6/4 entsteht, wenn man auch die Nenner subtrahiert. 3/4 entsteht, wenn man bei 1/4 nur den Nenner ändert (1/8 statt 2/8): 7/8 − 1/8 = 6/8 = 3/4. 6/12 entsteht, wenn man die Nenner addiert.",
+   "antworten": [
+    "5/8",
+    "6/4",
+    "3/4",
+    "6/12"
+   ],
+   "richtig": 0
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ungleichnamige Brüche subtrahieren",
+   "frage": "Bestimme zuerst den Hauptnenner. Rechne dann. Kürze das Ergebnis vollständig.",
+   "text": "a) 5/6 − 3/8: Hauptnenner {{24}}, Ergebnis {{11}}/{{24}}\nb) 8/9 − 5/6: Hauptnenner {{18}}, Ergebnis {{1}}/{{18}}\nc) 11/12 − 3/8: Hauptnenner {{24}}, Ergebnis {{13}}/{{24}}",
+   "tipp": "Der Hauptnenner ist hier nicht das Produkt der Nenner. Suche in den Vielfachen des größeren Nenners.",
+   "info": "Hauptnenner 24: 5/6 − 3/8 = 20/24 − 9/24 = 11/24; Hauptnenner 18: 8/9 − 5/6 = 16/18 − 15/18 = 1/18; Hauptnenner 24: 11/12 − 3/8 = 22/24 − 9/24 = 13/24."
+  },
+  {
+   "typ": "reihenfolge",
+   "abschnitt": "B – Ungleichnamige Brüche subtrahieren",
+   "frage": "Bringe die Rechenschritte für 3/8 − 1/6 in die richtige Reihenfolge.",
+   "info": "Erst gleichnamig machen, dann rechnen, zum Schluss kürzen: 3/8 − 1/6 = 9/24 − 4/24 = 5/24.",
+   "schritte": [
+    "Hauptnenner suchen: 24",
+    "Erweitern: 9/24 − 4/24",
+    "Zähler subtrahieren: 5/24",
+    "Prüfen, ob man kürzen kann: 5/24 ist schon vollständig gekürzt"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ungleichnamige Brüche subtrahieren",
+   "frage": "Rechne. Kürze vollständig. Achtung: Bei allen drei Aufgaben musst du am Ende kürzen.",
+   "text": "a) 3/4 − 5/12 = {{1}}/{{3}}\nb) 5/6 − 1/12 = {{3}}/{{4}}\nc) 7/10 − 1/6 = {{8}}/{{15}}",
+   "tipp": "Bei c) ist der Hauptnenner 30.",
+   "info": "3/4 − 5/12 = 9/12 − 5/12 = 4/12 = 1/3; 5/6 − 1/12 = 10/12 − 1/12 = 9/12 = 3/4; 7/10 − 1/6 = 21/30 − 5/30 = 16/30 = 8/15."
+  },
+  {
+   "typ": "zuordnen",
+   "abschnitt": "B – Ungleichnamige Brüche subtrahieren",
+   "frage": "Ordne jeder Aufgabe ihr Ergebnis zu. Die Ergebnisse sind vollständig gekürzt.",
+   "tipp": "Mache jede Aufgabe zuerst gleichnamig.",
+   "info": "3/5 − 1/2 = 6/10 − 5/10 = 1/10; 5/6 − 2/3 = 5/6 − 4/6 = 1/6; 4/5 − 1/4 = 16/20 − 5/20 = 11/20; 7/8 − 1/3 = 21/24 − 8/24 = 13/24. 1/3 passt zu keiner Aufgabe.",
+   "paare": [
+    [
+     "3/5 − 1/2",
+     "1/10"
+    ],
+    [
+     "5/6 − 2/3",
+     "1/6"
+    ],
+    [
+     "4/5 − 1/4",
+     "11/20"
+    ],
+    [
+     "7/8 − 1/3",
+     "13/24"
+    ]
+   ],
+   "extra": [
+    "1/3"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "B – Ungleichnamige Brüche subtrahieren",
+   "frage": "Rechne. Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "a) 7/4 − 2/3 = {{1}} {{1}}/{{12}}\nb) 5/2 − 3/4 = {{1}} {{3}}/{{4}}",
+   "info": "7/4 − 2/3 = 21/12 − 8/12 = 13/12 = 1 1/12; 5/2 − 3/4 = 10/4 − 3/4 = 7/4 = 1 3/4."
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Von 1 subtrahieren, Probe und Fehler",
+   "frage": "Schreibe die 1 als Bruch mit dem passenden Nenner. Rechne dann. Kürze vollständig.",
+   "text": "a) 1 − 4/7 = {{7}}/7 − 4/7 = {{3}}/{{7}}\nb) 1 − 4/9 = {{9}}/9 − 4/9 = {{5}}/{{9}}\nc) 1 − 3/11 = {{11}}/11 − 3/11 = {{8}}/{{11}}",
+   "info": "Die 1 bekommt denselben Nenner wie der Bruch. 1 − 4/7 = 7/7 − 4/7 = 3/7; 1 − 4/9 = 9/9 − 4/9 = 5/9; 1 − 3/11 = 11/11 − 3/11 = 8/11.",
+   "lesen": "Von 1 subtrahieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Von 1 subtrahieren, Probe und Fehler",
+   "frage": "Was fehlt bis zum Ganzen? Ergänze. Kürze vollständig.",
+   "text": "a) 2/9 + {{7}}/{{9}} = 1\nb) 7/15 + {{8}}/{{15}} = 1\nc) 5/13 + {{8}}/{{13}} = 1",
+   "tipp": "Rechne 1 minus den Bruch.",
+   "info": "Was zum Ganzen fehlt, rechnest du mit 1 minus den Bruch: 1 − 2/9 = 9/9 − 2/9 = 7/9; 1 − 7/15 = 15/15 − 7/15 = 8/15; 1 − 5/13 = 13/13 − 5/13 = 8/13.",
+   "lesen": "Von 1 subtrahieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Von 1 subtrahieren, Probe und Fehler",
+   "frage": "Ben teilt eine Pizza in 10 gleiche Stücke. Die gefärbten Stücke sind noch da. Die anderen Stücke hat er schon gegessen. Welcher Anteil der Pizza ist gegessen? Kürze vollständig.",
+   "text": "Gegessen ist {{2}}/{{5}} der Pizza.",
+   "bild": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 210\" width=\"230\" height=\"210\" font-family=\"Arial,Helvetica,sans-serif\"><rect width=\"230\" height=\"210\" fill=\"#ffffff\"/><path d=\"M115,105 L115.0,15.0 A90,90 0 0 1 167.9,32.2 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M115,105 L167.9,32.2 A90,90 0 0 1 200.6,77.2 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M115,105 L200.6,77.2 A90,90 0 0 1 200.6,132.8 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M115,105 L200.6,132.8 A90,90 0 0 1 167.9,177.8 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M115,105 L167.9,177.8 A90,90 0 0 1 115.0,195.0 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M115,105 L115.0,195.0 A90,90 0 0 1 62.1,177.8 Z\" fill=\"#3b6ea5\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M115,105 L62.1,177.8 A90,90 0 0 1 29.4,132.8 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M115,105 L29.4,132.8 A90,90 0 0 1 29.4,77.2 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M115,105 L29.4,77.2 A90,90 0 0 1 62.1,32.2 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M115,105 L62.1,32.2 A90,90 0 0 1 115.0,15.0 Z\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "bildAlt": "Eine Pizza in 10 gleich große Stücke geteilt. Einige Stücke sind gefärbt. Wie viele, siehst du im Bild.",
+   "info": "Noch da sind 6 von 10 Stücken, also 6/10. Gegessen: 1 − 6/10 = 10/10 − 6/10 = 4/10 = 2/5.",
+   "lesen": "Von 1 subtrahieren"
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "C – Von 1 subtrahieren, Probe und Fehler",
+   "frage": "Formuliere eine Regel: Wie rechnest du schnell 1 minus einen echten Bruch? Verwende die Wörter Zähler und Nenner. Gib ein Beispiel an.",
+   "punkte": 3,
+   "muster": "Ich schreibe die 1 als Bruch mit demselben Nenner. Dann ist der neue Zähler: Nenner minus Zähler. Der Nenner bleibt gleich. Beispiel: 1 − 3/7 = 7/7 − 3/7 = 4/7.",
+   "kriterien": [
+    "Die 1 wird als Bruch mit demselben Nenner geschrieben (zum Beispiel 7/7).",
+    "Neuer Zähler = Nenner minus Zähler, der Nenner bleibt.",
+    "Ein passendes, richtiges Beispiel."
+   ],
+   "lesen": "Von 1 subtrahieren"
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "C – Von 1 subtrahieren, Probe und Fehler",
+   "frage": "Mia rechnet 3/4 − 1/3 = 2/12. Ihre Probe: 2/12 + 1/3 = 2/12 + 4/12 = 6/12. Mias Rechnung stimmt.",
+   "info": "Die Probe muss 3/4 ergeben, also 9/12. Sie ergibt aber 6/12. Darum ist die Rechnung falsch. Richtig ist 3/4 − 1/3 = 9/12 − 4/12 = 5/12. Probe: 5/12 + 4/12 = 9/12 = 3/4.",
+   "richtig": false,
+   "lesen": "Probe und typische Fehler beim Subtrahieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "C – Von 1 subtrahieren, Probe und Fehler",
+   "frage": "Lena rechnet 7/10 − 1/4 = 9/20. Mache die Probe mit Plus. Kürze am Ende vollständig.",
+   "text": "9/20 + 1/4 = 9/20 + {{5}}/20 = {{14}}/20 = {{7}}/{{10}}",
+   "info": "Probe: 9/20 + 1/4 = 9/20 + 5/20 = 14/20 = 7/10. Es kommt die erste Zahl 7/10 heraus. Lenas Rechnung stimmt: 7/10 − 1/4 = 14/20 − 5/20 = 9/20.",
+   "lesen": "Probe und typische Fehler beim Subtrahieren"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Von 1 subtrahieren, Probe und Fehler",
+   "frage": "Paul rechnet: 7/10 − 1/5 = 6/5. Was hat er falsch gemacht?",
+   "info": "Paul hat 7 − 1 = 6 und 10 − 5 = 5 gerechnet. Die Nenner subtrahiert man aber nie. Richtig: 7/10 − 1/5 = 7/10 − 2/10 = 5/10 = 1/2. Du siehst den Fehler auch so: 6/5 ist größer als 7/10. Bei Minus muss das Ergebnis kleiner werden.",
+   "antworten": [
+    "Er hat die Nenner subtrahiert, statt gleichnamig zu machen.",
+    "Er hat die Zähler falsch subtrahiert. 7 − 1 ist nicht 6.",
+    "Er hat nur vergessen, das Ergebnis zu kürzen.",
+    "Er hat alles richtig gemacht. 6/5 stimmt."
+   ],
+   "richtig": 0,
+   "lesen": "Probe und typische Fehler beim Subtrahieren"
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "C – Von 1 subtrahieren, Probe und Fehler",
+   "frage": "Bei 8/11 − 5/11 rechnet man 8 − 5 und 11 − 11. Das Ergebnis ist 3/0.",
+   "info": "Der Nenner bleibt gleich. Nur die Zähler werden subtrahiert: 8/11 − 5/11 = 3/11. Ein Nenner ist nie 0.",
+   "richtig": false,
+   "lesen": [
+    "Gleichnamige Brüche subtrahieren",
+    "Probe und typische Fehler beim Subtrahieren"
+   ]
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "C – Von 1 subtrahieren, Probe und Fehler",
+   "frage": "Tim rechnet: 2/3 − 1/6 = 2/6 − 1/6 = 1/6. Wo steckt der Fehler?",
+   "info": "Beim Erweitern werden Zähler und Nenner mit derselben Zahl multipliziert: 2/3 = 4/6. Tim hat nur den Nenner verändert. Richtig: 2/3 − 1/6 = 4/6 − 1/6 = 3/6 = 1/2.",
+   "antworten": [
+    "Beim Erweitern: 2/3 ist 4/6, nicht 2/6.",
+    "Beim Subtrahieren: 2 − 1 ist nicht 1.",
+    "Er hätte 1/6 auf Drittel kürzen müssen.",
+    "Es gibt keinen Fehler, 1/6 stimmt."
+   ],
+   "richtig": 0,
+   "lesen": "Probe und typische Fehler beim Subtrahieren"
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "C – Von 1 subtrahieren, Probe und Fehler",
+   "frage": "Lea rechnet: 5/8 − 1/4 = 4/4 = 1. Erkläre ihren Fehler. Rechne die Aufgabe richtig.",
+   "punkte": 2,
+   "muster": "Lea hat die Zähler und auch die Nenner subtrahiert. Das ist falsch. Man muss erst gleichnamig machen: 1/4 = 2/8. Dann ist 5/8 − 1/4 = 5/8 − 2/8 = 3/8. Man sieht den Fehler auch so: 1 ist größer als 5/8. Bei Minus muss das Ergebnis kleiner werden.",
+   "kriterien": [
+    "Fehler: Sie hat die Nenner subtrahiert und nicht gleichnamig gemacht.",
+    "Richtig: 5/8 − 2/8 = 3/8."
+   ],
+   "lesen": "Probe und typische Fehler beim Subtrahieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Rechenketten",
+   "frage": "Anna kauft eine Pizza. Sie isst 1/8 der Pizza. Ihr Bruder isst 1/2 der Pizza. Welcher Anteil ist noch übrig? Kürze vollständig.",
+   "text": "Übrig sind {{3}}/{{8}} der Pizza.",
+   "tipp": "Die ganze Pizza ist 1. Ziehe beide Anteile ab.",
+   "info": "Die ganze Pizza ist 1 = 8/8. 1 − 1/8 − 1/2 = 8/8 − 1/8 − 4/8 = 3/8.",
+   "lesen": [
+    "Von 1 subtrahieren",
+    "Ungleichnamige Brüche subtrahieren"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Rechenketten",
+   "frage": "Noahs Schulweg ist 9/10 km lang. Er ist schon 2/5 km gegangen. Wie viel fehlt noch? Gib den Rest als Bruch in km an, vollständig gekürzt. Gib ihn dann in Metern an.",
+   "text": "a) Es fehlen noch {{1}}/{{2}} km.\nb) Das sind {{500}} m.",
+   "info": "a) 9/10 − 2/5 = 9/10 − 4/10 = 5/10 = 1/2 km. b) 1 km = 1000 m. Die Hälfte von 1000 m sind 500 m.",
+   "lesen": "Ungleichnamige Brüche subtrahieren"
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "D – Sachaufgaben und Rechenketten",
+   "frage": "Finn hat 3/4 Stunde Zeit für Hausaufgaben. Mathe dauert 1/5 Stunde. Wie viele Minuten bleiben für den Rest?",
+   "tipp": "1 Stunde hat 60 Minuten.",
+   "info": "Weg 1: 3/4 h = 45 min und 1/5 h = 12 min. 45 min − 12 min = 33 min. Weg 2: 3/4 − 1/5 = 15/20 − 4/20 = 11/20 h. 60 : 20 · 11 = 33 min.",
+   "richtig": [
+    "33",
+    "33 min",
+    "33min"
+   ],
+   "einheit": "min",
+   "lesen": "Ungleichnamige Brüche subtrahieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Rechenketten",
+   "frage": "In einer Kanne sind 9/10 l Tee. Emma gießt 3/5 l in Tassen. Wie viele Liter Tee sind noch in der Kanne? Kürze vollständig.",
+   "text": "In der Kanne sind noch {{3}}/{{10}} l Tee.",
+   "info": "9/10 − 3/5 = 9/10 − 6/10 = 3/10 l.",
+   "lesen": "Ungleichnamige Brüche subtrahieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Rechenketten",
+   "frage": "Rechne von links nach rechts. Der Hauptnenner ist 12. Kürze vollständig.",
+   "text": "1/2 − 1/6 + 1/4 = {{6}}/12 − {{2}}/12 + {{3}}/12 = {{7}}/{{12}}",
+   "info": "Alle drei Brüche auf Zwölftel erweitern. Dann von links nach rechts: 6 − 2 = 4 und 4 + 3 = 7. 1/2 − 1/6 + 1/4 = 6/12 − 2/12 + 3/12 = 7/12.",
+   "lesen": "Ungleichnamige Brüche subtrahieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Rechenketten",
+   "frage": "Rechne von links nach rechts. Kürze vollständig.",
+   "text": "a) 4/5 − 1/2 − 1/10 = {{1}}/{{5}}\nb) 5/9 + 1/6 − 1/3 = {{7}}/{{18}}",
+   "tipp": "Bringe alle drei Brüche auf einen Hauptnenner.",
+   "info": "4/5 − 1/2 − 1/10 = 8/10 − 5/10 − 1/10 = 2/10 = 1/5; 5/9 + 1/6 − 1/3 = 10/18 + 3/18 − 6/18 = 7/18.",
+   "lesen": "Ungleichnamige Brüche subtrahieren"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "D – Sachaufgaben und Rechenketten",
+   "frage": "Eine Klasse fährt zum Zoo. 1/2 der Kinder fährt mit dem Rad. 2/5 fahren mit dem Bus. Der Rest läuft. Welcher Anteil der Kinder läuft?",
+   "info": "Alle Kinder sind 1 = 10/10. 1 − 1/2 − 2/5 = 10/10 − 5/10 − 4/10 = 1/10. 9/10 fahren mit Rad oder Bus, das ist nicht der Rest. 4/7 entsteht, wenn man bei 1/2 + 2/5 die Nenner addiert (3/7) und dann 1 − 3/7 rechnet.",
+   "antworten": [
+    "1/10",
+    "4/7",
+    "1/2",
+    "9/10"
+   ],
+   "richtig": 0,
+   "lesen": [
+    "Von 1 subtrahieren",
+    "Ungleichnamige Brüche subtrahieren"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "D – Sachaufgaben und Rechenketten",
+   "frage": "Zahlenrätsel: Welcher Bruch fehlt? Schreibe ihn vollständig gekürzt.",
+   "text": "a) {{3}}/{{5}} − 1/10 = 1/2\nb) 11/12 − {{7}}/{{12}} = 1/3",
+   "tipp": "Bei a) machst du das Minus mit Plus rückgängig. Bei b) suchst du den Unterschied zwischen 11/12 und 1/3.",
+   "info": "a) Minus wird durch Plus rückgängig gemacht: 1/2 + 1/10 = 5/10 + 1/10 = 6/10 = 3/5. Probe: 3/5 − 1/10 = 6/10 − 1/10 = 5/10 = 1/2. b) Der fehlende Bruch ist der Unterschied: 11/12 − 1/3 = 11/12 − 4/12 = 7/12. Probe: 11/12 − 7/12 = 4/12 = 1/3.",
+   "lesen": "Probe und typische Fehler beim Subtrahieren"
+  },
+  {
+   "typ": "reihenfolge",
+   "abschnitt": "D – Sachaufgaben und Rechenketten",
+   "frage": "Rechne jede Aufgabe aus. Ordne die Aufgaben nach ihrem Ergebnis. Das kleinste Ergebnis kommt zuerst.",
+   "info": "9/10 − 7/10 = 2/10 = 1/5; 7/12 − 1/4 = 7/12 − 3/12 = 4/12 = 1/3; 11/14 − 2/7 = 11/14 − 4/14 = 7/14 = 1/2; 1 − 1/4 = 4/4 − 1/4 = 3/4. Mit dem Nenner 60 verglichen: 1/5 = 12/60, 1/3 = 20/60, 1/2 = 30/60, 3/4 = 45/60.",
+   "schritte": [
+    "9/10 − 7/10",
+    "7/12 − 1/4",
+    "11/14 − 2/7",
+    "1 − 1/4"
+   ],
+   "lesen": [
+    "Gleichnamige Brüche subtrahieren",
+    "Ungleichnamige Brüche subtrahieren",
+    "Von 1 subtrahieren"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Berechne. Kürze vollständig.",
+   "text": "a) 9/14 − 2/14 = {{1}}/{{2}}\nb) 13/15 − 1/15 = {{4}}/{{5}}",
+   "info": "9/14 − 2/14 = 7/14 = 1/2; 13/15 − 1/15 = 12/15 = 4/5.",
+   "lesen": "Gleichnamige Brüche subtrahieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Berechne. Kürze vollständig.",
+   "text": "a) 4/5 − 3/10 = {{1}}/{{2}}\nb) 7/9 − 1/6 = {{11}}/{{18}}\nc) 5/8 − 1/12 = {{13}}/{{24}}",
+   "tipp": "Hauptnenner: a) 10, b) 18, c) 24.",
+   "info": "4/5 − 3/10 = 8/10 − 3/10 = 5/10 = 1/2; 7/9 − 1/6 = 14/18 − 3/18 = 11/18; 5/8 − 1/12 = 15/24 − 2/24 = 13/24.",
+   "lesen": "Ungleichnamige Brüche subtrahieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Wie viel fehlt zu einem Ganzen? Berechne. Kürze vollständig.",
+   "text": "a) 1 − 5/16 = {{11}}/{{16}}\nb) 1 − 7/20 = {{13}}/{{20}}",
+   "info": "1 − 5/16 = 16/16 − 5/16 = 11/16; 1 − 7/20 = 20/20 − 7/20 = 13/20.",
+   "lesen": "Von 1 subtrahieren"
+  },
+  {
+   "typ": "mc",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Welche Rechnungen sind richtig? Mehrere sind richtig.",
+   "tipp": "Rechne selbst nach oder mache die Probe mit Plus.",
+   "info": "4/5 − 1/10 = 8/10 − 1/10 = 7/10; 3/8 − 1/4 = 3/8 − 2/8 = 1/8; 5/9 − 1/3 = 5/9 − 3/9 = 2/9; 1 − 4/11 = 11/11 − 4/11 = 7/11; 11/12 − 1/6 = 11/12 − 2/12 = 9/12 = 3/4. Bei 4/6 und 10/6 wurden die Nenner subtrahiert.",
+   "antworten": [
+    "4/5 − 1/10 = 7/10",
+    "3/8 − 1/4 = 1/8",
+    "1 − 4/11 = 7/11",
+    "5/9 − 1/3 = 4/6",
+    "11/12 − 1/6 = 10/6"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "lesen": "Probe und typische Fehler beim Subtrahieren"
+  },
+  {
+   "typ": "kurz",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Max übt 3/5 Stunde Klavier. Lea übt 3/4 Stunde Geige. Wie viele Minuten übt Lea länger als Max?",
+   "info": "Weg 1: 3/4 h = 45 min und 3/5 h = 36 min. 45 min − 36 min = 9 min. Weg 2: 3/4 − 3/5 = 15/20 − 12/20 = 3/20 h. 60 : 20 · 3 = 9 min.",
+   "richtig": [
+    "9",
+    "9 min",
+    "9min"
+   ],
+   "einheit": "min",
+   "lesen": "Ungleichnamige Brüche subtrahieren"
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Auf einem Schulhof sind 2/5 der Fläche Spielfeld. 1/4 der Fläche ist Wiese. Der Rest sind Wege. Welcher Anteil der Fläche sind Wege? Kürze vollständig.",
+   "text": "Wege sind {{7}}/{{20}} der Fläche.",
+   "tipp": "Die ganze Fläche ist 1. Der Hauptnenner ist 20.",
+   "info": "Die ganze Fläche ist 1 = 20/20. 1 − 2/5 − 1/4 = 20/20 − 8/20 − 5/20 = 7/20.",
+   "lesen": [
+    "Von 1 subtrahieren",
+    "Ungleichnamige Brüche subtrahieren"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Berechne von links nach rechts. Kürze vollständig. Ist das Ergebnis größer als 1, schreibe es als gemischte Zahl.",
+   "text": "a) 9/10 − 1/4 − 1/5 = {{9}}/{{20}}\nb) 3/2 − 1/4 + 1/8 = {{1}} {{3}}/{{8}}",
+   "info": "9/10 − 1/4 − 1/5 = 18/20 − 5/20 − 4/20 = 9/20; 3/2 − 1/4 + 1/8 = 12/8 − 2/8 + 1/8 = 11/8 = 1 3/8.",
+   "lesen": "Ungleichnamige Brüche subtrahieren"
+  },
+  {
+   "typ": "frei",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Berechne 5/6 − 3/10. Schreibe alle Schritte auf und erkläre sie in kurzen Sätzen.",
+   "punkte": 3,
+   "muster": "Die Nenner sind verschieden. Der Hauptnenner von 6 und 10 ist 30. 5/6 wird mit 5 erweitert: 25/30. 3/10 wird mit 3 erweitert: 9/30. Dann Zähler minus Zähler und kürzen: 5/6 − 3/10 = 25/30 − 9/30 = 16/30 = 8/15.",
+   "kriterien": [
+    "Hauptnenner 30 gefunden.",
+    "Richtig erweitert: 25/30 und 9/30.",
+    "Ergebnis 16/30, vollständig gekürzt 8/15."
+   ],
+   "lesen": "Ungleichnamige Brüche subtrahieren"
+  },
+  {
+   "typ": "tf",
+   "abschnitt": "E – Klassenarbeits-Mix",
+   "frage": "Ben rechnet 4/9 − 1/6 = 5/18. Die Probe 5/18 + 1/6 ergibt 4/9. Bens Ergebnis stimmt also.",
+   "info": "Probe: 5/18 + 1/6 = 5/18 + 3/18 = 8/18 = 4/9. Es kommt die erste Zahl heraus. Bens Rechnung: 4/9 − 1/6 = 8/18 − 3/18 = 5/18.",
+   "richtig": true,
+   "lesen": "Probe und typische Fehler beim Subtrahieren"
+  }
+ ],
+ "nachlesen": {
+  "A – Gleichnamige Brüche subtrahieren": "Gleichnamige Brüche subtrahieren",
+  "B – Ungleichnamige Brüche subtrahieren": "Ungleichnamige Brüche subtrahieren",
+  "C – Von 1 subtrahieren, Probe und Fehler": [
+   "Von 1 subtrahieren",
+   "Probe und typische Fehler beim Subtrahieren"
+  ],
+  "D – Sachaufgaben und Rechenketten": [
+   "Ungleichnamige Brüche subtrahieren",
+   "Von 1 subtrahieren"
+  ],
+  "E – Klassenarbeits-Mix": [
+   "Gleichnamige Brüche subtrahieren",
+   "Ungleichnamige Brüche subtrahieren",
+   "Von 1 subtrahieren",
+   "Probe und typische Fehler beim Subtrahieren"
+  ]
+ },
+ "termin": "2026-12-15",
+ "reihenfolge": 11,
+ "gruppe": "Mathearbeit 15.12.2026",
+ "dauerhaft": false,
+ "probe": false,
+ "karte": {
+  "titel": "Minus-Meister",
+  "motiv": "➖",
+  "text": "Zähler subtrahieren, der Nenner bleibt. Von 1 abziehen und die Probe mit Plus machen."
+ }
+}
