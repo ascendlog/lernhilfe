@@ -261,6 +261,17 @@ details.lesen summary{display:block;cursor:pointer;padding:.55rem .85rem;overflo
 .lesen-q{font-size:.92rem}
 .merke{background:color-mix(in srgb,var(--accent) 11%,var(--surface));border-radius:10px;padding:.55rem .95rem;margin-top:.7rem}
 .merke p{margin:.2rem 0}
+.vl-row{margin:0 0 .5rem}
+.lbtools{margin:.2rem 0 1rem}
+.lbtools label{font-size:.92rem}
+.lbtools .stimmenblock{margin:.3rem 0 .7rem}
+.stimmen-t{font-size:.92rem}
+.vl-opt{display:flex;gap:.5rem;align-items:center;margin:.5rem 0}
+.liest{background:color-mix(in srgb,var(--accent) 24%,transparent);border-radius:6px;box-shadow:0 0 0 .3rem color-mix(in srgb,var(--accent) 24%,transparent)}
+.merke.liest{background:color-mix(in srgb,var(--accent) 30%,var(--surface))}
+.vorbar{position:sticky;bottom:.6rem;z-index:6;margin-top:1rem;background:var(--surface);border:1.5px solid var(--accent);border-radius:14px;padding:.55rem .8rem;box-shadow:var(--shadow);display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .9rem}
+.vorbar-titel{font-weight:650;flex:1 1 100%;overflow-wrap:anywhere}
+.vorbar .listen-msg{margin:0;flex:1 1 12rem;font-size:.88rem}
 /* Auswahl „Wer lernt?“ */
 .who-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;margin-top:1.4rem}
 .who{--ph:228;--pa:#ffc233;position:relative;overflow:hidden;isolation:isolate;min-height:210px;display:flex;flex-direction:column;justify-content:flex-end;font:inherit;color:var(--ink);text-align:left;padding:1.4rem 1.6rem;border-radius:22px;border:1.5px solid hsl(var(--ph) 24% 27%);background:hsl(var(--ph) 32% 15%);cursor:pointer;transition:transform .15s,border-color .15s}
@@ -1024,7 +1035,7 @@ function renderHome() {
 
 /* ========== Lernblatt ========== */
 function lbBody(sec) { /* Inhalt eines Lernblatt-Abschnitts (ohne Überschrift) */
-  return `${bildSrc(sec.bild) ? `<img class="bild" src="${bildSrc(sec.bild)}" alt="${esc(sec.bildAlt || 'Abbildung')}">` : ''}${rt(sec.text)}${sec.merke ? `<div class="merke"><strong>Merke:</strong> ${inl(sec.merke)}</div>` : ''}`;
+  return `${rw(vlKnopfHtml, '')}${bildSrc(sec.bild) ? `<img class="bild" src="${bildSrc(sec.bild)}" alt="${esc(sec.bildAlt || 'Abbildung')}">` : ''}${rt(sec.text)}${sec.merke ? `<div class="merke"><strong>Merke:</strong> ${inl(sec.merke)}</div>` : ''}`;
 }
 /* Nachlesen: Verweis einer falsch beantworteten Aufgabe auf Abschnitte des Lernblatts.
    Aufgabe: "lesen"; Paket: "nachlesen" (Abschnitt der Aufgabe → Verweis), "quelle" (z. B. Lehrbrief). Ein Verweis ist der Titel eines Lernblatt-Abschnitts
@@ -1039,17 +1050,18 @@ function lesenHtml(t, p) {
     const q = ref.paket === p.id ? p : getPack(ref.paket);
     const sec = q && (q.lernblatt || []).find(x => x.titel === ref.titel);
     if (!sec) return '';
-    return `<details class="lesen"><summary>📖 Nachlesen: <strong>${esc(sec.titel)}</strong>${q === p ? '' : ` <span class="muted">(Lernblatt „${esc(q.titel)}“)</span>`}</summary><div class="lesen-body">${lbBody(sec)}${q.quelle ? `<p class="muted lesen-q">Mehr dazu: ${inl(q.quelle)}</p>` : ''}</div></details>`;
+    return `<details class="lesen"><summary>📖 Nachlesen: <strong>${esc(sec.titel)}</strong>${q === p ? '' : ` <span class="muted">(Lernblatt „${esc(q.titel)}“)</span>`}</summary><div class="lesen-body" data-fach="${esc(q.fach || '')}">${lbBody(sec)}${q.quelle ? `<p class="muted lesen-q">Mehr dazu: ${inl(q.quelle)}</p>` : ''}</div></details>`;
   }).join('');
   return out ? `<div class="lesenbox">${out}</div>` : '';
 }
 function renderLernblatt(id) {
   const p = getPack(id); if (!p || !p.lernblatt || !p.lernblatt.length) return go(H());
   $('#crumb').textContent = p.titel;
-  $('#app').innerHTML = `<div class="col"><p><button class="link" data-act="home">Zur Übersicht</button></p><h1>${esc(p.titel)}</h1><p class="muted">Lernblatt zum Durchlesen vor dem Üben.</p>` +
-    (p.hinweis ? `<p class="note">⚠ ${inl(p.hinweis)}</p>` : '') +
-    (p.lernblatt || []).map(sec => `<section class="card blatt"><h2>${esc(sec.titel)}</h2>${lbBody(sec)}</section>`).join('') +
-    `<div class="row">${p.ueben === false ? '' : `<button class="btn" data-act="ueben" data-id="${esc(p.id)}">Jetzt üben</button>`}${p.probe === false ? '' : `<button class="btn${p.ueben === false ? '' : ' sec'}" data-act="test" data-id="${esc(p.id)}">${wort().probe}</button>`}</div></div>`;
+  $('#app').innerHTML = `<div class="col" data-fach="${esc(p.fach || '')}"><p><button class="link" data-act="home">Zur Übersicht</button></p><h1 id="lbTitel">${esc(p.titel)}</h1><p class="muted">Lernblatt zum Durchlesen vor dem Üben.</p>${rw(() => vlWerkzeug(p), '')}` +
+    `<div id="lbInhalt">` + (p.hinweis ? `<p class="note">⚠ ${inl(p.hinweis)}</p>` : '') +
+    (p.lernblatt || []).map(sec => `<section class="card blatt"><h2>${esc(sec.titel)}</h2>${lbBody(sec)}</section>`).join('') + `</div>` +
+    `<div class="row">${p.ueben === false ? '' : `<button class="btn" data-act="ueben" data-id="${esc(p.id)}">Jetzt üben</button>`}${p.probe === false ? '' : `<button class="btn${p.ueben === false ? '' : ' sec'}" data-act="test" data-id="${esc(p.id)}">${wort().probe}</button>`}</div>` +
+    `<div class="vorbar" id="vorbar" hidden><div class="vorbar-titel" hidden></div><p class="listen-msg" role="status" aria-live="polite" hidden></p><div class="vorbar-ctl row" hidden><button type="button" class="btn sm" data-act="vl-pause">⏸ Pause</button><button type="button" class="btn sm" data-act="vl-weiter" hidden>▶ Weiter</button><button type="button" class="btn sm ghost" data-act="vl-stop">⏹ Stopp</button></div></div></div>`;
 }
 
 /* ========== Sitzung ========== */
@@ -2676,7 +2688,16 @@ document.addEventListener('click', e => {
     case 'hint': { const { s, idx } = curTask(); s.hint[idx] = true; save(); renderTask(); break; }
     case 'speak': { const { t } = curTask(); speak(t.vorlesen.text, t.vorlesen.sprache); break; }
     case 'stop': stopSpeech(); break;
-    case 'stimme-test': { const box = el.closest('.ton'), sel = box && box.querySelector('select.stimme'); if (!sel) break; const l = sel.dataset.lang || 'en-GB'; stimmeMerken(l.slice(0, 2).toLowerCase(), sel.value); speak(({ en: 'Hello! This is a test of the voice.', de: 'Hallo! Das ist ein Test der Stimme.' })[l.slice(0, 2).toLowerCase()] || 'Test.', l); break; }
+    case 'vl-alles': case 'vl-abschnitt': {
+      if (vl.aktiv && vl.knopf === el) { stopSpeech(); break; }
+      const roots = act === 'vl-alles' ? [$('#lbTitel'), $('#lbInhalt')] : [el.closest('section.blatt, .lesen-body')];
+      if (roots.every(Boolean)) vlStart(roots, 0, el);
+      break;
+    }
+    case 'vl-pause': vlPause(); break;
+    case 'vl-weiter': vlWeiter(); break;
+    case 'vl-stop': stopSpeech(); break;
+    case 'stimme-test': { const box = el.closest('.stimmenblock') || el.closest('.ton'), sel = box && box.querySelector('select.stimme'); if (!sel) break; const l = sel.dataset.lang || 'en-GB'; stimmeMerken(l.slice(0, 2).toLowerCase(), sel.value); speak(({ en: 'Hello! This is a test of the voice.', de: 'Hallo! Das ist ein Test der Stimme.' })[l.slice(0, 2).toLowerCase()] || 'Test.', l); break; }
     case 'eingabe': { try { localStorage.setItem('lernhilfe.eingabe', eingabe() === 'ziehen' ? 'tippen' : 'ziehen'); } catch (err) { /* ohne Speicher gilt die Standardeinstellung */ } actGap = null; redrawAnswer(); break; }
     case 'up': moveStep(+el.dataset.pos, -1); break;
     case 'down': moveStep(+el.dataset.pos, 1); break;
@@ -2700,6 +2721,7 @@ window.addEventListener('pagehide', () => save(true));
 document.addEventListener('input', onInput);
 document.addEventListener('change', onInput);
 document.addEventListener('change', e => { const el = e.target; if (el && el.matches && el.matches('select.stimme')) stimmeMerken((el.dataset.lang || 'en-GB').slice(0, 2).toLowerCase(), el.value); });
+document.addEventListener('change', e => { const el = e.target; if (el && el.matches && el.matches('select.tempo') && TEMPO[el.value]) { try { localStorage.setItem('lernhilfe.tempo', el.value); } catch (err) { /* gilt dann bis zum Neuladen nicht */ } } });
 document.addEventListener('toggle', e => {
   const d = e.target;
   if (d && d.matches && d.matches('details.fold[data-hid]')) { if (d.open) hinweisAuf.add(d.dataset.hid); else hinweisAuf.delete(d.dataset.hid); }
@@ -2729,9 +2751,10 @@ window.addEventListener('drop', e => { e.preventDefault(); dragDepth = 0; docume
    versucht, sonst steht eine verständliche Meldung da und der Text zum Vorlesen für die Eltern klappt auf. */
 if ('speechSynthesis' in window) { try { speechSynthesis.getVoices(); } catch (e) { /* lädt die Stimmenliste vor */ } }
 function speechMsg(text, oeffnen) {
-  const m = document.querySelector('.listen-msg'); if (!m) return;
+  const m = spMsgEl && document.contains(spMsgEl) ? spMsgEl : document.querySelector('.listen-msg'); if (!m) return;
   m.textContent = text || ''; m.hidden = !text;
   if (oeffnen) { const d = m.closest('.listen') && m.closest('.listen').querySelector('details.script'); if (d) d.open = true; }
+  if (m.closest('.vorbar')) vlBarZeigen();
 }
 function speechChunks(text) {
   const MAX = 170, t = String(text).replace(/\s+/g, ' ').trim(); if (!t) return [];
@@ -2773,56 +2796,69 @@ function speechStimmen(l) {
   reihe.push(null);                                                        /* zuletzt: das System wählt anhand der Sprache selbst */
   return { reihe, n: vs.length, gibt: gleich.length > 0 };
 }
-function stimmenFuellen(d) { /* Auswahlliste „Kein Ton? Stimme wählen“ füllen (die Stimmenliste kommt auf Handys oft erst spät) */
-  const sel = d && d.querySelector('select.stimme'); if (!sel) return;
-  const sp = (sel.dataset.lang || 'en-GB').slice(0, 2).toLowerCase(), gew = stimmeGemerkt(sp);
-  let vs = []; try { vs = speechSynthesis.getVoices() || []; } catch (e) { vs = []; }
-  const liste = vs.filter(x => speechSprache(x) === sp), L = (sel.dataset.lang || 'en-GB').toLowerCase();
-  const opt = x => { const id = x.voiceURI || x.name; return `<option value="${esc(id)}"${id === gew ? ' selected' : ''}>${esc(x.name)} (${esc(x.lang)}${x.localService ? '' : ', online'})</option>`; };
-  const gut = liste.filter(x => speechVoll(x) === L && !spass(x)), rest = liste.filter(x => !gut.includes(x));
-  sel.innerHTML = '<option value="">Automatisch (das Gerät wählt)</option>' + (gut.length && rest.length ? '<optgroup label="Empfohlen">' + gut.map(opt).join('') + '</optgroup><optgroup label="Weitere Stimmen (auch Spaßstimmen)">' + rest.map(opt).join('') + '</optgroup>' : liste.map(opt).join(''));
-  const n = d.querySelector('.stimmen-n'); if (n) n.textContent = liste.length ? liste.length + (liste.length === 1 ? ' Stimme' : ' Stimmen') + ' auf diesem Gerät gefunden.' : 'Auf diesem Gerät wurde keine passende Stimme gefunden.';
+function stimmenFuellen(d) { /* Auswahllisten „Kein Ton? Stimme wählen“ füllen (die Stimmenliste kommt auf Handys oft erst spät); mehrere Listen, z. B. Deutsch und Englisch */
+  if (!d) return;
+  d.querySelectorAll('select.stimme').forEach(sel => {
+    const sp = (sel.dataset.lang || 'en-GB').slice(0, 2).toLowerCase(), gew = stimmeGemerkt(sp);
+    let vs = []; try { vs = speechSynthesis.getVoices() || []; } catch (e) { vs = []; }
+    const liste = vs.filter(x => speechSprache(x) === sp), L = (sel.dataset.lang || 'en-GB').toLowerCase();
+    const opt = x => { const id = x.voiceURI || x.name; return `<option value="${esc(id)}"${id === gew ? ' selected' : ''}>${esc(x.name)} (${esc(x.lang)}${x.localService ? '' : ', online'})</option>`; };
+    const gut = liste.filter(x => speechVoll(x) === L && !spass(x)), rest = liste.filter(x => !gut.includes(x));
+    sel.innerHTML = '<option value="">Automatisch (das Gerät wählt)</option>' + (gut.length && rest.length ? '<optgroup label="Empfohlen">' + gut.map(opt).join('') + '</optgroup><optgroup label="Weitere Stimmen (auch Spaßstimmen)">' + rest.map(opt).join('') + '</optgroup>' : liste.map(opt).join(''));
+    const n = (sel.closest('.stimmenblock') || d).querySelector('.stimmen-n'); if (n) n.textContent = liste.length ? liste.length + (liste.length === 1 ? ' Stimme' : ' Stimmen') + ' auf diesem Gerät gefunden.' : 'Auf diesem Gerät wurde keine passende Stimme gefunden.';
+  });
 }
 if ('speechSynthesis' in window && speechSynthesis.addEventListener) { try { speechSynthesis.addEventListener('voiceschanged', () => document.querySelectorAll('details.ton[open]').forEach(stimmenFuellen)); } catch (e) { /* nur eine Bequemlichkeit */ } }
-let spTok = 0, spQueue = [], spTimer = null;
-function stopSpeech() {
+let spTok = 0, spQueue = [], spTimer = null, spMsgEl = null; /* spMsgEl: Meldungszeile der laufenden Ausgabe (leer: die erste .listen-msg der Seite) */
+function spHalt() { /* Sprachausgabe anhalten (der Zustand des Lernblatt-Vorlesens bleibt, z. B. für „Pause“) */
   spTok++; clearTimeout(spTimer); spQueue = [];
   if ('speechSynthesis' in window) { try { speechSynthesis.cancel(); } catch (e) { /* nichts zu stoppen */ } }
   speechMsg('');
 }
-function speak(text, lang) {
-  const l = lang || 'en-GB', tok = ++spTok; clearTimeout(spTimer); speechMsg('');
-  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') { speechMsg('Dieser Browser kann nicht vorlesen. Der Text zum Vorlesen steht darunter.', true); return; }
-  const ss = window.speechSynthesis, chunks = speechChunks(text); if (!chunks.length) return;
-  const sprachwort = ({ en: 'englische', de: 'deutsche', fr: 'französische', es: 'spanische', it: 'italienische' })[l.slice(0, 2).toLowerCase()] || 'passende';
+function stopSpeech() { spHalt(); vlReset(); }
+/* speak(text, sprache) liest einen Text; mit opts.teile = [{ c: Text, l: Sprache, e: Nummer der Einheit }] eine Folge von Stücken, auch in wechselnden Sprachen
+   (Lernblatt). Weitere opts: tempo, ohneText (kein Hinweis auf „Text zum Vorlesen“), startMsg(stimme), einheit(e) beim Start einer neuen Einheit, ende(mitFehler). */
+function speak(text, lang, opts) {
+  opts = opts || {};
+  const l0 = lang || 'en-GB', tok = ++spTok; clearTimeout(spTimer); speechMsg(''); spMsgEl = opts.msg || null;
+  const ende = f => { if (opts.ende) opts.ende(f); };
+  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') { speechMsg('Dieser Browser kann nicht vorlesen.' + (opts.ohneText ? '' : ' Der Text zum Vorlesen steht darunter.'), true); ende(true); return; }
+  const ss = window.speechSynthesis, teile = opts.teile || speechChunks(text).map(c => ({ c, l: l0 })); if (!teile.length) { ende(); return; }
+  const sprachwort = ({ en: 'englische', de: 'deutsche', fr: 'französische', es: 'spanische', it: 'italienische' })[teile[0].l.slice(0, 2).toLowerCase()] || 'passende';
   const meldung = (er, info) => {
     let m;
-    if (er === 'not-allowed') m = 'Der Browser hat die Sprachausgabe nicht erlaubt. Bitte „Anhören“ noch einmal antippen.';
+    if (er === 'not-allowed') m = 'Der Browser hat die Sprachausgabe nicht erlaubt. Bitte noch einmal antippen.';
     else if (er === 'language-unavailable' || er === 'voice-unavailable' || (info && info.n && !info.gibt)) m = 'Auf diesem Gerät ist keine ' + sprachwort + ' Stimme installiert. In den Einstellungen unter „Text-in-Sprache“ (Android) bzw. „Gesprochene Inhalte“ (iPhone) lässt sich eine nachladen.';
     else m = 'Die Sprachausgabe startet auf diesem Gerät nicht' + (er && er !== 'timeout' ? ' (' + er + ')' : '') + '. Lautstärke prüfen (beim iPhone auch den Stummschalter) und noch einmal versuchen.';
-    return m + ' Den Text zum Vorlesen findest du darunter.';
+    return m + (opts.ohneText ? '' : ' Den Text zum Vorlesen findest du darunter.');
   };
-  const fehler = (er, info) => { spTok++; clearTimeout(spTimer); spQueue = []; speechMsg(meldung(er, info), true); };
+  const fehler = (er, info) => { spTok++; clearTimeout(spTimer); spQueue = []; speechMsg(meldung(er, info), true); ende(true); };
   const versuche = (ci, t) => {
-    const info = speechStimmen(l), v = info.reihe[ci];
-    if (v === undefined) { fehler('', info); return; }
+    const infos = {}; teile.forEach(x => { if (!infos[x.l]) infos[x.l] = speechStimmen(x.l); });
+    const info = infos[teile[0].l], n = Math.max.apply(null, Object.keys(infos).map(k => infos[k].reihe.length));
+    if (ci >= n) { fehler('', info); return; }
+    const stimme = k => { const r = infos[k].reihe; return r[Math.min(ci, r.length - 1)]; }, v = stimme(teile[0].l);
     let gestartet = false, vorbei = false;
     const weiter = er => { /* Start gescheitert: nächste Stimme, sonst Meldung */
       if (vorbei || t !== spTok) return; vorbei = true; clearTimeout(spTimer);
       if (er === 'timeout') speechMsg(meldung(er, info), true); /* Hinweis gleich zeigen, während noch eine andere Stimme versucht wird */
-      if (ci + 1 < info.reihe.length) { const t2 = ++spTok; try { ss.cancel(); } catch (e) { /* egal */ } setTimeout(() => { if (t2 === spTok) versuche(ci + 1, t2); }, 150); }
+      if (ci + 1 < n) { const t2 = ++spTok; try { ss.cancel(); } catch (e) { /* egal */ } setTimeout(() => { if (t2 === spTok) versuche(ci + 1, t2); }, 150); }
       else fehler(er, info);
     };
-    const reihe = chunks.map(c => {
-      const u = new SpeechSynthesisUtterance(c); u.lang = l; u.rate = 0.88; if (v) u.voice = v;
+    const reihe = teile.map((x, i) => {
+      const u = new SpeechSynthesisUtterance(x.c); u.lang = x.l; u.rate = opts.tempo || 0.88; const sv = stimme(x.l); if (sv) u.voice = sv;
       u.onerror = e => {
         const er = e && e.error; if (er === 'canceled' || er === 'interrupted' || t !== spTok) return;
         if (gestartet) fehler(er, info); else weiter(er);
       };
+      u.onstart = () => {
+        if (t !== spTok) return;
+        if (i === 0) { gestartet = true; clearTimeout(spTimer); speechMsg(opts.startMsg ? opts.startMsg(v) : 'Wird vorgelesen (Stimme: ' + (v ? v.name : 'Systemstimme') + ')' + (istHandy() ? '. Kein Ton? Lautstärke prüfen (iPhone: Stummschalter aus) oder unten „Stimme wählen“ öffnen und eine andere Stimme probieren.' : ' …')); }
+        if (opts.einheit && x.e !== undefined && (i === 0 || teile[i - 1].e !== x.e)) opts.einheit(x.e);
+      };
+      if (i === teile.length - 1) u.onend = () => { if (t !== spTok) return; clearTimeout(spTimer); spQueue = []; speechMsg(''); ende(); };
       return u;
     });
-    reihe[0].onstart = () => { if (t !== spTok) return; gestartet = true; clearTimeout(spTimer); speechMsg('Wird vorgelesen (Stimme: ' + (v ? v.name : 'Systemstimme') + ')' + (istHandy() ? '. Kein Ton? Lautstärke prüfen (iPhone: Stummschalter aus) oder unten „Stimme wählen“ öffnen und eine andere Stimme probieren.' : ' …')); };
-    reihe[reihe.length - 1].onend = () => { if (t !== spTok) return; clearTimeout(spTimer); spQueue = []; speechMsg(''); };
     spQueue = reihe; /* Verweis halten: sonst räumt der Browser die Objekte manchmal vor dem Ende weg */
     reihe.forEach(u => ss.speak(u));
     spTimer = setTimeout(() => { if (t === spTok && !gestartet) weiter('timeout'); }, 4000);
@@ -2831,6 +2867,224 @@ function speak(text, lang) {
   if (ss.speaking || ss.pending) { try { ss.cancel(); } catch (e) { /* egal */ } setTimeout(() => { if (tok === spTok) versuche(0, tok); }, 150); }
   else versuche(0, tok); /* sofort, solange die Berührung noch zählt (iPhone) */
 }
+
+/* ========== Lernblatt vorlesen ========== */
+/* Knopf „Vorlesen“ je Abschnitt (auch im Kasten „Nachlesen“) und „Lernblatt vorlesen“ oben. Gelesen wird Einheit für Einheit (Überschrift, Absatz, Listenpunkt, Merke-Kasten);
+   die gerade gelesene Einheit ist markiert (Mitlesen), unten steht eine Leiste mit Pause und Stopp. Pause hält an und macht an der Einheit weiter.
+   Vorher wird der Text für die Sprachausgabe aufbereitet (Brüche, Rechenzeichen, Abkürzungen, Pfeile). Bei Englisch wechseln die Stimmen zwischen Deutsch und Englisch. */
+const TEMPO = { langsam: 0.7, normal: 0.88, schnell: 1.05 };
+function tempoGew() { try { const t = localStorage.getItem('lernhilfe.tempo'); return TEMPO[t] ? t : 'normal'; } catch (e) { return 'normal'; } }
+const vlKann = () => 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
+let vl = { aktiv: false, pause: false, roots: [], einheiten: [], pos: 0, knopf: null };
+
+const ZAHLW = ['null', 'ein', 'zwei', 'drei', 'vier', 'fünf', 'sechs', 'sieben', 'acht', 'neun', 'zehn', 'elf', 'zwölf', 'dreizehn', 'vierzehn', 'fünfzehn', 'sechzehn', 'siebzehn', 'achtzehn', 'neunzehn'];
+const ZEHNERW = ['', '', 'zwanzig', 'dreißig', 'vierzig', 'fünfzig', 'sechzig', 'siebzig', 'achtzig', 'neunzig'];
+function zahlWort(n) { /* 1 bis 999 */
+  if (n < 20) return ZAHLW[n];
+  if (n < 100) return (n % 10 ? (n % 10 === 1 ? 'ein' : ZAHLW[n % 10]) + 'und' : '') + ZEHNERW[Math.floor(n / 10)];
+  const h = Math.floor(n / 100), r = n % 100;
+  return (h === 1 ? 'ein' : ZAHLW[h]) + 'hundert' + (r ? zahlWort(r) : '');
+}
+function bruchWort(z, n) { /* 3/4 → „3 Viertel“, 1/2 → „ein halb“, 7/24 → „7 vierundzwanzigstel“ */
+  if (n < 2 || n > 999) return null;
+  let nenner = ({ 2: 'halb', 3: 'drittel', 4: 'viertel', 7: 'siebtel', 8: 'achtel' })[n];
+  if (!nenner) nenner = (n < 20 ? zahlWort(n) + 'tel' : zahlWort(n).replace(/^ein(?=hundert)/, '') + 'stel');
+  if (n === 2) return z === 1 ? 'ein halb' : z + ' halbe';
+  return (z === 1 ? 'ein' : z) + ' ' + nenner.charAt(0).toUpperCase() + nenner.slice(1);
+}
+const VL_ABK = [[/\bz\. ?B\./g, 'zum Beispiel'], [/\bv\. ?Chr\./g, 'vor Christus'], [/\bn\. ?Chr\./g, 'nach Christus'], [/\bd\. ?h\./g, 'das heißt'], [/\bu\. ?a\./g, 'unter anderem'], [/\bo\. ?ä\./g, 'oder ähnliches'],
+  [/\bz\. ?T\./g, 'zum Teil'], [/\bu\. ?U\./g, 'unter Umständen'], [/\bggf\./g, 'gegebenenfalls'], [/\bevtl\./g, 'eventuell'], [/\bvgl\./g, 'vergleiche'], [/\bAbb\./g, 'Abbildung'], [/\bNr\./g, 'Nummer'],
+  [/\bbzw\./g, 'beziehungsweise'], [/\busw\./g, 'und so weiter'], [/\betc\./g, 'et cetera'], [/\bca\./g, 'circa'], [/\bMio\./g, 'Millionen'], [/\bMrd\./g, 'Milliarden'], [/\bTsd\./g, 'Tausend'],
+  [/\bJhd?\./g, 'Jahrhundert'], [/\bS\.(?= ?\d)/g, 'Seite'], [/\bsog\./g, 'sogenannte'], [/\bmax\./g, 'maximal'], [/\binkl\./g, 'inklusive']];
+const VL_GRIECH = { α: 'Alpha', β: 'Beta', γ: 'Gamma', δ: 'Delta', ε: 'Epsilon', η: 'Eta', θ: 'Theta', λ: 'Lambda', μ: 'Mü', π: 'Pi', ρ: 'Rho', σ: 'Sigma', τ: 'Tau', φ: 'Phi', χ: 'Chi', ψ: 'Psi', ω: 'Omega', Δ: 'Delta', Σ: 'Summe', Ω: 'Omega' };
+const VL_EINHEIT = { km: 'Kilometer', dm: 'Dezimeter', cm: 'Zentimeter', mm: 'Millimeter', mg: 'Milligramm', kg: 'Kilogramm', ml: 'Milliliter', m: 'Meter', g: 'Gramm', l: 'Liter' };
+const vlFeinweg = s => s.replace(/[\p{Extended_Pictographic}\uFE0F\u20E3]/gu, '').replace(/[\u00a0\u202f]/g, ' ');
+function vorlesEn(s) { /* englische Stellen: nur Zeichen, die die Stimme sonst vorliest */
+  return vlFeinweg(s).replace(/\s*[=→⇒|\/]\s*/g, ', ').replace(/\s*\+\s*/g, ' plus ').replace(/&/g, ' and ').replace(/\s+/g, ' ').trim();
+}
+function vorlesDe(s, fach, nummer) { /* deutsche Stellen: Schreibweisen in gesprochene Wörter umsetzen */
+  const mathe = fach === 'Mathe', engl = fach === 'Englisch';
+  s = vlFeinweg(s);
+  if (nummer) s = s.replace(/(^|\n)[ \t]*([1-9])\.[ \t]+/g, '$1Nummer $2: ');
+  VL_ABK.forEach(([re, w]) => { s = s.replace(re, w); });
+  s = s.replace(/[<>=≤≥]\s*\((kleiner als|größer als|gleich|kleiner gleich|größer gleich|kleiner oder gleich|größer oder gleich)\)/g, '$1'); /* „< (kleiner als)“ nicht doppelt sprechen */
+  s = s.replace(/[αβγδεηθλμπρστφχψωΔΣΩ]/g, c => ' ' + VL_GRIECH[c] + ' ')
+    .replace(/[₀-₉]/g, c => ' ' + ZAHLW[c.charCodeAt(0) - 0x2080] + ' ').replace(/∗/g, ' geboren ').replace(/†/g, ' gestorben ').replace(/⚭/g, ' verheiratet ').replace(/∞/g, ' unendlich ')
+    .replace(/♯/g, ' Kreuz ').replace(/♭/g, ' b ').replace(/°/g, ' Grad ').replace(/(\d)\s?£/g, '$1 Pfund ');
+  s = s.replace(/\bkm\/h\b/g, 'Kilometer pro Stunde').replace(/\bm\/s\b/g, 'Meter pro Sekunde')
+    .replace(/(\d+(?:[.,]\d+)?)\s?(km|dm|cm|mm|m)²/g, (m, z, u) => z + ' Quadrat' + VL_EINHEIT[u].toLowerCase())
+    .replace(/(\d+(?:[.,]\d+)?(?:\/\d+)?)\s?(km|dm|cm|mm|mg|kg|ml|min|[mgtlh])(?![\p{L}\d])/gu, (m, z, u) => {
+      const eins = z === '1' || z.includes('/');
+      return z + ' ' + (VL_EINHEIT[u] || ({ t: eins ? 'Tonne' : 'Tonnen', h: eins ? 'Stunde' : 'Stunden', min: eins ? 'Minute' : 'Minuten' })[u]);
+    })
+    .replace(/²/g, ' hoch 2 ').replace(/³/g, ' hoch 3 ');
+  s = s.replace(/(?<![\d.,\/])(\d{1,3})\/(\d{1,3})(?![\d\/])/g, (m, z, n) => bruchWort(+z, +n) || m)
+    .replace(/(\d)\s?%/g, '$1 Prozent').replace(/%/g, ' Prozent ').replace(/(\d)\s?€/g, '$1 Euro').replace(/€/g, ' Euro ');
+  s = s.replace(/\s?[·×]\s?/g, ' mal ').replace(/(?<=[\d)\p{L}])\s:\s(?=[\d(\p{L}])/gu, ' geteilt durch ')
+    .replace(/\s?\+\s?/g, ' plus ').replace(/\s?−\s?/g, ' minus ').replace(/(?<=\d)\s-\s(?=\d)/g, ' minus ')
+    .replace(/(?<=\d)\s?–\s?(?=\d)/g, mathe ? ' minus ' : ' bis ')
+    .replace(/\s?≠\s?/g, ' ungleich ').replace(/\s?≈\s?/g, ' ungefähr gleich ').replace(/\s?≤\s?/g, ' kleiner oder gleich ').replace(/\s?≥\s?/g, ' größer oder gleich ')
+    .replace(/\s?<\s?/g, ' kleiner als ').replace(/\s?>\s?/g, ' größer als ').replace(/\s?=\s?/g, engl ? ', ' : ' gleich ').replace(/\s?[→⇒]\s?/g, engl ? ', ' : ', also ')
+    .replace(/(\p{L})\/in(nen)?(?![\p{L}])/gu, '$1in$2').replace(/(?<=\p{L})\s?\/\s?(?=\p{L})/gu, ' oder ').replace(/\s*\|\s*/g, ', ').replace(/&/g, ' und ');
+  return s.replace(/\s+/g, ' ').replace(/\s+([,.;:!?])/g, '$1').trim();
+}
+
+/* Sprachwechsel bei Englisch: Die Lernblätter erklären auf Deutsch und bringen englische Wörter und Sätze. Jede Einheit wird an Trennern (= → + – : ; Satzende, Klammern, Anführungszeichen)
+   in Stücke geteilt, die Wörter eines Stücks werden als deutsch, englisch oder unbestimmt eingestuft (Funktionswörter, Umlaute, Kurzformen), unbestimmte Wörter schließen sich dem
+   vorigen an (fett gedruckte englische Wörter in deutschen Sätzen enden bei einem nicht fetten unbestimmten Wort). Ganz unbestimmte Stücke: „links von =“ englisch, „rechts von =“ deutsch, in
+   Anführungszeichen englisch, sonst wie das vorige. Eine Näherung, kein Wörterbuch. */
+const VL_EN = new Set(('the and or but not no yes to of on at for with from by about as into than then that this these those there here what where when who why how which if because too very much many some any every each other ' +
+  'he she it we you they me him her us them my your his its our their mine yours theirs is are were be been being do does did done doing have has had having can could should would must may might shall ' +
+  "don't doesn't didn't isn't aren't wasn't weren't can't couldn't won't wouldn't shouldn't haven't hasn't hadn't i'm you're he's she's it's we're they're i'll i've " +
+  'half past quarter o\'clock one two three four five six seven eight nine ten eleven twelve twenty thirty thirteen fourteen fifteen sixteen seventeen eighteen nineteen forty fifty sixty seventy eighty ninety hundred pence pound pounds today tomorrow yesterday morning afternoon evening night monday tuesday wednesday thursday friday saturday sunday ' +
+  'go goes going went come comes coming play plays playing played swim swims swimming sing sings singing visit visits watch watches live lives like likes love loves want wants need needs make makes take takes give gives tell tells ask asks see sees look looks eat eats drink drinks sleep sleeps run runs running walk walks talk talks read reads write writes speak speaks listen listens').split(' '));
+const VL_DE = new Set(('der die das den dem des ein eine einen einem einer eines und oder aber sondern denn doch nicht kein keine keinen dieser diese dieses diesen diesem jeder jede jedes alle alles viele manche mehr sehr immer nie oft meist ' +
+  'ich du er sie es wir ihr mich dich mir dir ihn ihm uns euch man mein meine meinen dein deine deinen unser ist sind bin bist seid hat haben habe hast wird werden wurde wurden kann kannst können muss musst müssen soll sollst sollen darf dürfen ' +
+  'steht stehen gibt heißt heißen bedeutet bedeuten benutzt benutzen schreibt schreibst schreiben sagt sagen hier da dort bzw mit von vom zu zum zur bei beim nach vor für über unter durch ohne gegen um auf aus auch nur noch schon dann wenn weil dass als wie wo wer wann warum wieso ' +
+  'eins zwei drei vier fünf sechs sieben acht neun zehn elf zwölf halb trotzdem zeigt zeigen nimm nimmst sieht siehst passt brauchst braucht bildest bildet verwendest verwendet etwas nichts jetzt meistens ebenfalls statt deshalb darum dafür damit danach davor zuerst zuletzt bleibt bleiben lautet folgt gilt gelten macht machen kommt kommen ' +
+  'beispiel beispiele achtung merke tipp regel regeln frage fragen antwort wort wörter satz sätze zeit formen richtig falsch').split(' '));
+const VL_SEP = /(\s=\s|\s→\s|\s\+\s|\s[–—]\s|[„“”"]|[()]|[.!?…]+\s+|[:;]\s+)/;
+function lbStuecke(frags) { /* Stücke mit Trennern: { t, fett, zit, vor, nach }; der Trenner bleibt hinten am Stück */
+  const out = []; let inQ = false, vor = '';
+  frags.forEach(f => f.t.split(VL_SEP).forEach((s, i) => {
+    if (i % 2) { if (/[„“”"]/.test(s)) inQ = !inQ; const l = out[out.length - 1]; if (l) { l.t += s; if (!l.nach) l.nach = s; } vor = s; }
+    else if (s.trim()) { out.push({ t: s, fett: f.fett, zit: inQ, vor, nach: '' }); vor = ''; }
+    else if (out.length) out[out.length - 1].t += s;
+  }));
+  return out;
+}
+function lbWoerter(st) { /* Wörter eines Stücks: { pre: Text davor, w: Wort, tag: 'de' | 'en' | '' } */
+  const teile = st.t.split(/([\p{L}][\p{L}'’]*)/u), ws = []; let pre = teile[0];
+  for (let i = 1; i < teile.length; i += 2) { ws.push({ pre, w: teile[i], tag: '' }); pre = teile[i + 1]; }
+  ws.nachlauf = pre; let vorTag = '';
+  ws.forEach((x, i) => {
+    const k = x.w.toLowerCase().replace(/’/g, "'");
+    if (x.w === 'I' || VL_EN.has(k) || /n't$|'(s|re|m|ll|ve|d)$/.test(k)) x.tag = 'en';
+    else if (VL_DE.has(k) || /[äöüß]/.test(k) || (i > 0 && vorTag === 'de' && /^\p{Lu}/u.test(x.w))) x.tag = 'de';
+    vorTag = x.tag; x.fett = st.fett;
+  });
+  return ws;
+}
+function lbLaeufe(frags) { /* → [{ t, l: 'de-DE' | 'en-GB' }] */
+  const stuecke = lbStuecke(frags), laeufe = []; let letzte = 'de';
+  const add = (t, l) => { const L = l === 'en' ? 'en-GB' : 'de-DE', z = laeufe[laeufe.length - 1]; if (z && z.l === L) z.t += t; else laeufe.push({ t, l: L }); letzte = l; };
+  stuecke.forEach(st => {
+    const ws = lbWoerter(st), de = ws.filter(x => x.tag === 'de').length, en = ws.filter(x => x.tag === 'en').length;
+    if (!de && !en) { /* nichts Eindeutiges: nach Aufbau entscheiden; Wörter mit Großbuchstaben am Anfang sind meist ein deutsches Nomen oder Fachwort (Komparativ), vor einem Doppelpunkt eine deutsche Überschrift, sonst kleingeschrieben ein englisches Wort */
+      const wo = st.t.match(/\p{L}[\p{L}'’]*/gu) || [], gross = wo.length && /^\p{Lu}/u.test(wo[0]);
+      add(st.t, st.zit || /=/.test(st.nach) ? 'en' : /=/.test(st.vor) || /:/.test(st.nach) ? 'de' : !wo.length ? letzte : gross ? 'de' : 'en'); return;
+    }
+    if (!de) { add(st.t, 'en'); return; }            /* nur englische Wörter und Unbestimmte: ein englisches Stück */
+    if (!en) { add(st.t, 'de'); return; }            /* ebenso deutsch */
+    let l = ws.find(x => x.tag).tag, vorW = null;    /* gemischt: führende Unbestimmte gehören zum ersten Wort mit Einstufung */
+    let t = '';
+    ws.forEach(x => {
+      let tag = x.tag;
+      if (!tag) tag = vorW && vorW.tag === 'en' && vorW.fett !== x.fett ? 'de' : l;
+      if (tag !== l) { add(t, l); t = ''; l = tag; }
+      t += x.pre + x.w; vorW = { tag, fett: x.fett };
+    });
+    add(t + ws.nachlauf, l);
+  });
+  return laeufe;
+}
+
+/* Einheiten aus der Seite lesen */
+const VL_SEL = 'h1, h2, p, li, .merke, .codewrap';
+function lbFrags(el) { /* Textstücke mit Angabe „fett“ (aus <strong>) */
+  const fr = [];
+  (function lauf(n, fett) {
+    n.childNodes.forEach(c => {
+      if (c.nodeType === 3) fr.push({ t: c.textContent, fett });
+      else if (c.nodeType === 1 && c.tagName !== 'BUTTON') {
+        if (c.tagName === 'BR') { const v = fr.length ? fr[fr.length - 1].t.trimEnd() : ''; fr.push({ t: !v || /[.!?…:;,]$/.test(v) ? '\n' : '.\n', fett }); } /* Zeilenende = Pause */
+        else lauf(c, fett || c.tagName === 'STRONG');
+      }
+    });
+  })(el, false);
+  return fr;
+}
+function lbEinheiten(roots) {
+  const alle = [], out = []; let sek = '';
+  roots.forEach(r => { if (r.matches(VL_SEL)) alle.push(r); r.querySelectorAll(VL_SEL).forEach(x => alle.push(x)); });
+  alle.forEach(el => {
+    if (el.closest('.listen, .vorbar, .vl-row') || el.classList.contains('lesen-q') || el.classList.contains('listen-msg') || (el.matches('p') && el.closest('.merke, li'))) return;
+    let frags;
+    if (el.matches('.codewrap')) { const lab = (el.querySelector('.codebar span') || {}).textContent || 'Code'; frags = [{ t: 'Hier folgt: ' + lab + '. Das wird nicht vorgelesen.', fett: false }]; }
+    else frags = lbFrags(el);
+    if (el.matches('h1')) frags.unshift({ t: 'Lernblatt: ', fett: false });
+    if (el.matches('.note')) frags.unshift({ t: 'Hinweis: ', fett: false });
+    if (el.matches('h2')) sek = el.textContent.trim();
+    const text = frags.map(f => f.t).join('').replace(/[ \t]+/g, ' ').replace(/ ?\n ?/g, '\n').replace(/\n+/g, '\n').trim();
+    if (text) out.push({ el, frags, text, sek, i: out.length, marker: false });
+  });
+  out.forEach((u, i) => { /* „1. …“ nur als Aufzählung lesen: mehrere fortlaufende Zeilen in der Einheit oder der Nachbar ist „n−1. …“ bzw. „n+1. …“ (sonst steht z. B. „17. Jahrhundert“ am Anfang) */
+    const nums = (u.text.match(/(?:^|\n)[1-9]\.\s/g) || []).map(x => +x.trim()[0]);
+    if (nums.length > 1) { u.marker = nums.every((v, k) => v === nums[0] + k); return; }
+    const m = /^([1-9])\.\s/.exec(u.text); if (!m) return; const n = +m[1], nb = k => { const x = out[k], mm = x && /^([1-9])\.\s/.exec(x.text); return mm ? +mm[1] : 0; };
+    u.marker = nb(i - 1) === n - 1 && n > 1 || nb(i + 1) === n + 1;
+  });
+  return out;
+}
+function lbTeile(u, fach, wechsel) { /* Stücke zum Sprechen für eine Einheit */
+  const laeufe = wechsel && fach === 'Englisch' ? lbLaeufe(u.frags) : [{ t: u.frags.map(f => f.t).join(''), l: 'de-DE' }], out = [];
+  laeufe.forEach((r, k) => {
+    let t = r.l === 'de-DE' ? vorlesDe(r.t, fach, u.marker) : vorlesEn(r.t);
+    if (k === laeufe.length - 1 && t && !/[.!?…:;]$/.test(t)) t += '.'; /* Pause am Ende der Einheit */
+    speechChunks(t).forEach(c => { if (/[\p{L}\d]/u.test(c)) out.push({ c, l: r.l, e: u.i }); });
+  });
+  return out;
+}
+
+/* Bedienung */
+function vlBarZeigen() {
+  const b = $('#vorbar'); if (!b) return;
+  const m = b.querySelector('.listen-msg'); b.hidden = !(vl.aktiv || (m && !m.hidden));
+  const k = b.querySelector('.vorbar-ctl'); if (k) { k.hidden = !vl.aktiv; const p = k.querySelector('[data-act="vl-pause"]'), w = k.querySelector('[data-act="vl-weiter"]'); if (p) p.hidden = vl.pause; if (w) w.hidden = !vl.pause; }
+  const t = b.querySelector('.vorbar-titel'); if (t) { const u = vl.aktiv && vl.einheiten[vl.pos]; t.textContent = u ? (vl.pause ? '⏸ Pause: ' : '🔊 ') + (u.sek || (vl.roots[0] && vl.roots[0].textContent.slice(0, 60))) : ''; t.hidden = !u; }
+}
+function vlKnoepfe() {
+  document.querySelectorAll('[data-act="vl-abschnitt"], [data-act="vl-alles"]').forEach(b => {
+    const an = vl.aktiv && vl.knopf === b;
+    b.textContent = an ? '⏹ Stopp' : b.dataset.act === 'vl-alles' ? '🔊 Lernblatt vorlesen' : '🔊 Vorlesen';
+  });
+}
+function vlReset() { /* Anzeige zurücksetzen (hält die Sprachausgabe nicht an: dafür stopSpeech) */
+  document.querySelectorAll('.liest').forEach(x => x.classList.remove('liest'));
+  vl = { aktiv: false, pause: false, roots: [], einheiten: [], pos: 0, knopf: null };
+  vlKnoepfe(); vlBarZeigen();
+}
+function vlMark(i) {
+  if (!vl.aktiv) return; const u = vl.einheiten[i]; if (!u) return;
+  if (!document.contains(u.el)) { stopSpeech(); return; }
+  document.querySelectorAll('.liest').forEach(x => x.classList.remove('liest'));
+  u.el.classList.add('liest'); vl.pos = i; vlBarZeigen();
+  const r = u.el.getBoundingClientRect(); if (r.top < 80 || r.bottom > window.innerHeight - 120) { try { u.el.scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (e) { u.el.scrollIntoView(); } }
+}
+function vlStart(roots, ab, knopf) {
+  vlReset();
+  const einheiten = lbEinheiten(roots); if (!einheiten.length) return;
+  const host = roots[0].closest('[data-fach]'), fach = host ? host.dataset.fach : '', en = $('#vlEn'), wechsel = !en || en.checked, teile = [];
+  einheiten.forEach((u, i) => { if (i >= ab) lbTeile(u, fach, wechsel).forEach(x => teile.push(x)); });
+  if (!teile.length) return;
+  vl = { aktiv: true, pause: false, roots, einheiten, pos: Math.min(ab, einheiten.length - 1), knopf: knopf || null };
+  vlKnoepfe(); vlBarZeigen();
+  const box = roots[0].closest('.lesen-body, section.blatt'), msg = $('#vorbar .listen-msg') || (box && box.querySelector('.listen-msg')) || null;
+  speak(null, null, { msg, teile, tempo: TEMPO[tempoGew()], ohneText: true, einheit: vlMark, ende: () => { vlReset(); },
+    startMsg: v => { const k = 'Stimme: ' + (v ? v.name : 'Systemstimme'); if (istHandy()) { setTimeout(() => { if (vl.aktiv && spMsgEl && spMsgEl.textContent.indexOf('Kein Ton') > 0) speechMsg(k); }, 7000); return k + '. Kein Ton? Lautstärke prüfen (iPhone: Stummschalter aus) oder oben unter „Vorlesen einstellen“ eine andere Stimme probieren.'; } return k; } });
+}
+function vlPause() { if (!vl.aktiv || vl.pause) return; spHalt(); vl.pause = true; vlBarZeigen(); }
+function vlWeiter() { if (!vl.aktiv || !vl.pause) return; const { roots, pos, knopf } = vl; vlStart(roots, pos, knopf); }
+const vlKnopfHtml = () => vlKann() ? '<div class="vl-row"><button type="button" class="btn ghost sm" data-act="vl-abschnitt">🔊 Vorlesen</button></div><p class="listen-msg" role="status" aria-live="polite" hidden></p>' : '';
+function vlWerkzeug(p) { /* Leiste oben im Lernblatt: ganzes Blatt vorlesen, Stimme und Tempo */
+  if (!vlKann()) return '';
+  const block = (l, titel) => `<div class="stimmenblock"><strong class="stimmen-t">${titel}</strong><p class="muted stimmen-n"></p><div class="row"><select class="stimme" data-lang="${l}" aria-label="${titel}"></select><button type="button" class="btn ghost sm" data-act="stimme-test">Probe hören</button></div></div>`;
+  return `<div class="listen lbtools"><div class="row"><button type="button" class="btn" data-act="vl-alles">🔊 Lernblatt vorlesen</button></div><details class="ton"><summary>Vorlesen einstellen (Stimme, Tempo)</summary>`
+    + block('de-DE', 'Deutsche Stimme') + (p.fach === 'Englisch' ? block('en-GB', 'Englische Stimme') + '<label class="vl-opt"><input type="checkbox" id="vlEn" checked> Englische Wörter und Sätze englisch sprechen</label>' : '')
+    + `<div class="row"><label for="vlTempo">Tempo</label><select id="vlTempo" class="tempo">${Object.keys(TEMPO).map(k => `<option value="${k}"${k === tempoGew() ? ' selected' : ''}>${k.charAt(0).toUpperCase() + k.slice(1)}</option>`).join('')}</select></div>`
+    + '<p class="muted">Die Stimmen kommen vom Gerät. Die gewählte Stimme und das Tempo werden auf diesem Gerät gemerkt und gelten beim nächsten Vorlesen. Kein Ton? Lautstärke prüfen (iPhone: Stummschalter aus).</p></details></div>';
+}
+try { new MutationObserver(() => { if (vl.aktiv && vl.roots[0] && !document.contains(vl.roots[0])) stopSpeech(); }).observe(document.getElementById('app'), { childList: true, subtree: true }); } catch (e) { /* nur eine Bequemlichkeit */ }
 
 applyTheme(document.documentElement.dataset.theme || 'dark');
 /* Als installierte App (eigenes Fenster) öffnet die Lernhilfe direkt bei der zuletzt benutzten Person statt bei „Wer lernt heute?“; „wechseln“ führt weiterhin zur Auswahl */
